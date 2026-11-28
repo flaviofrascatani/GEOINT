@@ -1,7 +1,164 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T16:48:41.058497+00:00",
+  "updated": "2026-11-28T22:44:32.313860+00:00",
   "events": [
+    {
+      "id": "8d11fd06d918",
+      "title": "Saudi and Houthi forces continue to trade strikes",
+      "description": "The Saudi‑led coalition said it intercepted more ballistic missile attacks from the Iran‑backed Houthi militia.",
+      "lat": 24.71,
+      "lng": 46.68,
+      "severity": 4,
+      "location": "Riyadh, Saudi Arabia",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+      "image": "https://th-i.thgim.com/public/incoming/arqxz1/article71752549.ece/alternates/LANDSCAPE_1200/Pakistan_62937.jpg",
+      "ts": 1795905556000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5259f46eb393",
+      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power‑sharing government",
+      "description": "Netanyahu and Gadi Eisenkot agreed to meet to discuss a rotating premiership and coalition formation after inconclusive elections.",
+      "lat": 32.88,
+      "lng": 37.12520000000001,
+      "severity": 2,
+      "location": "Jerusalem, Israel",
+      "source": "Washington Post World",
+      "url": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
+      "image": null,
+      "ts": 1795905021000,
+      "coverage": {
+        "left": 1,
+        "center": 4,
+        "right": 0,
+        "total": 5,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 4,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/"
+          },
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/11/eisenkot-and-netanyahu-hold-coalition-talks-sunday-after-rotating-pm-offer"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2645981c83bf",
+      "title": "France and seven other countries call for Palestinian elections in early 2027",
+      "description": "France, the UK, Canada and others urged the Palestinian Authority to hold delayed parliamentary and presidential elections by March 2027.",
+      "lat": 48.86,
+      "lng": 2.35,
+      "severity": 2,
+      "location": "Paris, France",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+      "image": "https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg",
+      "ts": 1795896256000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027"
+          }
+        ]
+      }
+    },
+    {
+      "id": "83bd33621447",
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+      "description": "The Iranian currency fell to a historic low amid soaring inflation and the impact of international sanctions.",
+      "lat": 36.79,
+      "lng": 53.295199999999994,
+      "severity": 3,
+      "location": "Tehran, Iran",
+      "source": "GNews Geopolitics",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "image": null,
+      "ts": 1795894482000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "GNews Geopolitics",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5"
+          }
+        ]
+      }
+    },
     {
       "id": "b519b74bd05c",
       "title": "Clashes erupt at anti‑government protest in Tirana",
@@ -79,6 +236,44 @@
             "n": "South China Morning Post",
             "b": "center",
             "u": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0f173f6578f4",
+      "title": "Explosion near Afghan school kills at least 10, injures 110",
+      "description": "A blast in Kunar province killed ten children and wounded over a hundred others, prompting emergency medical response.",
+      "lat": 34.85,
+      "lng": 71.15,
+      "severity": 3,
+      "location": "Kunar Province, Afghanistan",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/kunar_blast.jpg?ve=1&tl=1",
+      "ts": 1795879506000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 2,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/world/asia-pacific/afghanistan-school-explosion-kills-10-injures-110-mostly-children"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital"
           }
         ]
       }
@@ -398,34 +593,69 @@
       }
     },
     {
-      "id": "8d11fd06d918",
-      "title": "Makkah alliance countries review regional security situation, condemn Houthi attacks on Saudi Arabia",
-      "description": "The three‑nation committee reaffirmed its determination to work collectively for peace, security and stability while condemning recent Houthi attacks on Saudi territory.",
-      "lat": 24.71,
-      "lng": 46.68,
-      "severity": 2,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "The Hindu International",
-      "url": "https://www.thehindu.com/news/international/makkah-alliance-countries-review-regional-security-situation-condemn-houthi-attacks-on-saudi-arabia/article71752547.ece",
-      "image": "https://th-i.thgim.com/public/incoming/arqxz1/article71752549.ece/alternates/LANDSCAPE_1200/Pakistan_62937.jpg",
-      "ts": 1795818995000,
+      "id": "793390ca762a",
+      "title": "UK makes demand to Argentina after court rejects Milei's bid to block Falklands oil project",
+      "description": "Britain demanded Argentina respect the court’s decision, keeping the oil project off the disputed islands proceeding.",
+      "lat": -33.5,
+      "lng": -58.379999999999995,
+      "severity": 3,
+      "location": "Buenos Aires, Argentina",
+      "source": "Sky News World",
+      "url": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287",
+      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530",
+      "ts": 1795824060000,
       "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
+        "left": 2,
+        "center": 5,
+        "right": 1,
+        "total": 8,
         "buckets": {
           "left": 0,
-          "lean_left": 1,
-          "center": 0,
+          "lean_left": 2,
+          "center": 5,
           "lean_right": 0,
-          "right": 0
+          "right": 1
         },
         "sources": [
           {
-            "n": "The Hindu International",
+            "n": "New York Times World",
             "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/makkah-alliance-countries-review-regional-security-situation-condemn-houthi-attacks-on-saudi-arabia/article71752547.ece"
+            "u": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html"
+          },
+          {
+            "n": "Sky News World",
+            "b": "center",
+            "u": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/11/argentinas-bid-stop-uk-oil-activity-near-falklands-rejected-international-court"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project"
+          },
+          {
+            "n": "Daily Express World",
+            "b": "right",
+            "u": "https://www.express.co.uk/news/world/2270029/argentina-falkland-islands-oil-drilling-ruling"
           }
         ]
       }
@@ -7513,176 +7743,6 @@
             "n": "DW News",
             "b": "center",
             "u": "https://www.dw.com/en/pope-leo-celebrates-mass-in-his-former-diocese-of-chiclayo-peru/a-79944167?maca=en-rss-en-all-1573-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fe62cd9c4bcd",
-      "title": "Trump, Xi and Putin to meet on the sidelines of APEC in Shenzhen",
-      "description": "El presidente Donald Trump se reunirá con Xi Jinping y Vladimir Putin durante la cumbre de APEC en Shenzhen, una cita sin precedentes entre los tres líderes.",
-      "lat": 23.65,
-      "lng": 114.06,
-      "severity": 2,
-      "location": "Shenzhen, China",
-      "source": "NBC News World",
-      "url": "https://www.nbcnews.com/world/china/trump-xi-putin-plan-unprecedented-joint-meeting-sidelines-apec-officia-rcna609275",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261106-Xi-Trump-Putin-vsb-1846-405edd.jpg",
-      "ts": 1794614938000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ANSA Mondo",
-            "b": "center",
-            "u": "https://www.ansa.it/sito/notizie/mondo/asia/2026/11/14/casa-bianca-trump-xi-e-putin-terranno-colloqui-trilaterali-a-shenzhen_1d0acae1-cdbb-4e03-8ffb-d184908de2c6.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a8c7d76c030b",
-      "title": "Bain- and GIC-backed WHI on track for Japan's largest IPO in 2026",
-      "description": "The WHI consortium, backed by Bain Capital and Singapore’s GIC, is preparing for Japan’s biggest initial public offering slated for 2026.",
-      "lat": 36.78,
-      "lng": 139.76,
-      "severity": 2,
-      "location": "Tokyo, Japan",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/markets/ipo/bain-and-gic-backed-whi-on-track-for-japan-s-largest-ipo-in-2026",
-      "image": null,
-      "ts": 1794607685562,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Nikkei Asia",
-            "b": "center",
-            "u": "https://asia.nikkei.com/business/markets/ipo/bain-and-gic-backed-whi-on-track-for-japan-s-largest-ipo-in-2026"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3e2c431e6b26",
-      "title": "FAA grounds flights nationwide due to 'extraordinary circumstances'",
-      "description": "The U.S. Federal Aviation Administration issued a nationwide ground stop, halting all commercial flights amid an unexplained emergency.",
-      "lat": 40.0,
-      "lng": -77.04,
-      "severity": 3,
-      "location": "Washington, D.C., United States",
-      "source": "Business Insider",
-      "url": "https://www.businessinsider.com/faa-national-ground-stop-flights-2026-11",
-      "image": "https://i.insider.com/6af77c8d0cc3ffba8779cff8?format=jpeg",
-      "ts": 1794607528000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Business Insider",
-            "b": "lean_left",
-            "u": "https://www.businessinsider.com/faa-national-ground-stop-flights-2026-11"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFpNUWJMU2ppemowM1BHcmRhZTc0YkhQTjl5ZVdTX0VIVlhwOGJESXdjcUhiM1lkbWZHUTJManlCYWRWc3FGWVpIUUNSSWhNeGM1TDN6UnJKSUZUUnlpS2Rac3J0M1RNcTg0WmRGYXlfRjlLTmtwd1FXcmpCU1hBX0sxUW4xbTczY1BOcUt6RkhyMzN5Y2x2TTg3MkJlTzBFLWxmdlNQbnlHVkRPeHg0TEI3VWg?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "68dfaa3d557b",
-      "title": "ASEAN leaders gather in Manila with South China Sea, Myanmar in focus",
-      "description": "Leaders of ASEAN met in Manila to discuss the South China Sea dispute and the political crisis in Myanmar, seeking regional cooperation.",
-      "lat": 15.7,
-      "lng": 120.98000000000002,
-      "severity": 2,
-      "location": "Manila, Philippines",
-      "source": "Channel News Asia",
-      "url": "https://www.channelnewsasia.com/asia/asean-summit-manila-south-china-sea-myanmar-6549311",
-      "image": null,
-      "ts": 1794607200000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/asia/asean-summit-manila-south-china-sea-myanmar-6549311"
-          }
-        ]
-      }
-    },
-    {
-      "id": "cdea002dd12d",
-      "title": "Eisenkot Accuses Netanyahu of Fueling ‘Racist’ Hostility Against Arabs",
-      "description": "Israeli Defense Minister Yoav Gallant (Eisenkot) publicly criticized Prime Minister Netanyahu for inciting hostility toward Arab citizens.",
-      "lat": 31.78,
-      "lng": 37.12520000000001,
-      "severity": 2,
-      "location": "Jerusalem, Israel",
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/11/13/world/middleeast/eisenkot-netanyahu-racism-arabs.html",
-      "image": "https://static01.nyt.com/images/2026/11/13/multimedia/13-eisenkot-arab-citizens-gjqv/13-eisenkot-arab-citizens-gjqv-mediumSquareAt3X.jpg",
-      "ts": 1794606612000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/11/13/world/middleeast/eisenkot-netanyahu-racism-arabs.html"
           }
         ]
       }
