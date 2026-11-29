@@ -1,7 +1,83 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T22:44:32.313860+00:00",
+  "updated": "2026-11-29T03:41:08.382620+00:00",
   "events": [
+    {
+      "id": "105c7a642ead",
+      "title": "UN expert Albanese denied entry to Costa Rica",
+      "description": "UN special rapporteur for Palestinian territories was turned away at Costa Rica’s border over alleged security concerns.",
+      "lat": 9.93,
+      "lng": -84.09,
+      "severity": 3,
+      "location": "San José, Costa Rica",
+      "source": "DW News",
+      "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+      "image": null,
+      "ts": 1795923668228,
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a9b94b78c62c",
+      "title": "China’s green energy trading revolution",
+      "description": "Beijing launches a national real‑time market for solar and wind power to reduce coal use.",
+      "lat": 39.9,
+      "lng": 116.4,
+      "severity": 2,
+      "location": "Beijing, China",
+      "source": "Financial Times World",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "image": null,
+      "ts": 1795915000000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1"
+          }
+        ]
+      }
+    },
     {
       "id": "8d11fd06d918",
       "title": "Saudi and Houthi forces continue to trade strikes",
@@ -160,6 +236,44 @@
       }
     },
     {
+      "id": "ec1f7f737c5e",
+      "title": "Russian Drone Attacks Kill At Least 10 Civilians Across Ukraine",
+      "description": "Ukrainian officials report Russian drones hitting civilian areas, killing at least ten people and threatening power and water supplies.",
+      "lat": 52.23,
+      "lng": 22.9152,
+      "severity": 2,
+      "location": "Warsaw, Poland",
+      "source": "HuffPost World",
+      "url": "https://www.huffpost.com/entry/russian-attacks-kill-at-least-9-civilians-across-ukraine_n_6b0ad9f6e4b094408824cc6b",
+      "image": null,
+      "ts": 1795885189000,
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 1,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "HuffPost World",
+            "b": "left",
+            "u": "https://www.huffpost.com/entry/russian-attacks-kill-at-least-9-civilians-across-ukraine_n_6b0ad9f6e4b094408824cc6b"
+          },
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250"
+          }
+        ]
+      }
+    },
+    {
       "id": "b519b74bd05c",
       "title": "Clashes erupt at anti‑government protest in Tirana",
       "description": "Police used tear gas and water cannons against demonstrators demanding Prime Minister Edi Rama’s resignation, resulting in several injuries.",
@@ -188,6 +302,39 @@
             "n": "DW News",
             "b": "center",
             "u": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "26c755d9370c",
+      "title": "Algerians vote in municipal and provincial elections",
+      "description": "Voters across Algeria cast ballots in local elections following a low turnout in the previous legislative poll.",
+      "lat": 36.75,
+      "lng": 3.06,
+      "severity": 3,
+      "location": "Algiers, Algeria",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2026/11/28/algerians-vote-in-municipal-and-provincial-elections/",
+      "image": "http://images.euronews.com/articles/stories/10/01/25/83/640x360_cmsv2_afd6ff90-96f7-58e3-b52a-497e78c15164-10012583.jpg?1795875121",
+      "ts": 1795881787000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/11/28/algerians-vote-in-municipal-and-provincial-elections/"
           }
         ]
       }
@@ -2169,39 +2316,6 @@
             "n": "The Guardian World",
             "b": "lean_left",
             "u": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ec1f7f737c5e",
-      "title": "Poland Says Russian Drone Briefly Entered Its Airspace",
-      "description": "Polish military reported that a Russian drone briefly violated Polish airspace during a nighttime attack on western Ukraine.",
-      "lat": 52.23,
-      "lng": 22.9152,
-      "severity": 3,
-      "location": "Warsaw, Poland",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/poland-says-russian-drone-briefly-entered-its-airspace",
-      "image": null,
-      "ts": 1795500284000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-11-24/poland-says-russian-drone-briefly-entered-its-airspace"
           }
         ]
       }
@@ -7629,120 +7743,6 @@
             "n": "Straits Times Asia",
             "b": "center",
             "u": "https://www.straitstimes.com/asia/un-climate-chief-urges-speed-as-cop31-confronts-fossil-fuel-divide"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d3ece044ad5c",
-      "title": "Indonesia’s commodity export U-turn: no monopoly, just all the data",
-      "description": "Indonesia abandonó el plan de crear una empresa estatal única para exportar palma, carbón y ferroaleaciones, facilitando el comercio internacional.",
-      "lat": -6.21,
-      "lng": 106.85,
-      "severity": 2,
-      "location": "Yakarta, Indonesia",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/week-asia/economics/article/3374371/indonesias-commodity-export-u-turn-no-monopoly-just-all-data",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/13/c4ea2e1b-3658-4722-9e5b-273eab6cc6c8_b3bbb3aa.jpg?itok=chwqggdI&v=1794567534",
-      "ts": 1794623407000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/week-asia/economics/article/3374371/indonesias-commodity-export-u-turn-no-monopoly-just-all-data"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a1c9ca17b409",
-      "title": "Japan considers setting five-year defense spending plan at ¥60 trillion",
-      "description": "El Ministerio de Defensa de Japón propone un presupuesto de defensa de 60‑80 billones de yenes para los próximos cinco años, incrementando su capacidad militar.",
-      "lat": 36.78,
-      "lng": 141.66520000000003,
-      "severity": 3,
-      "location": "Tokio, Japón",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/14/japan/politics/defense-spending-defense-ministry-finance-ministry/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/14/574008.JPG",
-      "ts": 1794622860000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/11/14/japan/politics/defense-spending-defense-ministry-finance-ministry/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fc465a059031",
-      "title": "More than 1.5 million people welcome Pope Leo XIV in northern Peru",
-      "description": "El Papa Leo XIV fue recibido por una masiva multitud en Chiclayo, marcando un gesto de acercamiento religioso y diplomático en Perú.",
-      "lat": -6.77,
-      "lng": -79.84,
-      "severity": 1,
-      "location": "Chiclayo, Perú",
-      "source": "Washington Times World",
-      "url": "https://www.washingtontimes.com/news/2026/nov/13/trump-attend-trilateral-meeting-xi-putin-china-white-house-confirms/",
-      "image": "https://twt-thumbs.washtimes.com/media/image/2026/11/09/AP26312849735207_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-      "ts": 1794615075000,
-      "coverage": {
-        "left": 3,
-        "center": 1,
-        "right": 0,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 3,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/11/13/more-than-15-million-people-welcome-pope-leo-xiv-northern-peru/"
-          },
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/nightly-news/video/pope-leo-makes-emotional-return-to-peru-273486917715"
-          },
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/video/newsfeed/2026/11/13/pope-leo-cheered-on-return-to-peru-city-where-he-served-as-bishop?traffic_source=rss"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/pope-leo-celebrates-mass-in-his-former-diocese-of-chiclayo-peru/a-79944167?maca=en-rss-en-all-1573-rdf"
           }
         ]
       }
