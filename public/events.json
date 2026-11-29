@@ -1,7 +1,88 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T03:41:08.382620+00:00",
+  "updated": "2026-11-29T13:14:28.766887+00:00",
   "events": [
+    {
+      "id": "7ee531bdf20b",
+      "title": "Neutral Swiss vote on easing arms export rules",
+      "description": "Switzerland’s parliament approved a relaxation of its arms‑export regulations, citing changed security calculations after Russia’s invasion of Ukraine.",
+      "lat": 46.95,
+      "lng": 7.45,
+      "severity": 2,
+      "location": "Bern, Switzerland",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576557.jpg",
+      "ts": 1795954020000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Japan Times",
+            "b": "center",
+            "u": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8d11fd06d918",
+      "title": "Saudi and Houthi forces continue to trade strikes",
+      "description": "The Saudi‑led coalition said it intercepted additional ballistic missile attacks from the Iran‑backed Houthi militia.",
+      "lat": 24.71,
+      "lng": 46.68,
+      "severity": 3,
+      "location": "Riyadh, Saudi Arabia",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+      "image": "https://th-i.thgim.com/public/incoming/arqxz1/article71752549.ece/alternates/LANDSCAPE_1200/Pakistan_62937.jpg",
+      "ts": 1795947941000,
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 1,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 1,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
+          },
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/"
+          },
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/world/mid-east/pakistan-sends-soldiers-to-saudi-arabia-to-tackle-houthi-threat"
+          }
+        ]
+      }
+    },
     {
       "id": "105c7a642ead",
       "title": "UN expert Albanese denied entry to Costa Rica",
@@ -74,44 +155,6 @@
             "n": "Financial Times World",
             "b": "center",
             "u": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8d11fd06d918",
-      "title": "Saudi and Houthi forces continue to trade strikes",
-      "description": "The Saudi‑led coalition said it intercepted more ballistic missile attacks from the Iran‑backed Houthi militia.",
-      "lat": 24.71,
-      "lng": 46.68,
-      "severity": 4,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-      "image": "https://th-i.thgim.com/public/incoming/arqxz1/article71752549.ece/alternates/LANDSCAPE_1200/Pakistan_62937.jpg",
-      "ts": 1795905556000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/"
           }
         ]
       }
@@ -231,6 +274,59 @@
             "n": "GNews Geopolitics",
             "b": "center",
             "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f0f668cb7f26",
+      "title": "Netanyahu holds talks with rival after offer to relinquish power temporarily",
+      "description": "Israeli Prime Minister Benjamin Netanyahu met with Gadi Eisenkot and offered a rotating unity government to resolve the political deadlock.",
+      "lat": 31.78,
+      "lng": 35.22,
+      "severity": 2,
+      "location": "Jerusalem, Israel",
+      "source": "Sky News World",
+      "url": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-benjamin-netanyahu_7419431.jpg?20261129121207",
+      "ts": 1795889460000,
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 1,
+        "total": 5,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 4,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "Sky News World",
+            "b": "center",
+            "u": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/world/netanyahu-eisenkot-israeli-coalition-talks-6590566"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot"
           }
         ]
       }
@@ -487,6 +583,44 @@
             "n": "Daily Sabah",
             "b": "lean_right",
             "u": "https://www.dailysabah.com/politics/diplomacy/erdogan-meets-greeces-tasoulas-in-1st-such-visit-since-2017"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f895f9224d23",
+      "title": "International Tribunal for the Law of the Sea rejects Argentina's bid to halt Malvinas oil project",
+      "description": "The tribunal ruled it lacks jurisdiction over Argentina's request to suspend the Sea Lion oil project, a setback for Buenos Aires.",
+      "lat": -51.7,
+      "lng": -57.85,
+      "severity": 2,
+      "location": "Stanley, Falkland Islands",
+      "source": "Buenos Aires Times",
+      "url": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml",
+      "image": "https://fotos.perfil.com/2026/11/28/trim/540/304/international-tribunal-for-the-law-of-the-sea-in-hamburg-germany-2370030.jpg",
+      "ts": 1795864212000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/"
+          },
+          {
+            "n": "Buenos Aires Times",
+            "b": "center",
+            "u": "https://www.batimes.com.ar/news/world/international-tribunal-for-the-law-of-the-sea-ruling-on-malvinas-oil-case.phtml"
           }
         ]
       }
@@ -7644,105 +7778,6 @@
             "n": "ABC News International",
             "b": "lean_left",
             "u": "https://abcnews.com/International/wireStory/southeast-asian-leaders-call-peaceful-resolutions-conflicts-trump-138136538"
-          }
-        ]
-      }
-    },
-    {
-      "id": "1c611f12fe22",
-      "title": "ASEAN leaders to convene in Manila for peace‑focused summit",
-      "description": "Southeast Asian leaders will gather in the Philippine capital for the annual ASEAN summit, emphasizing peaceful resolution of regional conflicts.",
-      "lat": 14.6,
-      "lng": 120.98000000000002,
-      "severity": 2,
-      "location": "Manila, Philippines",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/southeast-asian-leaders-call-peaceful-resolutions-conflicts-trump-138136538",
-      "image": "https://s.abcnews.com/images/International/wirestory_c6424379b1a551099f40b8f4a0318427_4x3_384.jpg",
-      "ts": 1794652291000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/southeast-asian-leaders-call-peaceful-resolutions-conflicts-trump-138136538"
-          }
-        ]
-      }
-    },
-    {
-      "id": "051f256b58cf",
-      "title": "Russian forces liberate Tersyanka in Zaporozhye Region",
-      "description": "El Batallón del Este de las fuerzas rusas tomó el control del asentamiento de Tersyanka, despejando más de 300 edificios en la región de Zaporozhye, Ucrania.",
-      "lat": 48.6,
-      "lng": 36.90520000000001,
-      "severity": 4,
-      "location": "Tersyanka, Región de Zaporozhye, Ucrania",
-      "source": "TASS",
-      "url": "https://tass.com/defense/2218169",
-      "image": null,
-      "ts": 1794650662000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/defense/2218169"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f4f6c0610b1e",
-      "title": "UN climate chief urges speed as COP31 confronts fossil fuel divide",
-      "description": "El jefe de clima de la ONU pidió a los negociadores del COP31 en Antalya acelerar un acuerdo y evitar retrasos tácticos.",
-      "lat": 38.01,
-      "lng": 30.69999999999999,
-      "severity": 2,
-      "location": "Antalya, Turkey",
-      "source": "Straits Times Asia",
-      "url": "https://www.straitstimes.com/asia/un-climate-chief-urges-speed-as-cop31-confronts-fossil-fuel-divide",
-      "image": null,
-      "ts": 1794649760000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Straits Times Asia",
-            "b": "center",
-            "u": "https://www.straitstimes.com/asia/un-climate-chief-urges-speed-as-cop31-confronts-fossil-fuel-divide"
           }
         ]
       }
