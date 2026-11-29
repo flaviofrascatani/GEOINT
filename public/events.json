@@ -1,7 +1,131 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T13:14:28.766887+00:00",
+  "updated": "2026-11-29T21:26:37.711630+00:00",
   "events": [
+    {
+      "id": "2c23e5205fb2",
+      "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+      "description": "Israel’s caretaker government approved a pilot deployment of an International Stabilization Force in the Gaza Strip aimed at disarming Hamas.",
+      "lat": 31.5206,
+      "lng": 34.46000000000001,
+      "severity": 3,
+      "location": "Gaza City, Gaza Strip",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
+      "ts": 1795986954000,
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 4,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/middle-east/2026/1129/1601077-israel-gaza-force/"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+          },
+          {
+            "n": "Jerusalem Post",
+            "b": "center",
+            "u": "https://www.jpost.com/israel-news/article-916523"
+          }
+        ]
+      }
+    },
+    {
+      "id": "338753f031e5",
+      "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+      "description": "The Houthi movement claimed attacks on the port of Jeddah and other gas and military facilities in Saudi Arabia in retaliation for strikes in Yemen.",
+      "lat": 15.23,
+      "lng": 44.9726,
+      "severity": 4,
+      "location": "Taiz, Yemen",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+      "image": "https://c.ndtvimg.com/2026-11/u5r31ces_saudi-strikes-yemen_625x300_07_November_26.jpeg",
+      "ts": 1795986523000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets"
+          },
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2226709"
+          }
+        ]
+      }
+    },
+    {
+      "id": "97be175243a0",
+      "title": "Netanyahu's push for unity government collapses in Israel",
+      "description": "Former chief of staff Gadi Eisenkot rejected Prime Minister Netanyahu’s offer to form a unity government, deepening the political deadlock.",
+      "lat": 31.7683,
+      "lng": 37.1189,
+      "severity": 3,
+      "location": "Jerusalem, Israel",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/Netanyahu-Eisenkot-split.jpg?ve=1&tl=1",
+      "ts": 1795972959000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
+          }
+        ]
+      }
+    },
     {
       "id": "7ee531bdf20b",
       "title": "Neutral Swiss vote on easing arms export rules",
@@ -4258,39 +4382,6 @@
       }
     },
     {
-      "id": "338753f031e5",
-      "title": "Saudi‑led forces strike Yemen port as Houthis warn airlines off the kingdom",
-      "description": "The Saudi‑led coalition bombarded the Red Sea port of Hodeidah in Yemen, aiming to degrade Houthi capabilities and issuing warnings to commercial aviation.",
-      "lat": 15.23,
-      "lng": 44.9726,
-      "severity": 2,
-      "location": "Taiz, Yemen",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/11/saudi-led-forces-strike-yemen-port-houthis-warn-airlines-kingdom",
-      "image": "https://c.ndtvimg.com/2026-11/u5r31ces_saudi-strikes-yemen_625x300_07_November_26.jpeg",
-      "ts": 1795193237000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/saudi-led-forces-strike-yemen-port-houthis-warn-airlines-kingdom"
-          }
-        ]
-      }
-    },
-    {
       "id": "e3f7f488c2fa",
       "title": "Russia‑Iran Relations Reach Historic High",
       "description": "Iranian officials said bilateral cooperation between Moscow and Tehran has reached its highest level ever, encompassing strategic, military and economic domains.",
@@ -7707,77 +7798,6 @@
             "n": "RT News",
             "b": "lean_right",
             "u": "https://rt-english.com/news/648837-forum-moscow-human-rights/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          }
-        ]
-      }
-    },
-    {
-      "id": "bbf4f575be86",
-      "title": "US proposed Donbas swap for NATO membership - Zelensky",
-      "description": "Ukrainian President Zelensky says the United States suggested ceding Donbas territory to Russia in exchange for Ukraine’s NATO membership.",
-      "lat": 51.55,
-      "lng": 30.52000000000001,
-      "severity": 2,
-      "location": "Kyiv, Ukraine",
-      "source": "RTE News",
-      "url": "https://www.rte.ie/news/europe/2026/1114/1599202-us-ukraine-russia/",
-      "image": "https://www.rte.ie/images/00255707-800.jpg",
-      "ts": 1794653495000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/europe/2026/1114/1599202-us-ukraine-russia/"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/europe/article/3374450/zelensky-says-us-floated-idea-ukraine-ceding-donbas-nato-membership"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ec32ccdcb58d",
-      "title": "Southeast Asian leaders will call for peaceful resolutions of conflicts. Trump will join final talks",
-      "description": "ASEAN summit in Manila will focus on peaceful conflict resolution, with U.S. President Trump slated to attend the final talks.",
-      "lat": 14.6,
-      "lng": 122.8852,
-      "severity": 2,
-      "location": "Manila, Philippines",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/southeast-asian-leaders-call-peaceful-resolutions-conflicts-trump-138136538",
-      "image": "https://s.abcnews.com/images/International/wirestory_c6424379b1a551099f40b8f4a0318427_4x3_384.jpg",
-      "ts": 1794652291000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/southeast-asian-leaders-call-peaceful-resolutions-conflicts-trump-138136538"
           }
         ]
       }
