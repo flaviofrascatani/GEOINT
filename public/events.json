@@ -1,7 +1,149 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T21:26:37.711630+00:00",
+  "updated": "2026-11-30T02:55:28.745126+00:00",
   "events": [
+    {
+      "id": "028af46a562d",
+      "title": "Spain’s conservatives and far‑right win general election",
+      "description": "The People’s Party and Vox secured a combined majority, ending Pedro Sánchez’s left‑wing government.",
+      "lat": 40.42,
+      "lng": -3.7,
+      "severity": 3,
+      "location": "Madrid, Spain",
+      "source": "DW News",
+      "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+      "image": null,
+      "ts": 1796007328633,
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Buenos Aires Times",
+            "b": "center",
+            "u": "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e55b217985cc",
+      "title": "U.S. defense firm Shield AI seeks to expand autonomous‑flight partnerships in South Korea",
+      "description": "Shield AI announced plans to deepen cooperation with South Korean partners on autonomous aerial systems.",
+      "lat": 37.56,
+      "lng": 126.98,
+      "severity": 2,
+      "location": "Seoul, South Korea",
+      "source": "Yonhap News",
+      "url": "https://en.yna.co.kr/view/AEN20261130006300320",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008270001300_P2.jpg",
+      "ts": 1796006827000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20261130006300320"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e4eb437134e8",
+      "title": "Taiwan local elections set back Xi’s unification ambitions",
+      "description": "Results of Taiwan’s elections weakened the China‑friendly opposition, complicating Beijing’s push for reunification.",
+      "lat": 26.13,
+      "lng": 121.56,
+      "severity": 3,
+      "location": "Taipei, Taiwan",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/taiwan-vote-deals-setback-to-xi-s-unification-ambitions-video",
+      "image": null,
+      "ts": 1796006179000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/videos/2026-11-30/taiwan-vote-deals-setback-to-xi-s-unification-ambitions-video"
+          }
+        ]
+      }
+    },
+    {
+      "id": "01d9c1287432",
+      "title": "Israeli cabinet approves pilot deployment of an international force to disarm Hamas",
+      "description": "Israel's cabinet gave the green light for a limited international force to enter Gaza with the aim of neutralising Hamas' weapons.",
+      "lat": 31.78,
+      "lng": 35.22,
+      "severity": 3,
+      "location": "Jerusalem, Israel",
+      "source": "Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-916536",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3933,w_5900/703319",
+      "ts": 1795999088000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "The Hill",
+            "b": "center",
+            "u": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
+          }
+        ]
+      }
+    },
     {
       "id": "2c23e5205fb2",
       "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
@@ -7661,143 +7803,6 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/nyala-commander-dies-of-drone-strike-wounds/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8a17173dcdc3",
-      "title": "Poland and Bulgaria halt additional weapons funding for Ukraine",
-      "description": "Both Poland and Bulgaria have refused further financial support for U.S.-supplied weapons to Ukraine, signaling a slowdown in aid.",
-      "lat": 51.55,
-      "lng": 32.42519999999999,
-      "severity": 3,
-      "location": "Kyiv, Ukraine",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/648838-poland-bulgaria-put-brakes-ukraine-weapons-funding/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.11/thumbnail/6af88ed92030272cf729ca24.jpg",
-      "ts": 1794677906000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/648838-poland-bulgaria-put-brakes-ukraine-weapons-funding/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ec2cbd9f2900",
-      "title": "Philippines moves to secure emergency access to oil in Indonesia, Thailand",
-      "description": "Manila announced steps to obtain emergency oil supplies from Indonesia and Thailand to bolster energy security.",
-      "lat": 15.7,
-      "lng": 122.8852,
-      "severity": 2,
-      "location": "Manila, Philippines",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/energy/philippines-moves-to-secure-emergency-access-to-oil-in-indonesia-thailand",
-      "image": null,
-      "ts": 1794674559998,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Nikkei Asia",
-            "b": "center",
-            "u": "https://asia.nikkei.com/business/energy/philippines-moves-to-secure-emergency-access-to-oil-in-indonesia-thailand"
-          }
-        ]
-      }
-    },
-    {
-      "id": "7686e983e89d",
-      "title": "Iran Dials Up Cyber Attack Pressure, Targets Supermarkets, Water Systems",
-      "description": "Iran escalated its cyber campaign, targeting supermarkets and water infrastructure in Saudi Arabia and other Gulf states.",
-      "lat": 24.71,
-      "lng": 46.68,
-      "severity": 3,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "NDTV World",
-      "url": "https://www.ndtv.com/world-news/iran-dials-up-cyber-attack-pressure-targets-supermarkets-water-systems-12327521#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-06/usqap108_cyberattack_625x300_16_June_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "ts": 1794671818000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/11/13/world/europe/iran-attacks-europe-britain.html"
-          },
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/iran-dials-up-cyber-attack-pressure-targets-supermarkets-water-systems-12327521#publisher=newsstand"
-          }
-        ]
-      }
-    },
-    {
-      "id": "478aa3539403",
-      "title": "Moscow to host international human rights forum",
-      "description": "Russia will host an international forum on human rights, focusing on protection of citizens abroad and digital safety.",
-      "lat": 56.85,
-      "lng": 37.620000000000005,
-      "severity": 1,
-      "location": "Moscow, Russia",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/648837-forum-moscow-human-rights/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.11/thumbnail/6af8680b85f54043d6435e25.jpg",
-      "ts": 1794667476000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/648837-forum-moscow-human-rights/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
           }
         ]
       }
