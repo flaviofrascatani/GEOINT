@@ -1,7 +1,154 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T13:23:51.463735+00:00",
+  "updated": "2026-12-01T04:10:36.297833+00:00",
   "events": [
+    {
+      "id": "256c87a05bc5",
+      "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+      "description": "Surging demand for semiconductor chips lifts South Korea’s exports past the $1 trillion mark, strengthening its economic position globally.",
+      "lat": 38.66,
+      "lng": 126.98000000000002,
+      "severity": 2,
+      "location": "Seoul, South Korea",
+      "source": "Financial Times World",
+      "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+      "image": null,
+      "ts": 1796096540000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2ea46571335",
+      "title": "US, Ukraine bring security issue positions closer in overall settlement",
+      "description": "U.S. envoy Jared Kushner and Ukrainian officials discuss narrowing gaps on security issues as part of a broader settlement framework.",
+      "lat": 40.0,
+      "lng": -77.04,
+      "severity": 3,
+      "location": "Washington, United States",
+      "source": "TASS",
+      "url": "https://tass.com/world/2227213",
+      "image": null,
+      "ts": 1796095409000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2227213"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7a9cef0c45fa",
+      "title": "Trump-backed Gaza peacekeepers get a green light from Israel after delays",
+      "description": "Israel authorizes the initial deployment of foreign peacekeepers into the Gaza Strip, marking a diplomatic step toward stabilising the conflict zone.",
+      "lat": 31.52,
+      "lng": 34.46000000000001,
+      "severity": 1,
+      "location": "Gaza City, Gaza Strip",
+      "source": "NBC News World",
+      "url": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261130-gaza-mb-1303-cb1e42.jpg",
+      "ts": 1796059500000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/11/board-peace-briefs-trump-israel-yields-international-troops-gaza"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "afa0536ca90a",
+      "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
+      "description": "Israeli Prime Minister Benjamin Netanyahu sought backing from Gadi Eisenkot for a potential strike on Iran, indicating escalating regional threats.",
+      "lat": 35.69,
+      "lng": 53.295199999999994,
+      "severity": 2,
+      "location": "Tehran, Iran",
+      "source": "Egypt Independent",
+      "url": "https://www.egyptindependent.com/netanyahu-tried-to-sell-an-iran-attack-as-early-as-this-week-to-rival-eisenkot-sources-say/",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-11-10t120617z-1591088096-rc2zkoac6uq6-rtrmadp-3-israel-politics.JPG?c=original&amp;q=w_860,c_fill",
+      "ts": 1796049051000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 1,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "HuffPost World",
+            "b": "left",
+            "u": "https://www.huffpost.com/entry/netanyahu-backed-off-iran-strike-failed-us-support_n_6b0dd314e4b06187a5439315"
+          },
+          {
+            "n": "Egypt Independent",
+            "b": "center",
+            "u": "https://www.egyptindependent.com/netanyahu-tried-to-sell-an-iran-attack-as-early-as-this-week-to-rival-eisenkot-sources-say/"
+          }
+        ]
+      }
+    },
     {
       "id": "50ccdd11bfc2",
       "title": "India’s economy surges despite Iran war",
@@ -213,6 +360,39 @@
             "n": "Breitbart",
             "b": "right",
             "u": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "64973ae26ad7",
+      "title": "Prabowo’s Office Says Military Backs Him, Warns Against Treason",
+      "description": "Indonesian President Prabowo Subianto announces broad military support and threatens decisive action against alleged treasoners, heightening political tension.",
+      "lat": -6.21,
+      "lng": 106.85,
+      "severity": 3,
+      "location": "Jakarta, Indonesia",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him",
+      "image": null,
+      "ts": 1796013158000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him"
           }
         ]
       }
@@ -7668,186 +7848,6 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/putins-war-machine-tied-troubling-recruitment-young-women-new-deals-emerge"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0d7adacc208e",
-      "title": "Milei government wants to fast‑track US trade deal before year‑end",
-      "description": "Argentina’s Milei administration aims to submit a bilateral trade agreement with the United States to Congress before the end of the year.",
-      "lat": -34.61,
-      "lng": -58.38,
-      "severity": 2,
-      "location": "Buenos Aires, Argentina",
-      "source": "Buenos Aires Times",
-      "url": "https://www.batimes.com.ar/news/economy/milei-government-wants-to-fast-track-us-trade-deal.phtml",
-      "image": "https://fotos.perfil.com/2026/11/13/trim/540/304/us-argentina-trade-deal-2364445.jpg",
-      "ts": 1794748320000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Buenos Aires Times",
-            "b": "center",
-            "u": "https://www.batimes.com.ar/news/economy/milei-government-wants-to-fast-track-us-trade-deal.phtml"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5b41b0a3315b",
-      "title": "Drei Tote bei russischen Angriffen auf ukrainische Städte",
-      "description": "Russian attacks on Ukrainian cities killed at least three people and injured more than 30 in the Zaporizhzhia region.",
-      "lat": 46.8874,
-      "lng": 36.78999999999999,
-      "severity": 3,
-      "location": "Zaporizhzhia, Ukraine",
-      "source": "Die Welt",
-      "url": "https://www.welt.de/politik/ausland/video6af94b794495f9bd85b8062a/ueber-30-verletzte-drei-tote-bei-russischen-angriffen-uaf-ukainische-staedte.html",
-      "image": "https://images.welt.de/6af94b794495f9bd85b8062a/8c4fb33fb2852c0a54af85b9a65ac85b/ci16x9-w1200/2026-11-14t232352z-884360501-rc2xnoa948w5-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia-jpg",
-      "ts": 1794730809000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Die Welt",
-            "b": "lean_right",
-            "u": "https://www.welt.de/politik/ausland/video6af94b794495f9bd85b8062a/ueber-30-verletzte-drei-tote-bei-russischen-angriffen-uaf-ukainische-staedte.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e8b15ba39793",
-      "title": "Australia, Philippines Upgrade Defense Ties With Focus on China",
-      "description": "Australia and the Philippines signed a new defense pact, boosting military cooperation amid concerns over China's assertiveness in the Asia‑Pacific.",
-      "lat": 14.6,
-      "lng": 121.0,
-      "severity": 2,
-      "location": "Manila, Philippines",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-15/australia-philippines-upgrade-defense-ties-with-focus-on-china",
-      "image": null,
-      "ts": 1794716959000,
-      "coverage": {
-        "left": 0,
-        "center": 4,
-        "right": 0,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 4,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-11-15/australia-philippines-upgrade-defense-ties-with-focus-on-china"
-          },
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/11/15/asia-pacific/australia-philippines-defense-upgrade-china/"
-          },
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/world/philippines-australia-sign-updated-defence-agreement-6552726"
-          },
-          {
-            "n": "Straits Times Asia",
-            "b": "center",
-            "u": "https://www.straitstimes.com/asia/se-asia/philippines-australia-sign-defence-pact-with-eye-on-china"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b82597df7da5",
-      "title": "US threatening to starve Iranians – Tehran",
-      "description": "Iran accuses the United States of using sanctions and a naval blockade to deprive its population of essential supplies.",
-      "lat": 35.68,
-      "lng": 53.2852,
-      "severity": 2,
-      "location": "Tehran, Iran",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/648848-us-threatening-to-starve-iranians/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.11/thumbnail/6af8ffb385f5401f51422bea.jpg",
-      "ts": 1794705124000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/648848-us-threatening-to-starve-iranians/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          }
-        ]
-      }
-    },
-    {
-      "id": "942a12633110",
-      "title": "North Korea’s official delegation arrives in Moscow",
-      "description": "A senior North Korean delegation is received in Moscow, indicating a possible diplomatic outreach between the two countries.",
-      "lat": 55.75,
-      "lng": 37.620000000000005,
-      "severity": 1,
-      "location": "Moscow, Russia",
-      "source": "TASS",
-      "url": "https://tass.com/world/2218241",
-      "image": null,
-      "ts": 1794704779000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/world/2218241"
           }
         ]
       }
