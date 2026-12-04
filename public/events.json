@@ -1,7 +1,174 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T10:13:41.121538+00:00",
+  "updated": "2026-12-04T19:25:21.297638+00:00",
   "events": [
+    {
+      "id": "4eedfeb672ac",
+      "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+      "description": "A jet bearing a Cuban flag flew low over Havana, which the Cuban president called a provocation.",
+      "lat": 24.23,
+      "lng": -82.38,
+      "severity": 2,
+      "location": "Havana, Cuba",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Havana_jet_split.jpg?ve=1&tl=1",
+      "ts": 1796410063000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7471dcf89cff",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "description": "An explosion at a Russian nuclear weapons development facility resulted in five deaths, though officials claim no further threat.",
+      "lat": 55.93,
+      "lng": 43.34,
+      "severity": 4,
+      "location": "Sarov, Russia",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+      "ts": 1796408392000,
+      "coverage": {
+        "left": 0,
+        "center": 5,
+        "right": 1,
+        "total": 6,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 5,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/"
+          },
+          {
+            "n": "Sky News World",
+            "b": "center",
+            "u": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
+          },
+          {
+            "n": "Japan Times",
+            "b": "center",
+            "u": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/"
+          },
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/world/five-dead-russian-nuclear-arms-research-facility-after-ammunition-explosion-6605751"
+          },
+          {
+            "n": "Daily Star World",
+            "b": "right",
+            "u": "https://www.dailystar.co.uk/news/latest-news/five-dead-abnormal-incident-russian-37944021"
+          }
+        ]
+      }
+    },
+    {
+      "id": "584e7dbd9466",
+      "title": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
+      "description": "Two small planes over Havana dropped leaflets demanding free elections and free speech, heightening tensions with Washington.",
+      "lat": 23.13,
+      "lng": -82.38,
+      "severity": 2,
+      "location": "Havana, Cuba",
+      "source": "Washington Post World",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
+      "image": null,
+      "ts": 1796408270000,
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/"
+          },
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eb01dfcfaca1",
+      "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
+      "description": "Western partners consider new sanctions aimed at cutting off Russian fuel exports in response to the war.",
+      "lat": 55.75,
+      "lng": 37.62,
+      "severity": 2,
+      "location": "Moscow, Russia",
+      "source": "GNews Geopolitics",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
+      "image": null,
+      "ts": 1796395207000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+          },
+          {
+            "n": "GNews Geopolitics",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
+          }
+        ]
+      }
+    },
     {
       "id": "6c5b442b7965",
       "title": "EU aims to become Mercosur's top trading partner after trade deal's strong start",
@@ -7806,143 +7973,6 @@
             "n": "Al Jazeera",
             "b": "lean_left",
             "u": "https://www.aljazeera.com/news/2026/11/17/yemen-army-reports-661-attacks-on-houthis-amid-houthi-push-towards-aden?traffic_source=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e5560b172f1f",
-      "title": "French troops secretly operate in Ukraine – media",
-      "description": "Investigative report reveals French special forces are covertly supporting Ukrainian units on the front lines.",
-      "lat": 50.4501,
-      "lng": 30.52340000000001,
-      "severity": 4,
-      "location": "Kyiv, Ukraine",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/648926-french-troops-operate-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.11/thumbnail/6afbabd5203027391d4e4bc4.jpg",
-      "ts": 1794879043000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/648926-french-troops-operate-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          }
-        ]
-      }
-    },
-    {
-      "id": "26f97ccf692e",
-      "title": "Orsi praises “excellent” ties with Milei and Lula’s re‑election ahead of the Mercosur summit",
-      "description": "Uruguayan President Yamandú Orsi lauds the relationship with Argentina’s Milei government and Brazil’s Lula administration as “excellent” before the regional summit.",
-      "lat": -34.9033,
-      "lng": -56.1882,
-      "severity": 2,
-      "location": "Montevideo, Uruguay",
-      "source": "MercoPress",
-      "url": "https://en.mercopress.com/2026/11/16/orsi-praises-excellent-ties-with-milei-and-lula-s-re-election-ahead-of-the-mercosur-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "image": "https://en.mercopress.com/data/cache/noticias/112126/100x80/orlula.jpg",
-      "ts": 1794862020000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "MercoPress",
-            "b": "center",
-            "u": "https://en.mercopress.com/2026/11/16/orsi-praises-excellent-ties-with-milei-and-lula-s-re-election-ahead-of-the-mercosur-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-          },
-          {
-            "n": "Buenos Aires Times",
-            "b": "center",
-            "u": "https://www.batimes.com.ar/news/world/first-milei-now-lula-enters-the-fray-to-shape-spains-election.phtml"
-          }
-        ]
-      }
-    },
-    {
-      "id": "11110bc6e981",
-      "title": "EU to revive long‑stalled association agreement with Syria",
-      "description": "The European Union plans to sign a modernised association pact with Damascus, aiming to deepen political and economic ties.",
-      "lat": 34.6138,
-      "lng": 38.181700000000006,
-      "severity": 2,
-      "location": "Damascus, Syria",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/11/eu-revive-long-stalled-association-agreement-syria-what-know",
-      "image": null,
-      "ts": 1794861494000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/eu-revive-long-stalled-association-agreement-syria-what-know"
-          }
-        ]
-      }
-    },
-    {
-      "id": "42ce9205f82b",
-      "title": "Iran rules out nuclear site inspections until war ends",
-      "description": "Iran announced it will not permit UN inspectors to return to assess damaged nuclear facilities until the conflict with the United States is permanently resolved.",
-      "lat": 35.69,
-      "lng": 51.389999999999986,
-      "severity": 3,
-      "location": "Tehran, Iran",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-us-nuclear-oil-strait-of-hormuz/",
-      "image": null,
-      "ts": 1794851925000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/live-updates/iran-war-us-nuclear-oil-strait-of-hormuz/"
           }
         ]
       }
