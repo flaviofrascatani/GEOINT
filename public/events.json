@@ -1,7 +1,73 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T02:03:17.882293+00:00",
+  "updated": "2026-12-05T10:35:07.194300+00:00",
   "events": [
+    {
+      "id": "c958954b7be9",
+      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+      "description": "El ministro de Relaciones Exteriores de Alemania, Christian Waldephul, pidió a Pakistán y China que contribuyan a una solución para poner fin al conflicto en Ucrania.",
+      "lat": 52.52,
+      "lng": 13.4,
+      "severity": 2,
+      "location": "Berlín, Alemania",
+      "source": "DW News",
+      "url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf",
+      "image": null,
+      "ts": 1796466907118,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9e731d23998c",
+      "title": "5 Dead, Over 900 Rescued After Baloch Rebels Attack Pak Mining Camp, Take Foreigners Hostage",
+      "description": "Rebeldes baloches atacaron el proyecto minero Reko Diq en Pakistán, matando a cinco personas y secuestrando a extranjeros; más de 900 personas fueron rescatadas.",
+      "lat": 27.0,
+      "lng": 66.0,
+      "severity": 3,
+      "location": "Reko Diq, Balochistan, Pakistan",
+      "source": "NDTV World",
+      "url": "https://www.ndtv.com/world-news/5-dead-over-900-rescued-after-baloch-rebels-attack-pak-mining-camp-take-foreigners-hostage-12421041#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/ud605oomw_barrick_625x300_05_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+      "ts": 1796458756000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/5-dead-over-900-rescued-after-baloch-rebels-attack-pak-mining-camp-take-foreigners-hostage-12421041#publisher=newsstand"
+          }
+        ]
+      }
+    },
     {
       "id": "6b1a7fcdb018",
       "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
@@ -99,6 +165,72 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report"
+          }
+        ]
+      }
+    },
+    {
+      "id": "65610da282fb",
+      "title": "Pilot rescued as US F-16 fighter jet downed near Hormuz",
+      "description": "Un avión de combate F‑16 de EE. UU se estrelló sobre el estrecho de Ormuz; el piloto fue rescatado por una embarcación dron estadounidense.",
+      "lat": 27.67,
+      "lng": 56.25,
+      "severity": 3,
+      "location": "Estrecho de Ormuz",
+      "source": "RTE News",
+      "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/",
+      "image": "https://www.rte.ie/images/0025756b-800.jpg",
+      "ts": 1796430423000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "793390ca762a",
+      "title": "Mercosur presidents back Argentina over oil activity in the Falklands",
+      "description": "Los presidentes del Mercosur emitieron una declaración conjunta en Montevideo respaldando los derechos soberanos de Argentina sobre las Islas Malvinas y la explotación de recursos naturales en la zona disputada.",
+      "lat": -33.5,
+      "lng": -58.379999999999995,
+      "severity": 2,
+      "location": "Buenos Aires, Argentina",
+      "source": "MercoPress",
+      "url": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530",
+      "ts": 1796426940000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "MercoPress",
+            "b": "center",
+            "u": "https://en.mercopress.com/2026/12/04/mercosur-presidents-back-argentina-over-oil-activity-in-the-falklands?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
           }
         ]
       }
@@ -2507,74 +2639,6 @@
             "n": "Japan Times",
             "b": "center",
             "u": "https://www.japantimes.co.jp/news/2026/11/28/world/son-hamas-chief-survives-israeli-strike/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "793390ca762a",
-      "title": "UK makes demand to Argentina after court rejects Milei's bid to block Falklands oil project",
-      "description": "Britain demanded Argentina respect the court’s decision, keeping the oil project off the disputed islands proceeding.",
-      "lat": -33.5,
-      "lng": -58.379999999999995,
-      "severity": 3,
-      "location": "Buenos Aires, Argentina",
-      "source": "Sky News World",
-      "url": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287",
-      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-javier-milei-argentina_7418532.jpg?20261128132530",
-      "ts": 1795824060000,
-      "coverage": {
-        "left": 2,
-        "center": 5,
-        "right": 1,
-        "total": 8,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 5,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html"
-          },
-          {
-            "n": "Le Monde English",
-            "b": "lean_left",
-            "u": "https://www.lemonde.fr/en/international/article/2026/11/28/un-backed-court-rejects-argentine-s-bid-to-stop-falklands-oil-project_6790555_4.html"
-          },
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/court-rejects-argentinas-bid-to-block-falklands-oil-drilling-project-13615287"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/argentinas-bid-stop-uk-oil-activity-near-falklands-rejected-international-court"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/americas/article/3376158/international-court-rejects-argentinas-bid-halt-falklands-oil-project"
-          },
-          {
-            "n": "Daily Express World",
-            "b": "right",
-            "u": "https://www.express.co.uk/news/world/2270029/argentina-falkland-islands-oil-drilling-ruling"
           }
         ]
       }
@@ -7899,110 +7963,6 @@
             "n": "ABC News International",
             "b": "lean_left",
             "u": "https://abcnews.com/International/wireStory/tokyo-protests-after-suspected-russian-aircraft-violate-japanese-138201049"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ccbc9af1e7ee",
-      "title": "Crimean Bridge badly damaged as Zelensky hails 'unprecedented' attack by Ukraine",
-      "description": "A Ukrainian strike severely damaged the bridge linking occupied Crimea with mainland Russia.",
-      "lat": 46.46,
-      "lng": 38.48519999999999,
-      "severity": 4,
-      "location": "Kerch Strait, Crimea",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3f8/live/238ed940-e263-11f1-900c-895604014268.jpg",
-      "ts": 1794911669000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/11/17/world/europe/ukraine-kyiv-russia-kerch-bridge-crimea.html"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c791ef4253b3",
-      "title": "Mexico keen to strengthen cooperation with China, president says",
-      "description": "President Claudia Sheinbaum met Xi Jinping and expressed interest in deepening cooperation with China.",
-      "lat": 22.55,
-      "lng": 114.06,
-      "severity": 2,
-      "location": "Shenzhen, China",
-      "source": "Straits Times Asia",
-      "url": "https://www.straitstimes.com/asia/mexico-keen-to-strengthen-cooperation-with-china-president-says",
-      "image": null,
-      "ts": 1794911093000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Straits Times Asia",
-            "b": "center",
-            "u": "https://www.straitstimes.com/asia/mexico-keen-to-strengthen-cooperation-with-china-president-says"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6151e21df165",
-      "title": "Britain sanctions Israeli settlement builders, Gaza aid‑blocking activists",
-      "description": "The UK imposed sanctions on individuals involved in Israeli settlement expansion and obstruction of Gaza aid.",
-      "lat": 31.78,
-      "lng": 35.22,
-      "severity": 2,
-      "location": "Jerusalem, Israel",
-      "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXk4clBMd2ltVDE1T2tJSlJRLUs5dTIzUTVXVVRkVWNMUTRzMEVFR2ZvVHNUelRhZXB5WDZGU2lmV2p3VDIzSWNwdVVRbnl3Y0JCWXQ1VnAtRmQwZWxsdU9GSDJ1ajh3U1pCRDMwRDdTblBYMUs4RE1udnNzSkU1alhwQm1QNHo3aF91M0Zod1JsNVV4RllPcHdkdEoySUxsRkhIZ2x5STF2LWdEbWF4M1czUUNySWJDdGc?oc=5",
-      "image": null,
-      "ts": 1794909874000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "GNews Geopolitics",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXk4clBMd2ltVDE1T2tJSlJRLUs5dTIzUTVXVVRkVWNMUTRzMEVFR2ZvVHNUelRhZXB5WDZGU2lmV2p3VDIzSWNwdVVRbnl3Y0JCWXQ1VnAtRmQwZWxsdU9GSDJ1ajh3U1pCRDMwRDdTblBYMUs4RE1udnNzSkU1alhwQm1QNHo3aF91M0Zod1JsNVV4RllPcHdkdEoySUxsRkhIZ2x5STF2LWdEbWF4M1czUUNySWJDdGc?oc=5"
           }
         ]
       }
