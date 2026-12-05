@@ -1,7 +1,108 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T19:25:21.297638+00:00",
+  "updated": "2026-12-05T02:03:17.882293+00:00",
   "events": [
+    {
+      "id": "6b1a7fcdb018",
+      "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+      "description": "A U.S. Air Force F-16 crashed near the Strait of Hormuz; the pilot was rescued using a drone‑operated boat.",
+      "lat": 26.57,
+      "lng": 56.25,
+      "severity": 3,
+      "location": "Strait of Hormuz",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+      "image": "https://images.axios.com/J9gMT86X5GFVibXTdIgiXX3jYHA=/0x89:6048x3491/1366x768/2026/12/04/1796426436925.jpeg",
+      "ts": 1796435183000,
+      "coverage": {
+        "left": 3,
+        "center": 3,
+        "right": 2,
+        "total": 8,
+        "buckets": {
+          "left": 0,
+          "lean_left": 3,
+          "center": 3,
+          "lean_right": 0,
+          "right": 2
+        },
+        "sources": [
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
+          },
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-f-16-goes-down-near-strait-of-hormuz-pilot-rescued-report-12419938#publisher=newsstand"
+          },
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/"
+          },
+          {
+            "n": "Google News Top",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZOdXQwUmRYN21WZy10bG5rOFhhU3Y3aXZfX1FTUHRFcm83WUpVc1oxSzEwWmgyemxhVjFCZGtvUGw0WFd5ZGxvNjBfNjlMT0NuTzBJdjhJbXBjbzRUMmExNmE5QnVMSk11RklpSUx4WWs1ZzVBbkVmbnM4NjBPYUY3eUJoSjFQSlVjT09Ed1NoMUI3?oc=5"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
+          },
+          {
+            "n": "OAN",
+            "b": "right",
+            "u": "https://www.oann.com/newsroom/u-s-air-force-f-16-goes-down-over-strait-of-hormuz-unmanned-drone-boat-rescues-pilot/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e6506c774144",
+      "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses",
+      "description": "Kazakhstan and Kyrgyzstan pressed Moscow to return citizens who were recruited into the Russian military under civilian job pretenses.",
+      "lat": 56.85,
+      "lng": 37.620000000000005,
+      "severity": 2,
+      "location": "Moscow, Russia",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/kyrgyzstan-foreign-ministry-bishkek.jpg?ve=1&tl=1",
+      "ts": 1796433969000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report"
+          }
+        ]
+      }
+    },
     {
       "id": "4eedfeb672ac",
       "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
@@ -38,52 +139,47 @@
     {
       "id": "7471dcf89cff",
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "description": "An explosion at a Russian nuclear weapons development facility resulted in five deaths, though officials claim no further threat.",
+      "description": "An explosion occurred at a Russian nuclear weapons development and research facility, killing five people.",
       "lat": 55.93,
       "lng": 43.34,
-      "severity": 4,
+      "severity": 3,
       "location": "Sarov, Russia",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
       "ts": 1796408392000,
       "coverage": {
-        "left": 0,
-        "center": 5,
+        "left": 2,
+        "center": 2,
         "right": 1,
-        "total": 6,
+        "total": 5,
         "buckets": {
           "left": 0,
-          "lean_left": 0,
-          "center": 5,
+          "lean_left": 2,
+          "center": 2,
           "lean_right": 0,
           "right": 1
         },
         "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/"
+          },
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/nightly-news/video/deadly-blast-at-russian-nuclear-facility-274692677653"
+          },
           {
             "n": "BBC World",
             "b": "center",
             "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/"
-          },
-          {
             "n": "Sky News World",
             "b": "center",
             "u": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
-          },
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/"
-          },
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/world/five-dead-russian-nuclear-arms-research-facility-after-ammunition-explosion-6605751"
           },
           {
             "n": "Daily Star World",
@@ -127,6 +223,39 @@
             "n": "ABC News International",
             "b": "lean_left",
             "u": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3316432d18fd",
+      "title": "Trump Touts TSMC Investment in US Chip Plant to Support AI Boom",
+      "description": "President Trump highlighted a new TSMC‑backed chip manufacturing facility in Arizona as a boost for the U.S. AI industry.",
+      "lat": 32.22,
+      "lng": -110.97,
+      "severity": 2,
+      "location": "Tucson, Arizona, USA",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+      "image": null,
+      "ts": 1796407570000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet"
           }
         ]
       }
@@ -7874,105 +8003,6 @@
             "n": "GNews Geopolitics",
             "b": "center",
             "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXk4clBMd2ltVDE1T2tJSlJRLUs5dTIzUTVXVVRkVWNMUTRzMEVFR2ZvVHNUelRhZXB5WDZGU2lmV2p3VDIzSWNwdVVRbnl3Y0JCWXQ1VnAtRmQwZWxsdU9GSDJ1ajh3U1pCRDMwRDdTblBYMUs4RE1udnNzSkU1alhwQm1QNHo3aF91M0Zod1JsNVV4RllPcHdkdEoySUxsRkhIZ2x5STF2LWdEbWF4M1czUUNySWJDdGc?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "431b4d5d95b5",
-      "title": "NATO Presence in East Asia Region Aims at Countering China - Lavrov",
-      "description": "Russian FM Lavrov said NATO’s presence in East Asia is intended to counter China, speaking from Manila.",
-      "lat": 14.6,
-      "lng": 120.98000000000002,
-      "severity": 2,
-      "location": "Manila, Philippines",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261117/nato-presence-in-east-asia-region-aims-at-countering-china---lavrov-1125082860.html",
-      "image": "https://cdn.imgsputnikglobe.com/img/07ea/09/16/1124771122_0:0:3075:1730_600x0_80_0_0_ad654becedf6b4c8136179fea918deef.jpg",
-      "ts": 1794909344000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261117/nato-presence-in-east-asia-region-aims-at-countering-china---lavrov-1125082860.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ed32ad0201c7",
-      "title": "Dutch Coalition Makes New Deal to Avoid Government Collapse",
-      "description": "Three governing parties reached a deal to keep the Dutch cabinet functioning and prevent a collapse.",
-      "lat": 52.07,
-      "lng": 4.3,
-      "severity": 2,
-      "location": "The Hague, Netherlands",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/dutch-coalition-announces-new-deal-to-avoid-government-collapse",
-      "image": null,
-      "ts": 1794907311000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-11-17/dutch-coalition-announces-new-deal-to-avoid-government-collapse"
-          }
-        ]
-      }
-    },
-    {
-      "id": "62b89730a6c8",
-      "title": "Yemeni army reports 661 attacks on Houthis as group advances towards Aden",
-      "description": "Yemen’s government forces say they have repelled 661 Houthi attacks, reporting 173 Houthi fighters killed or wounded while defending Aden.",
-      "lat": 13.885,
-      "lng": 45.018,
-      "severity": 4,
-      "location": "Aden, Yemen",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/17/yemen-army-reports-661-attacks-on-houthis-amid-houthi-push-towards-aden?traffic_source=rss",
-      "image": null,
-      "ts": 1794879493000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/11/17/yemen-army-reports-661-attacks-on-houthis-amid-houthi-push-towards-aden?traffic_source=rss"
           }
         ]
       }
