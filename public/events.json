@@ -1,7 +1,73 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T18:56:59.524932+00:00",
+  "updated": "2026-12-06T00:55:21.482404+00:00",
   "events": [
+    {
+      "id": "b8d0e34b3bd3",
+      "title": "Kiev uses UK’s Skynet satellites to strike Novorossiya and Crimea — expert",
+      "description": "Ukrainian forces reportedly employed UK Skynet satellite data to conduct strikes on Russian‑held territories in Novorossiya and Crimea.",
+      "lat": 44.62,
+      "lng": 33.52,
+      "severity": 4,
+      "location": "Sevastopol, Crimea",
+      "source": "TASS",
+      "url": "https://tass.com/defense/2230227",
+      "image": null,
+      "ts": 1796517562000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/defense/2230227"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a6be4bd1bb1",
+      "title": "Hezbollah leader vows more protests after Beirut clashes erupt over group’s arms",
+      "description": "Hezbollah’s Naim Qassem urged the Lebanese government to stop curbing the group’s weapons after days of clashes with security forces.",
+      "lat": 33.89,
+      "lng": 35.5,
+      "severity": 3,
+      "location": "Beirut, Lebanon",
+      "source": "Washington Post World",
+      "url": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
+      "image": null,
+      "ts": 1796506200000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
+          }
+        ]
+      }
+    },
     {
       "id": "248220807fed",
       "title": "Lavrov: “Non permetteremo mai che l'Ucraina entri nella Nato”",
@@ -142,6 +208,115 @@
             "n": "Channel News Asia",
             "b": "center",
             "u": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986"
+          }
+        ]
+      }
+    },
+    {
+      "id": "22071ea15094",
+      "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+      "description": "Iran’s Khatam al‑Anbiya Central Headquarters reported that a U.S. F‑16 crashed in the Strait of Hormuz, attributing the incident to friendly fire.",
+      "lat": 26.57,
+      "lng": 58.15520000000001,
+      "severity": 3,
+      "location": "Strait of Hormuz",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+      "image": "http://images.euronews.com/articles/stories/10/02/21/04/640x360_cmsv2_e0e4386c-cbe0-5ffc-bd03-7db867374138-10022104.jpg?1796476677",
+      "ts": 1796490124000,
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1b01896feab",
+      "title": "Cuba‑U.S. tensions spike after Cuban airspace incursion and Trump’s promise of freedom ‘coming soon’",
+      "description": "A plane from Florida dropped anti‑government leaflets over Havana, heightening diplomatic tensions between Cuba and the United States.",
+      "lat": 24.22,
+      "lng": -80.4748,
+      "severity": 2,
+      "location": "Havana, Cuba",
+      "source": "IBTimes",
+      "url": "https://www.ibtimes.com/cuba-us-tensions-leaflets-dropped-over-havana-3810554",
+      "image": null,
+      "ts": 1796481571000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/cuba-us-tensions-leaflets-dropped-over-havana-3810554"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b74d082ab04a",
+      "title": "Mercosur voices concern over EU restrictive trade measures",
+      "description": "Mercosur presidents expressed concern in the joint declaration of Friday's summit in Montevideo over the European Union's restrictive trade measures.",
+      "lat": -34.9,
+      "lng": -56.16,
+      "severity": 2,
+      "location": "Montevideo, Uruguay",
+      "source": "MercoPress",
+      "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "image": "https://en.mercopress.com/data/cache/noticias/112336/100x80/merc-.jpeg",
+      "ts": 1796468280000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "MercoPress",
+            "b": "center",
+            "u": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
           }
         ]
       }
@@ -309,6 +484,39 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2de5d6f6fc15",
+      "title": "China releases video of new humanoid robot soldier as rivalry with U.S. tech expands",
+      "description": "Chinese state media released video of a new humanoid robot soldier ahead of its annual international aviation and aerospace exhibition and announced export controls on such robots.",
+      "lat": 41.0,
+      "lng": 118.30520000000001,
+      "severity": 2,
+      "location": "Beijing, China",
+      "source": "NBC News World",
+      "url": "https://www.nbcnews.com/video/china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands-274696773534",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796432942368_now_hallie_china_robot_soldier_261204_S3_1920x1080-w1q1ig.jpg",
+      "ts": 1796432948000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/video/china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands-274696773534"
           }
         ]
       }
@@ -7770,234 +7978,6 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/11/australia-sanctions-israeli-settlers-organisations-over-west-bank-expansion"
-          }
-        ]
-      }
-    },
-    {
-      "id": "033dbf08da4f",
-      "title": "U.S. launches strikes on Iran's Qeshm Island in Strait of Hormuz",
-      "description": "U.S. forces carried out missile strikes on Iran's Qeshm Island after Tehran attacked U.S. radar systems in Bahrain.",
-      "lat": 27.65,
-      "lng": 55.879999999999995,
-      "severity": 4,
-      "location": "Qeshm Island, Iran",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-us-nuclear-oil-strait-of-hormuz/",
-      "image": null,
-      "ts": 1794959940000,
-      "coverage": {
-        "left": 2,
-        "center": 2,
-        "right": 3,
-        "total": 7,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 2,
-          "lean_right": 1,
-          "right": 2
-        },
-        "sources": [
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/live-updates/iran-war-us-nuclear-oil-strait-of-hormuz/"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/national/indian-national-missing-after-attacks-on-commercial-vessel-in-strait-of-hormuz/article71714331.ece"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/middle-east/2026/1118/1599631-iran-us/"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGVKcXlHY1EycS1qaFBrcVduLWwzS1B4RmhJeDg5eFlxR0FIeVNFclFqZVczdXFBVGVLa0xpcHZXZkVWa3JEeHJxVXA5YWxVa3YtejhlaHd1T1JmWDd1NHp3V1E1SEdsS0tkOEc2bVpZNER2elNveGdNTk9xanNjSDZZM2NwSXhULUVPSk84TW1JRFJUbkRRZVBYN2JHd0NnQkYxN0hhVDhVaVYzUEtlTGUwUUpuZw?oc=5"
-          },
-          {
-            "n": "New York Post",
-            "b": "lean_right",
-            "u": "https://nypost.com/2026/11/18/world-news/crew-evacuates-from-oil-tanker-after-projectile-attack-near-strait-of-hormuz/"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/us-carries-out-self-defense-strike-irgc-missile-launch-site-qeshm-island"
-          },
-          {
-            "n": "Breitbart",
-            "b": "right",
-            "u": "https://www.breitbart.com/politics/2026/11/17/u-s-fighter-jets-strike-irgc-missile-site-on-qeshm-island-after-drone-attack-on-u-s-base-in-bahrain/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3757efe2a09f",
-      "title": "Moldova closes airspace after seven drone incursions",
-      "description": "Moldovan president ordered a temporary closure of national airspace following a series of unauthorized drone flights, blaming Russia.",
-      "lat": 47.01,
-      "lng": 28.86,
-      "severity": 3,
-      "location": "Chișinău, Moldova",
-      "source": "IBTimes",
-      "url": "https://www.ibtimes.com/moldova-airspace-closed-seven-drones-russia-blamed-3809891",
-      "image": null,
-      "ts": 1794955269000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "IBTimes",
-            "b": "center",
-            "u": "https://www.ibtimes.com/moldova-airspace-closed-seven-drones-russia-blamed-3809891"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8160ef4cc980",
-      "title": "COP31 and Türkiye’s growing role in global politics",
-      "description": "Il vertice climatico COP31 si svolge ad Antalya, riunendo leader mondiali per accordi sulla lotta al cambiamento climatico.",
-      "lat": 36.91,
-      "lng": 30.7,
-      "severity": 1,
-      "location": "Antalya, Turchia",
-      "source": "Daily Sabah",
-      "url": "https://www.dailysabah.com/opinion/columns/cop31-and-turkiyes-growing-role-in-global-politics",
-      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/17/470768.jpg",
-      "ts": 1794949500000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Daily Sabah",
-            "b": "lean_right",
-            "u": "https://www.dailysabah.com/opinion/columns/cop31-and-turkiyes-growing-role-in-global-politics"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b7bc3fb012da",
-      "title": "‘I admire you’: Transcript of Biden’s final call with Netanyahu clashes with his memoir - exclusive",
-      "description": "President Joe Biden praised Israeli Prime Minister Benjamin Netanyahu in a phone call, despite ongoing disputes over the war and weapons supplies.",
-      "lat": 32.88,
-      "lng": 37.12520000000001,
-      "severity": 3,
-      "location": "Jerusalem, Israel",
-      "source": "Jerusalem Post",
-      "url": "https://www.jpost.com/american-politics/article-915228",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3036,w_4554/746249",
-      "ts": 1794946911000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/american-politics/article-915228"
-          }
-        ]
-      }
-    },
-    {
-      "id": "616833477d9f",
-      "title": "Shenzhen Prepares to Host the APEC 2026 Summit",
-      "description": "La 33ª riunione dei leader dell'APEC si terrà a Shenzhen, promuovendo la cooperazione economica nella regione Asia‑Pacifico.",
-      "lat": 22.54,
-      "lng": 114.06,
-      "severity": 1,
-      "location": "Shenzhen, Cina",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261117/shenzhen-prepares-to-host-the-apec-2026-summit-1125086555.html",
-      "image": "https://cdn.imgsputnikglobe.com/img/07ea/0b/11/1125084216_0:161:3070:1888_600x0_80_0_0_b7c0f9c3876f5a7ac1fe48c82988328d.jpg",
-      "ts": 1794946028000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261117/shenzhen-prepares-to-host-the-apec-2026-summit-1125086555.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "980f7d079a06",
-      "title": "UN Counts 4,595 Killed in Haiti This Year",
-      "description": "The UN human‑rights office reported 4,595 deaths and 2,050 injuries in Haiti, warning that gang violence is escalating.",
-      "lat": 19.64,
-      "lng": -72.34,
-      "severity": 3,
-      "location": "Port‑au‑Prince, Haiti",
-      "source": "Rio Times",
-      "url": "https://www.riotimesonline.com/haiti-un-counts-4595-killed-gang-violence-2026/",
-      "image": null,
-      "ts": 1794939985000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Rio Times",
-            "b": "center",
-            "u": "https://www.riotimesonline.com/haiti-un-counts-4595-killed-gang-violence-2026/"
           }
         ]
       }
