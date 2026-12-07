@@ -1,7 +1,126 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T17:48:49.288805+00:00",
+  "updated": "2026-12-07T00:07:41.605112+00:00",
   "events": [
+    {
+      "id": "01084b21dc04",
+      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+      "description": "U.S. forces disabled the Iran‑linked tanker M/T Fogas in the Gulf of Oman after the crew ignored repeated American warnings.",
+      "lat": 22.0,
+      "lng": 58.0,
+      "severity": 4,
+      "location": "Gulf of Oman",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/centcom-disables-tanker-oman.jpg?ve=1&tl=1",
+      "ts": 1796599059000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "The Hill",
+            "b": "center",
+            "u": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "84b83421d196",
+      "title": "Eisenkot says he's ready to form Israeli government, ousting Netanyahu",
+      "description": "Former chief of staff Gadi Eisenkot announced he has enough support to form an emergency minority government in Israel.",
+      "lat": 32.88,
+      "lng": 35.22,
+      "severity": 2,
+      "location": "Jerusalem, Israel",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "ts": 1796597026000,
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+          },
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+          },
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/eisenkot-forms-israel-government-coalition-deadline-3810564"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b6adff945a4a",
+      "title": "Downing of U.S. F‑16 fighter jet confirmed as friendly fire near Strait of Hormuz",
+      "description": "A U.S. Air Force F‑16 crashed after being mistakenly targeted by another American aircraft; the pilot ejected safely.",
+      "lat": 26.57,
+      "lng": 56.25,
+      "severity": 3,
+      "location": "Strait of Hormuz",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+      "image": null,
+      "ts": 1796590875000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+          },
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
+          }
+        ]
+      }
+    },
     {
       "id": "c68fd18523da",
       "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
@@ -206,6 +325,39 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-warns-against-escalation-after-pro-hezbollah-protests"
+          }
+        ]
+      }
+    },
+    {
+      "id": "63fe2b0e26f0",
+      "title": "Egypt launches 'Industry Sun' initiative to install 1 GW of solar power in factories",
+      "description": "The Egyptian Ministry of Industry announced financing for solar plants totalling 1,000 MW to power manufacturing facilities.",
+      "lat": 30.04,
+      "lng": 31.24,
+      "severity": 2,
+      "location": "Cairo, Egypt",
+      "source": "Egypt Independent",
+      "url": "https://www.egyptindependent.com/egypt-launches-initiative-to-utilize-solar-power-in-factories/",
+      "image": null,
+      "ts": 1796567319000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Egypt Independent",
+            "b": "center",
+            "u": "https://www.egyptindependent.com/egypt-launches-initiative-to-utilize-solar-power-in-factories/"
           }
         ]
       }
@@ -7666,178 +7818,6 @@
             "n": "Japan Times",
             "b": "center",
             "u": "https://www.japantimes.co.jp/news/2026/11/19/world/saudi-yemen-campaign-2027/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "cee623a489e4",
-      "title": "Defense Secretary Hegseth announces re‑established U.S.–Venezuela military ties",
-      "description": "U.S. Defense Secretary Pete Hegseth visited Caracas and announced the renewal of bilateral military cooperation with Venezuela.",
-      "lat": 11.58,
-      "lng": -66.9,
-      "severity": 2,
-      "location": "Caracas, Venezuela",
-      "source": "IBTimes",
-      "url": "https://www.ibtimes.com/heseth-us-venezuela-military-partnership-3809939",
-      "image": null,
-      "ts": 1795038704000,
-      "coverage": {
-        "left": 1,
-        "center": 3,
-        "right": 1,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 3,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/11/18/hegseth-makes-surprise-appearance-venezuela-renews-military-partnership/"
-          },
-          {
-            "n": "IBTimes",
-            "b": "center",
-            "u": "https://www.ibtimes.com/heseth-us-venezuela-military-partnership-3809939"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/us-pentagon-chief-hegseth-signs-military-deal-in-venezuela/a-79985607?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "MercoPress",
-            "b": "center",
-            "u": "https://en.mercopress.com/2026/11/19/us-and-venezuela-restore-military-cooperation-with-hegseth-s-surprise-visit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261118/us-venezuela-sign-agreement-to-resume-deepen-defense-partnership---hegseth-1125099554.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e54e21ddecb5",
-      "title": "Israeli troops launch ground operation in central Gaza",
-      "description": "Israel began a rare ground offensive in central Gaza, intensifying fighting in the enclave.",
-      "lat": 31.52,
-      "lng": 34.46000000000001,
-      "severity": 4,
-      "location": "Gaza City, Gaza Strip",
-      "source": "Sky News World",
-      "url": "https://news.sky.com/story/israeli-troops-launch-ground-operation-in-central-gaza-13613724",
-      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-palestinians-gaza_7409882.jpg?20261118205348",
-      "ts": 1795033740000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/israeli-troops-launch-ground-operation-in-central-gaza-13613724"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8cc83264c432",
-      "title": "US, Venezuela Sign Agreement to Resume, Deepen Defense Partnership - Hegseth",
-      "description": "Washington and Caracas signed a new defense cooperation pact, expanding joint military activities.",
-      "lat": 38.9,
-      "lng": -77.04,
-      "severity": 1,
-      "location": "Washington, D.C., USA",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261118/us-venezuela-sign-agreement-to-resume-deepen-defense-partnership---hegseth-1125099554.html",
-      "image": null,
-      "ts": 1795028176000,
-      "coverage": {
-        "left": 1,
-        "center": 2,
-        "right": 2,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 2,
-          "lean_right": 0,
-          "right": 2
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/us-announces-military-cooperation-agreement-with-venezuela-12346175#publisher=newsstand"
-          },
-          {
-            "n": "IBTimes",
-            "b": "center",
-            "u": "https://www.ibtimes.com/heseth-us-venezuela-military-partnership-3809939"
-          },
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/international/article-915375"
-          },
-          {
-            "n": "OAN",
-            "b": "right",
-            "u": "https://www.oann.com/newsroom/hegseth-announces-new-military-cooperation-agreement-with-venezuela-to-fight-narcoterrorism/"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261118/us-venezuela-sign-agreement-to-resume-deepen-defense-partnership---hegseth-1125099554.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6680eec0f3f0",
-      "title": "Israeli forces launch new military operation in central Gaza",
-      "description": "Israeli troops advanced west of the Yellow Line, initiating a new offensive in central Gaza.",
-      "lat": 30.4174,
-      "lng": 34.879999999999995,
-      "severity": 3,
-      "location": "Deir al‑Balah, Gaza Strip",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/israeli-forces-launch-new-military-operation-in-central-gaza?traffic_source=rss",
-      "image": null,
-      "ts": 1795025562000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/video/newsfeed/2026/11/18/israeli-forces-launch-new-military-operation-in-central-gaza?traffic_source=rss"
           }
         ]
       }
