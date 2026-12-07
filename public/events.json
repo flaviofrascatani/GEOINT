@@ -1,41 +1,132 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T00:07:41.605112+00:00",
+  "updated": "2026-12-07T08:53:28.030906+00:00",
   "events": [
     {
       "id": "01084b21dc04",
-      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
-      "description": "U.S. forces disabled the Iran‑linked tanker M/T Fogas in the Gulf of Oman after the crew ignored repeated American warnings.",
+      "title": "US military disables LPG tanker in Gulf of Oman",
+      "description": "U.S. forces reported they disabled a liquefied petroleum gas tanker in the Gulf of Oman during an operation against perceived threats.",
       "lat": 22.0,
       "lng": 58.0,
-      "severity": 4,
+      "severity": 2,
       "location": "Gulf of Oman",
-      "source": "Fox News World",
-      "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/centcom-disables-tanker-oman.jpg?ve=1&tl=1",
-      "ts": 1796599059000,
+      "ts": 1796630855000,
       "coverage": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 1,
         "total": 2,
         "buckets": {
           "left": 0,
-          "lean_left": 0,
-          "center": 1,
+          "lean_left": 1,
+          "center": 0,
           "lean_right": 0,
           "right": 1
         },
         "sources": [
           {
-            "n": "The Hill",
-            "b": "center",
-            "u": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss"
           },
           {
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a536eae155d2",
+      "title": "UN raises 2027 humanitarian aid appeal to $37 billion",
+      "description": "The United Nations announced a $37 billion appeal for 2027 to address Ebola, El Niño‑related needs and other humanitarian crises.",
+      "lat": 46.2,
+      "lng": 6.14,
+      "severity": 1,
+      "location": "Geneva, Switzerland",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/un-raises-2027-aid-appeal-37-billion-ebola-el-nino-fuel-needs",
+      "image": null,
+      "ts": 1796622389000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/un-raises-2027-aid-appeal-37-billion-ebola-el-nino-fuel-needs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c144491d8db7",
+      "title": "Israel’s Eisenkot says he has votes to form new government",
+      "description": "Gadi Eisenkot announced he secured a parliamentary majority to replace Netanyahu and form an emergency coalition government.",
+      "lat": 32.88,
+      "lng": 37.12520000000001,
+      "severity": 3,
+      "location": "Jerusalem, Israel",
+      "source": "Washington Post World",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+      "image": null,
+      "ts": 1796599934000,
+      "coverage": {
+        "left": 2,
+        "center": 4,
+        "right": 0,
+        "total": 6,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 4,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/benjamin-netanyahu-eisenkot-israel-government-37950749"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Google News Top",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu-0"
           }
         ]
       }
@@ -259,6 +350,39 @@
             "n": "Sputnik International",
             "b": "right",
             "u": "https://sputnikglobe.com/20261206/russia-sees-no-prospects-for-restoring-dialogue-under-austrias-current-govt---ambassador-1125199367.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "562c209664e6",
+      "title": "Houthi rebels hit a skyscraper in Riyadh",
+      "description": "Houthi militants launched a missile that struck a high‑rise building in Saudi Arabia’s capital, Riyadh.",
+      "lat": 24.71,
+      "lng": 46.68,
+      "severity": 4,
+      "location": "Riyadh, Saudi Arabia",
+      "source": "HuffPost World",
+      "url": "https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed",
+      "image": null,
+      "ts": 1796572492000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 1,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "HuffPost World",
+            "b": "left",
+            "u": "https://www.huffpost.com/entry/ap-ml-saudi-arabia-attack-houthi-rebels-skyscraper_n_6b158461e4b0a71739b248ed"
           }
         ]
       }
@@ -2171,6 +2295,39 @@
             "n": "All Africa",
             "b": "center",
             "u": "https://allafrica.com/stories/202611300246.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0bb2f431f669",
+      "title": "DER SPIEGEL reporter attacked by Israeli settlers in West Bank",
+      "description": "A DER SPIEGEL journalist and a colleague were assaulted by Israeli settlers while reporting in the West Bank.",
+      "lat": 31.9,
+      "lng": 35.19999999999999,
+      "severity": 3,
+      "location": "Ramallah, West Bank",
+      "source": "Der Spiegel International",
+      "url": "https://www.spiegel.de/international/world/in-house-der-spiegel-reporter-attacked-by-settlers-in-west-bank-a-49c63fa5-4585-4357-aef3-f95d1edc3989#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/8be0137d-c550-411c-9250-2e9ca34c7dcd_w520_r2.08_fpx44.99_fpy65.22.jpg",
+      "ts": 1796040780000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Der Spiegel International",
+            "b": "lean_left",
+            "u": "https://www.spiegel.de/international/world/in-house-der-spiegel-reporter-attacked-by-settlers-in-west-bank-a-49c63fa5-4585-4357-aef3-f95d1edc3989#ref=rss"
           }
         ]
       }
@@ -7541,283 +7698,6 @@
             "n": "GNews Geopolitics",
             "b": "center",
             "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJKZlBDZjNDUjB0VmpPUF9XVHVhdFhFYjI2ZlRsSGFrZEFSQTlCcVo1Zzh1cUJ0b202YVRMRlRxdnBMM1h6UkhZa0MxZFotQWNzanRIWjAyNUlxdlZNRkxQSVFwUTZXdUZIbnNQRmtVdjhPMnpKajRfNkxUUzc0aFpESXp2Q0ZhM2hCeTR5b0VlOEpNUVVlMHFpNzRHaW96dzVCbkdqMWVDQ1Nkak9BRFAwZ2ZBMnc5MDN2RmtiNFpLcEtVUC1HbFlVLU1DQVdheUxN?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "dcd5ec1f6b6b",
-      "title": "Europe tightens sanctions on Russia, America loosens them",
-      "description": "EU countries imposed additional economic sanctions on Moscow, while the U.S. eased some measures.",
-      "lat": 55.75,
-      "lng": 37.620000000000005,
-      "severity": 3,
-      "location": "Moscow, Russia",
-      "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkxzUWdBcFpHVy01Y3hvOURnd0drNUZuWW9rWC1QQk5GQVV0blFhU0ZnZVFpY2JWaVZrUlVhZ0pOV2hkVmNtUUZ0ODIyVGtxUWx6RU9LNWhJcDJNTjhCYVlvODk2eWYwRHRnbnE0NFAwOGdaQ1BsTFdSWUVFSFBzaHJaVWxDc3NSRF9ZRFVqTk1TdzZTWmNCUDhqLUJsN19YUTl1YUNPMEY0MTNnenN2aHNUeklwdw?oc=5",
-      "image": null,
-      "ts": 1795082603000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "GNews Geopolitics",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkxzUWdBcFpHVy01Y3hvOURnd0drNUZuWW9rWC1QQk5GQVV0blFhU0ZnZVFpY2JWaVZrUlVhZ0pOV2hkVmNtUUZ0ODIyVGtxUWx6RU9LNWhJcDJNTjhCYVlvODk2eWYwRHRnbnE0NFAwOGdaQ1BsTFdSWUVFSFBzaHJaVWxDc3NSRF9ZRFVqTk1TdzZTWmNCUDhqLUJsN19YUTl1YUNPMEY0MTNnenN2aHNUeklwdw?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b59e4cf0e3aa",
-      "title": "Trump, Xi, Putin open unprecedented trilateral meeting in Shenzhen",
-      "description": "U.S., Chinese and Russian leaders met in Shenzhen for a historic summit to discuss nuclear arms and bilateral relations.",
-      "lat": 23.65,
-      "lng": 115.96519999999998,
-      "severity": 2,
-      "location": "Shenzhen, China",
-      "source": "Daily Sabah",
-      "url": "https://www.dailysabah.com/world/asia-pacific/trump-xi-putin-open-unprecedented-trilateral-meeting-in-shenzen",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261106-Xi-Trump-Putin-vsb-1846-405edd.jpg",
-      "ts": 1795077180000,
-      "coverage": {
-        "left": 9,
-        "center": 16,
-        "right": 10,
-        "total": 35,
-        "buckets": {
-          "left": 1,
-          "lean_left": 8,
-          "center": 16,
-          "lean_right": 3,
-          "right": 7
-        },
-        "sources": [
-          {
-            "n": "HuffPost World",
-            "b": "left",
-            "u": "https://www.huffpost.com/entry/ukraine-crimea-bridge-destroyed-putin-kerch_n_6afc9f05e4b02da00c022679"
-          },
-          {
-            "n": "The Guardian World",
-            "b": "lean_left",
-            "u": "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china"
-          },
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/video/trump-meets-with-putin-in-china-273789509665"
-          },
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/"
-          },
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/historic-xi-jinping-donald-trump-vladimir-putin-meeting-begins-in-china-12348331#publisher=newsstand"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/trump-putin-xi-meeting-moment-37892641"
-          },
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/video/newsfeed/2026/11/19/its-my-friend-moment-trump-greets-putin-at-china-summit?traffic_source=rss"
-          },
-          {
-            "n": "Le Monde English",
-            "b": "lean_left",
-            "u": "https://www.lemonde.fr/en/opinion/article/2026/11/18/xi-trump-putin-summit-the-words-of-the-absent-will-weigh-as-much-on-world-affairs-as-those-of-the-present_6783758_23.html"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/donald-trump-xi-jinping-vladimir-putin-trilateral-meeting-in-shenzhen-live-updates-november-19-2026/article71718525.ece"
-          },
-          {
-            "n": "CNBC World",
-            "b": "center",
-            "u": "https://www.cnbc.com/2026/11/19/trump-xi-putin-china-apec-.html"
-          },
-          {
-            "n": "Axios",
-            "b": "center",
-            "u": "https://www.axios.com/2026/11/18/trump-putin-china-meeting-ukraine"
-          },
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/fcf6d27b-a04c-4cef-8b03-ce2423566f1f"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/asia-pacific/20261119-xi-trump-putin-talks-live-china-us-russia-leaders-hold-landmark-three-way-meeting"
-          },
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/international/article-915395"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JaDV1Q0dGNjZ3bW8xZEFsR3hsRzFlb1dFUGFoUFlxejBDaUNyeHZqRnpyZkRTTkhHSWFNU2IxeWhoV0M0c1p5ZEcyMmRFMmpJb2R2TmxB?oc=5"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/videos/2026-11-19/daybreak-europe-11-19-2026-video"
-          },
-          {
-            "n": "AGI Estero",
-            "b": "center",
-            "u": "https://www.agi.it/estero/news/2026-11-19/valigetta-nucleare-putin-cheget-40094498/"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/chinas-xi-host-historic-summit-trump-putin"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/11/19/china-xi-trump-and-putin-gather-ahead-of-trilateral-summit/"
-          },
-          {
-            "n": "Nikkei Asia",
-            "b": "center",
-            "u": "https://asia.nikkei.com/politics/international-relations/apec/trump-xi-and-putin-hold-historic-trilateral-meeting"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec"
-          },
-          {
-            "n": "Yonhap News",
-            "b": "center",
-            "u": "https://en.yna.co.kr/view/AEN20261119001353315"
-          },
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/east-asia/trump-xi-putin-trilateral-talks-apec-shenzhen-6563591"
-          },
-          {
-            "n": "Straits Times Asia",
-            "b": "center",
-            "u": "https://www.straitstimes.com/asia/ukraine-was-main-topic-at-trump-putin-meeting-kremlin-says"
-          },
-          {
-            "n": "MercoPress",
-            "b": "center",
-            "u": "https://en.mercopress.com/2026/11/18/xi-and-putin-reaffirm-their-alliance-on-the-eve-of-the-first-three-way-summit-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-          },
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/world/2221061"
-          },
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/649007-putin-trump-xi-historic-meeting/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          },
-          {
-            "n": "Daily Sabah",
-            "b": "lean_right",
-            "u": "https://www.dailysabah.com/world/asia-pacific/trump-xi-putin-open-unprecedented-trilateral-meeting-in-shenzen"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/kim-jong-un-nuclear-buildup-sparks-serious-concern-trump-xi-putin-summit"
-          },
-          {
-            "n": "Daily Express World",
-            "b": "right",
-            "u": "https://www.express.co.uk/news/world/2267479/trumps-chilling-three-word-remark-leaves"
-          }
-        ]
-      }
-    },
-    {
-      "id": "31b8a11812a2",
-      "title": "Bukele gets hero’s welcome in Haiti after gang crackdown",
-      "description": "Thousands gathered in Port‑au‑Prince to thank Salvadoran President Nayib Bukele for sending troops to combat violent gangs in Haiti.",
-      "lat": 18.54,
-      "lng": -72.34,
-      "severity": 3,
-      "location": "Port‑au‑Prince, Haiti",
-      "source": "Fox News World",
-      "url": "https://www.foxnews.com/world/bukele-gets-heros-welcome-thousands-rally-haiti-gang-crackdown",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/haiti-march.jpg?ve=1&tl=1",
-      "ts": 1795054356000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/bukele-gets-heros-welcome-thousands-rally-haiti-gang-crackdown"
-          }
-        ]
-      }
-    },
-    {
-      "id": "93bb865ac982",
-      "title": "Saudis preparing for Yemen campaign to last well into 2027",
-      "description": "Saudi officials say the Yemen front will remain active for up to six months, extending the conflict into 2027.",
-      "lat": 25.81,
-      "lng": 48.585199999999986,
-      "severity": 3,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/19/world/saudi-yemen-campaign-2027/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/574883.JPG",
-      "ts": 1795050120000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/11/19/world/saudi-yemen-campaign-2027/"
           }
         ]
       }
