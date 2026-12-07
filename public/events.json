@@ -1,7 +1,220 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T08:53:28.030906+00:00",
+  "updated": "2026-12-07T22:45:29.931372+00:00",
   "events": [
+    {
+      "id": "c21cf8a90d23",
+      "title": "Air defenses shoot down missile launched toward Riyadh",
+      "description": "Saudi air defenses intercepted a missile heading for the capital, preventing potential casualties.",
+      "lat": 25.81,
+      "lng": 46.68000000000001,
+      "severity": 3,
+      "location": "Riyadh, Saudi Arabia",
+      "source": "TASS",
+      "url": "https://tass.com/world/2230967",
+      "image": null,
+      "ts": 1796683113000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2230967"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ff7ec463531e",
+      "title": "Qatar loses billions after Iranian missile strikes knock out LNG capacity",
+      "description": "Iranian missiles damaged two processing units, cutting 17% of Qatar’s LNG export capacity and causing massive economic loss.",
+      "lat": 25.28,
+      "lng": 51.53,
+      "severity": 3,
+      "location": "Doha, Qatar",
+      "source": "IBTimes",
+      "url": "https://www.ibtimes.com/iranian-strikes-qatar-lng-capacity-repairs-2029-3810595",
+      "image": null,
+      "ts": 1796680981000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/iranian-strikes-qatar-lng-capacity-repairs-2029-3810595"
+          }
+        ]
+      }
+    },
+    {
+      "id": "338753f031e5",
+      "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+      "description": "Houthis reported that Saudi airstrikes killed nine people following a symbolic attack on a Riyadh skyscraper.",
+      "lat": 15.23,
+      "lng": 44.9726,
+      "severity": 3,
+      "location": "Taiz, Yemen",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+      "image": "https://c.ndtvimg.com/2026-11/u5r31ces_saudi-strikes-yemen_625x300_07_November_26.jpeg",
+      "ts": 1796679026000,
+      "coverage": {
+        "left": 3,
+        "center": 1,
+        "right": 0,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 3,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "New York Times World",
+            "b": "lean_left",
+            "u": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+          },
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "735992b91203",
+      "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+      "description": "Germany’s BND plans to provide Ukraine with targeting intelligence for strikes deep inside Russia.",
+      "lat": 50.45,
+      "lng": 30.52000000000001,
+      "severity": 2,
+      "location": "Kyiv, Ukraine",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/refinery-attack.jpg?ve=1&tl=1",
+      "ts": 1796677903000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7556138211c9",
+      "title": "UK pledges more long-range missiles for Ukraine",
+      "description": "Britain will supply Ukraine with additional Storm Shadow cruise missiles starting in January.",
+      "lat": 50.45,
+      "lng": 32.42519999999999,
+      "severity": 2,
+      "location": "Kyiv, Ukraine",
+      "source": "RT News",
+      "url": "https://rt-english.com/news/649794-uk-cruise-missiles-supplies-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "image": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b1714ec2030277cd77ca262.jpg",
+      "ts": 1796677581000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/649794-uk-cruise-missiles-supplies-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a357bfde7a04",
+      "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions",
+      "description": "ICC member states passed a resolution aimed at reducing the impact of impending US sanctions.",
+      "lat": 38.9,
+      "lng": -75.1348,
+      "severity": 2,
+      "location": "Washington, USA",
+      "source": "GNews Geopolitics",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVJnZDRqSWp4ZlNBUHFuaXFaeklDdEQtZDA3dFdhT0ZTYWlGcXhTMUJLNFRhUmM1b0tFbDVSRHUxdm44MDNSeEt5eG1PbWZOMTNBUkF0SlJNbHA2QWVzQ01Ta1UwQXllWDRpbTF1aHAwUjFyVWMxVi1rREtaVmFRWDhDRFFBUTYwV0VBYXFESm96NER4QmxiSVpPQ1d6SDVDcV8tVVctdXBDcjB5b1B1VmxkMA?oc=5",
+      "image": null,
+      "ts": 1796665133000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "GNews Geopolitics",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVJnZDRqSWp4ZlNBUHFuaXFaeklDdEQtZDA3dFdhT0ZTYWlGcXhTMUJLNFRhUmM1b0tFbDVSRHUxdm44MDNSeEt5eG1PbWZOMTNBUkF0SlJNbHA2QWVzQ01Ta1UwQXllWDRpbTF1aHAwUjFyVWMxVi1rREtaVmFRWDhDRFFBUTYwV0VBYXFESm96NER4QmxiSVpPQ1d6SDVDcV8tVVctdXBDcjB5b1B1VmxkMA?oc=5"
+          }
+        ]
+      }
+    },
     {
       "id": "01084b21dc04",
       "title": "US military disables LPG tanker in Gulf of Oman",
@@ -2627,49 +2840,6 @@
             "n": "Jerusalem Post",
             "b": "center",
             "u": "https://www.jpost.com/israel-news/article-916523"
-          }
-        ]
-      }
-    },
-    {
-      "id": "338753f031e5",
-      "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
-      "description": "The Houthi movement claimed attacks on the port of Jeddah and other gas and military facilities in Saudi Arabia in retaliation for strikes in Yemen.",
-      "lat": 15.23,
-      "lng": 44.9726,
-      "severity": 4,
-      "location": "Taiz, Yemen",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
-      "image": "https://c.ndtvimg.com/2026-11/u5r31ces_saudi-strikes-yemen_625x300_07_November_26.jpeg",
-      "ts": 1795986523000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 1,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/pakistan-says-it-will-send-troops-to-help-saudi-arabia-fight-houthis-amid-us-iran-war-yemen-tensions-12391999#publisher=newsstand"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets"
-          },
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/world/2226709"
           }
         ]
       }
@@ -7443,261 +7613,6 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/11/gazans-return-after-israel-army-ends-rare-ground-operation"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b85fc5cbf580",
-      "title": "AI‑powered cyberattack targets the European Union",
-      "description": "EU officials in Brussels reported a sophisticated cyberattack using artificial‑intelligence tools against EU networks in October.",
-      "lat": 50.85,
-      "lng": 4.35,
-      "severity": 3,
-      "location": "Brussels, Belgium",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/cyberattack-artificial-intelligence-targeted-eu-october-official-138284407",
-      "image": "https://s.abcnews.com/images/International/wirestory_79705095e8141cd650196dbff1cf3c70_4x3_384.jpg",
-      "ts": 1795095035000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/cyberattack-artificial-intelligence-targeted-eu-october-official-138284407"
-          }
-        ]
-      }
-    },
-    {
-      "id": "91766a72ec71",
-      "title": "Burnham says Europe 'ready to enter negotiations' to help end Russia's war in Ukraine",
-      "description": "UK Transport Secretary Andy Burnham announced that European governments are prepared to mediate to end the conflict in Ukraine.",
-      "lat": 51.51,
-      "lng": -0.13,
-      "severity": 2,
-      "location": "London, United Kingdom",
-      "source": "Sky News World",
-      "url": "https://news.sky.com/story/putin-vows-to-retaliate-as-ukraine-hits-prized-crimea-bridge-for-third-time-in-four-days-13613963",
-      "image": "https://e3.365dm.com/26/11/1920x1080/skynews-andy-burnham-volodymyr-zelenskyy_7410778.jpg?20261119175118",
-      "ts": 1795091880000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/putin-vows-to-retaliate-as-ukraine-hits-prized-crimea-bridge-for-third-time-in-four-days-13613963"
-          }
-        ]
-      }
-    },
-    {
-      "id": "135069aa609f",
-      "title": "Myanmar guilty of genocide against Rohingya, top UN court rules",
-      "description": "The International Court of Justice ruled that Myanmar committed genocide against the Rohingya minority.",
-      "lat": 19.75,
-      "lng": 96.1,
-      "severity": 3,
-      "location": "Naypyidaw, Myanmar",
-      "source": "Le Monde English",
-      "url": "https://www.lemonde.fr/en/international/article/2026/11/19/icj-rules-that-myanmar-committed-genocide-against-rohingya-muslims_6784320_4.html",
-      "image": "https://img.lemde.fr/2026/11/19/187/0/5262/2631/644/322/60/0/1d6fc3f_ftp-1-w2etnkkgk6mk-2026-11-19t091224z-1527449319-rc2xqoa1b9gy-rtrmadp-3-myanmar-rohingya-world-court.JPG",
-      "ts": 1795091572000,
-      "coverage": {
-        "left": 5,
-        "center": 8,
-        "right": 3,
-        "total": 16,
-        "buckets": {
-          "left": 0,
-          "lean_left": 5,
-          "center": 8,
-          "lean_right": 1,
-          "right": 2
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/11/19/myanmar-committed-genocide-against-rohingya-minority-top-un-court-rules/"
-          },
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/myanmar-genocide-rohingyas-un-top-court/"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/myanmar-committed-genocide-against-rohingya-37895865"
-          },
-          {
-            "n": "Le Monde English",
-            "b": "lean_left",
-            "u": "https://www.lemonde.fr/en/international/article/2026/11/19/icj-rules-that-myanmar-committed-genocide-against-rohingya-muslims_6784320_4.html"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/rohingya-a-distinct-lineage-close-to-bangladeshis-and-burmese-study/article71720631.ece"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "IBTimes",
-            "b": "center",
-            "u": "https://www.ibtimes.com/icj-rules-myanmar-committed-rohingya-genocide-3809965"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/world/2026/1119/1599780-icj-myanmar/"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/myanmar-committed-genocide-against-rohingya-top-un-court-rules/a-79987898?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/11/19/gambia-pays-tribute-to-rohingya-after-icj-genocide-ruling-against-myanmar/"
-          },
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/11/19/asia-pacific/myanmar-rohingya-genocide/"
-          },
-          {
-            "n": "Nikkei Asia",
-            "b": "center",
-            "u": "https://asia.nikkei.com/politics/international-relations/myanmar-committed-genocide-against-rohingya-icj-rules-in-landmark-verdict"
-          },
-          {
-            "n": "Straits Times Asia",
-            "b": "center",
-            "u": "https://www.straitstimes.com/asia/reactions-as-top-un-court-finds-myanmar-guilty-of-genocide-against-rohingya"
-          },
-          {
-            "n": "Washington Times World",
-            "b": "lean_right",
-            "u": "https://www.washingtontimes.com/news/2026/nov/19/top-un-court-says-myanmar-committed-genocide-rohingya/"
-          },
-          {
-            "n": "Daily Express World",
-            "b": "right",
-            "u": "https://www.express.co.uk/news/world/2267593/myanmar-committed-genocide-against-rohingya"
-          },
-          {
-            "n": "Washington Examiner",
-            "b": "right",
-            "u": "https://www.washingtonexaminer.com/news/world/4808809/icj-rule-myanmar-genocide-rohingya/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2fca7cc92271",
-      "title": "COP31 negotiators publish revised deal text with no mention of fossil fuels",
-      "description": "The revised draft for the climate summit removes references to fossil fuels, marking a shift in negotiation language.",
-      "lat": 40.38,
-      "lng": 49.89,
-      "severity": 2,
-      "location": "Baku, Azerbaijan",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/environment/2026/11/19/climate-change/cop-fossil-fuel-language/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/19/575078.JPG",
-      "ts": 1795090440000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/world/2026/1119/1599773-cop31-thursday/"
-          },
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/environment/2026/11/19/climate-change/cop-fossil-fuel-language/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d7d53ec10038",
-      "title": "Iran-US conflict escalates with renewed attacks across Persian Gulf",
-      "description": "Both sides intensified military actions in the Persian Gulf, raising regional tensions.",
-      "lat": 26.38,
-      "lng": 51.53,
-      "severity": 4,
-      "location": "Doha, Qatar",
-      "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJKZlBDZjNDUjB0VmpPUF9XVHVhdFhFYjI2ZlRsSGFrZEFSQTlCcVo1Zzh1cUJ0b202YVRMRlRxdnBMM1h6UkhZa0MxZFotQWNzanRIWjAyNUlxdlZNRkxQSVFwUTZXdUZIbnNQRmtVdjhPMnpKajRfNkxUUzc0aFpESXp2Q0ZhM2hCeTR5b0VlOEpNUVVlMHFpNzRHaW96dzVCbkdqMWVDQ1Nkak9BRFAwZ2ZBMnc5MDN2RmtiNFpLcEtVUC1HbFlVLU1DQVdheUxN?oc=5",
-      "image": "https://c.ndtvimg.com/2025-10/on1r4jvk_trump-qatar-emir_625x300_26_October_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "ts": 1795087266000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 1,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "HuffPost World",
-            "b": "left",
-            "u": "https://www.huffpost.com/entry/iran-widens-gulf-attacks_n_6afd76a5e4b0e902c23c65f6"
-          },
-          {
-            "n": "GNews Geopolitics",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXJKZlBDZjNDUjB0VmpPUF9XVHVhdFhFYjI2ZlRsSGFrZEFSQTlCcVo1Zzh1cUJ0b202YVRMRlRxdnBMM1h6UkhZa0MxZFotQWNzanRIWjAyNUlxdlZNRkxQSVFwUTZXdUZIbnNQRmtVdjhPMnpKajRfNkxUUzc0aFpESXp2Q0ZhM2hCeTR5b0VlOEpNUVVlMHFpNzRHaW96dzVCbkdqMWVDQ1Nkak9BRFAwZ2ZBMnc5MDN2RmtiNFpLcEtVUC1HbFlVLU1DQVdheUxN?oc=5"
           }
         ]
       }
