@@ -1,7 +1,73 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T22:45:29.931372+00:00",
+  "updated": "2026-12-08T08:08:20.525327+00:00",
   "events": [
+    {
+      "id": "b41efe483aae",
+      "title": "Russian forces hit Kyiv telecom building and military cargo ship",
+      "description": "Russian armed forces struck a Kyivstar telecommunications building and a locomotive used for military cargo in Kyiv, damaging critical infrastructure.",
+      "lat": 50.45,
+      "lng": 30.52000000000001,
+      "severity": 4,
+      "location": "Kyiv, Ukraine",
+      "source": "Sputnik International",
+      "url": "https://sputnikglobe.com/20261208/russia-hammers-telecom-building-locomotive-and-military-cargo-ship-for-ukraine--mod-1125204346.html",
+      "image": "https://cdn.imgsputnikglobe.com/img/07e8/03/09/1117228523_0:0:1920:1080_600x0_80_0_0_a56e190693a4b10cfa691a62644937d4.jpg",
+      "ts": 1796714406000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261208/russia-hammers-telecom-building-locomotive-and-military-cargo-ship-for-ukraine--mod-1125204346.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6c0f501f9217",
+      "title": "Israel’s PM‑in‑waiting backs renewed strikes on Iran",
+      "description": "Gadi Eisenkot, poised to become Israel’s prime minister, pledged support for renewed Israeli‑U.S. strikes against Iran.",
+      "lat": 31.57,
+      "lng": 37.12520000000001,
+      "severity": 2,
+      "location": "Jerusalem, Israel",
+      "source": "RT News",
+      "url": "https://rt-english.com/news/649797-israel-pm-iran-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "image": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b178e8e85f5400f7a057355.jpg",
+      "ts": 1796705981000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/649797-israel-pm-iran-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          }
+        ]
+      }
+    },
     {
       "id": "c21cf8a90d23",
       "title": "Air defenses shoot down missile launched toward Riyadh",
@@ -282,6 +348,39 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/12/un-raises-2027-aid-appeal-37-billion-ebola-el-nino-fuel-needs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3f59d5fc5830",
+      "title": "U.S. Military kills 2 in strike on alleged drug boat in Caribbean",
+      "description": "U.S. forces carried out an airstrike on a suspected drug‑smuggling vessel in the Caribbean, killing two people.",
+      "lat": 15.0,
+      "lng": -75.0,
+      "severity": 3,
+      "location": "Caribbean Sea",
+      "source": "HuffPost World",
+      "url": "https://www.huffpost.com/entry/us-military-boat-strike_n_6b15f80ce4b0113c43aba1af",
+      "image": null,
+      "ts": 1796602380000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 1,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "HuffPost World",
+            "b": "left",
+            "u": "https://www.huffpost.com/entry/us-military-boat-strike_n_6b15f80ce4b0113c43aba1af"
           }
         ]
       }
@@ -7499,120 +7598,6 @@
             "n": "Channel News Asia",
             "b": "center",
             "u": "https://www.channelnewsasia.com/world/russia-ukraine-drone-strikes-kyiv-putin-6566896"
-          }
-        ]
-      }
-    },
-    {
-      "id": "628002a0670d",
-      "title": "Denmark unanimously ratifies Greenland security agreement with the U.S.",
-      "description": "Denmark's parliament approved a security pact covering Greenland with the United States, strengthening NATO presence in the Arctic.",
-      "lat": 55.68,
-      "lng": 12.57,
-      "severity": 1,
-      "location": "Copenhagen, Denmark",
-      "source": "OAN",
-      "url": "https://www.oann.com/newsroom/denmark-unanimously-ratifies-greenland-security-agreement-with-the-u-s/",
-      "image": null,
-      "ts": 1795110825000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 1,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/greenland-security-deal-us-denmark-danish-lawmakers/"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/denmark-ratifies-security-deal-with-us-and-greenland/a-79988989?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "OAN",
-            "b": "right",
-            "u": "https://www.oann.com/newsroom/denmark-unanimously-ratifies-greenland-security-agreement-with-the-u-s/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "06ff88250949",
-      "title": "Pakistan military says it killed 22 militants in raids on hideouts near Afghan border",
-      "description": "Security forces conducted raids in North Waziristan, killing 22 militants during gunbattles.",
-      "lat": 33.87,
-      "lng": 70.12,
-      "severity": 3,
-      "location": "Miranshah, Pakistan",
-      "source": "The Hindu International",
-      "url": "https://www.thehindu.com/news/international/pakistan-military-says-it-killed-22-militants-in-raids-on-hideouts/article71721607.ece",
-      "image": "https://th-i.thgim.com/public/incoming/i9i4g0/article66919784.ece/alternates/LANDSCAPE_1200/IMG_TH_-_PAKISTAN-UNREST_2_1_0FB7Q7P1.jpg",
-      "ts": 1795110691000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/pakistan-military-says-it-killed-22-militants-in-raids-on-hideouts/article71721607.ece"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e53aaf747a62",
-      "title": "Gazans return after Israel army ends rare ground operation",
-      "description": "Palestinians began returning to central Gaza after the Israeli military concluded its limited ground incursion.",
-      "lat": 31.52,
-      "lng": 34.46000000000001,
-      "severity": 3,
-      "location": "Gaza City, Gaza Strip",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/11/gazans-return-after-israel-army-ends-rare-ground-operation",
-      "image": null,
-      "ts": 1795109480000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/israel-army-says-it-completed-ground-operation-in-central-gaza/article71721554.ece"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/gazans-return-after-israel-army-ends-rare-ground-operation"
           }
         ]
       }
