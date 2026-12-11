@@ -1,7 +1,247 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T01:58:40.877989+00:00",
+  "updated": "2026-12-11T18:01:12.847485+00:00",
   "events": [
+    {
+      "id": "90959f24fbda",
+      "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+      "description": "President Trump announced that President Putin consented to two temporary ceasefires and a prisoner exchange with Ukraine.",
+      "lat": 50.45,
+      "lng": 30.52000000000001,
+      "severity": 1,
+      "location": "Kyiv, Ukraine",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/068d95e8-8529-4072-8c00-f31c71963513_38351c10.jpg?itok=wx-CWL0E&v=1797011077",
+      "ts": 1797011088000,
+      "coverage": {
+        "left": 1,
+        "center": 5,
+        "right": 4,
+        "total": 10,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 5,
+          "lean_right": 1,
+          "right": 3
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/trump-says-putin-agreed-to-2-separate-holiday-ceasefires-with-ukraine-12451973#publisher=newsstand"
+          },
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/"
+          },
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine"
+          },
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/politics/2233881"
+          },
+          {
+            "n": "Daily Express World",
+            "b": "right",
+            "u": "https://www.express.co.uk/news/world/2273551/putin-holiday-ceasefire-ukraine-war"
+          },
+          {
+            "n": "Washington Examiner",
+            "b": "right",
+            "u": "https://www.washingtonexaminer.com/news/world/4831348/trump-announce-new-year-ceasefire-russia-ukraine-war/"
+          },
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261211/putin-trump-discuss-efforts-being-made-to-resolve-ukrainian-conflict---kremlin-aide-1125227367.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ec1f7f737c5e",
+      "title": "Russian ships U‑turned in Mediterranean after Ukraine strikes",
+      "description": "Blacklisted Russian vessels suspected of carrying weapons reversed course in the Mediterranean following Ukrainian attacks off Libya.",
+      "lat": 52.23,
+      "lng": 22.9152,
+      "severity": 3,
+      "location": "Warsaw, Poland",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/russian-ships-u-turned-mediterranean-after-ukraine-strikes-afp-analysis",
+      "image": null,
+      "ts": 1797010229000,
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 0,
+        "total": 5,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 3,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/20-killed-11-injured-in-russian-strike-on-ukraines-zaporizhzhia-12451367#publisher=newsstand"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/12/11/russian-strikes-on-ukraine-bus-kill-25-car-bomb-leaves-four-others-dead-in-kyiv_6801445_4.html"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/russian-ships-u-turned-mediterranean-after-ukraine-strikes-afp-analysis"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "40148351a8cf",
+      "title": "USTR accuses South Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs",
+      "description": "The U.S. Trade Representative warned South Korean manufacturers over alleged tariff‑evading practices, hinting at possible tariff actions.",
+      "lat": 37.56,
+      "lng": 126.98,
+      "severity": 2,
+      "location": "Seoul, South Korea",
+      "source": "Yonhap News",
+      "url": "https://en.yna.co.kr/view/AEN20261212000200315",
+      "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/12/AEN20261212000200315_01_i_P2.jpg",
+      "ts": 1797009405000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20261212000200315"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b6dc11a34b7",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "description": "A car bomb in central Kyiv killed Brig Gen Serhiy Sirchenko and two other senior Ukrainian officers.",
+      "lat": 50.45,
+      "lng": 30.52000000000001,
+      "severity": 4,
+      "location": "Kyiv, Ukraine",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/f070aa50-f56a-11f1-9834-4106e3e29939.png",
+      "ts": 1796998967000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/3-ukrainian-army-officials-among-4-killed-in-kyiv-car-bomb-blast-12450978#publisher=newsstand"
+          },
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d92bc173b4b2",
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "description": "Gen. Oleksandr Syrskyi warned that Western allies are not doing enough to modernize defenses against Russia.",
+      "lat": 51.55,
+      "lng": 32.42519999999999,
+      "severity": 3,
+      "location": "Kyiv, Ukraine",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-ukraine-syrskyi-01-gwjh/10int-ukraine-syrskyi-01-gwjh-mediumSquareAt3X.jpg",
+      "ts": 1796984059000,
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "New York Times World",
+            "b": "lean_left",
+            "u": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html"
+          },
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss"
+          }
+        ]
+      }
+    },
     {
       "id": "7cb2f49d4dd2",
       "title": "India, Czech Republic elevate ties to strategic partnership, set five‑year goal to triple bilateral trade",
@@ -235,33 +475,38 @@
     },
     {
       "id": "f8f5403d7bb7",
-      "title": "North Korea fires multiple ballistic missiles, Seoul military says",
-      "description": "La Corea del Nord ha lanciato diversi missili balistici, suscitando preoccupazioni di sicurezza nella regione.",
+      "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
+      "description": "North Korea launched several short‑range ballistic missiles toward the sea for a second day in a row.",
       "lat": 39.03,
       "lng": 125.75,
-      "severity": 2,
+      "severity": 4,
       "location": "Pyongyang, North Korea",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/",
+      "source": "ABC News International",
+      "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578640.jpg",
-      "ts": 1796891400000,
+      "ts": 1796893893000,
       "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
+        "left": 1,
+        "center": 0,
+        "right": 1,
+        "total": 2,
         "buckets": {
           "left": 0,
-          "lean_left": 0,
-          "center": 1,
+          "lean_left": 1,
+          "center": 0,
           "lean_right": 0,
-          "right": 0
+          "right": 1
         },
         "sources": [
           {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/north-korea-missiles-seoul-military/"
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505"
+          },
+          {
+            "n": "Daily Star World",
+            "b": "right",
+            "u": "https://www.dailystar.co.uk/news/world-news/kim-jong-un-ramps-up-37963229"
           }
         ]
       }
@@ -4178,44 +4423,6 @@
       }
     },
     {
-      "id": "ec1f7f737c5e",
-      "title": "Russian Drone Attacks Kill At Least 10 Civilians Across Ukraine",
-      "description": "Ukrainian officials report Russian drones hitting civilian areas, killing at least ten people and threatening power and water supplies.",
-      "lat": 52.23,
-      "lng": 22.9152,
-      "severity": 2,
-      "location": "Warsaw, Poland",
-      "source": "HuffPost World",
-      "url": "https://www.huffpost.com/entry/russian-attacks-kill-at-least-9-civilians-across-ukraine_n_6b0ad9f6e4b094408824cc6b",
-      "image": null,
-      "ts": 1795885189000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 1,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "HuffPost World",
-            "b": "left",
-            "u": "https://www.huffpost.com/entry/russian-attacks-kill-at-least-9-civilians-across-ukraine_n_6b0ad9f6e4b094408824cc6b"
-          },
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/zelenskyy-warns-imminent-major-russian-attack-ukraines-power-138468250"
-          }
-        ]
-      }
-    },
-    {
       "id": "b519b74bd05c",
       "title": "Clashes erupt at anti‑government protest in Tirana",
       "description": "Police used tear gas and water cannons against demonstrators demanding Prime Minister Edi Rama’s resignation, resulting in several injuries.",
@@ -7441,198 +7648,6 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/fbi-ten-most-wanted-cartel-leader-chapo-isidro-captured-mexicos-elite-military-forces-us-help"
-          }
-        ]
-      }
-    },
-    {
-      "id": "9ae0a10d1493",
-      "title": "Missile attack on Zelenskyy's hometown in central Ukraine kills 2 and wounds scores",
-      "description": "A Russian missile struck Kryvyi Rih, killing two civilians and injuring dozens.",
-      "lat": 47.91,
-      "lng": 33.41,
-      "severity": 4,
-      "location": "Kryvyi Rih, Ukraine",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/ballistic-missile-attack-zelenskyys-hometown-central-ukraine-kills-138340723",
-      "image": "https://s.abcnews.com/images/International/wirestory_bfdee2ffadc2693e7338d6822e5356ef_4x3_384.jpg",
-      "ts": 1795265230000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 1,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/ballistic-missile-attack-zelenskyys-hometown-central-ukraine-kills-138340723"
-          },
-          {
-            "n": "Washington Times World",
-            "b": "lean_right",
-            "u": "https://www.washingtontimes.com/news/2026/nov/21/ballistic-missile-attack-kryvyi-rih-hometown-volodymyr-zelenskyy/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2bc24e5ba7a2",
-      "title": "Missiles hit Poland hours after Trump defended Putin",
-      "description": "Russian cruise missiles struck Poland, causing casualties shortly after former US president defended Vladimir Putin.",
-      "lat": 53.33,
-      "lng": 21.00999999999999,
-      "severity": 4,
-      "location": "Warsaw, Poland",
-      "source": "Daily Mail World",
-      "url": "https://www.dailymail.com/news/article-16309085/Missiles-hit-Poland-Trump-defended-Putin-landing-couple-little-missiles-country-mistake.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "image": "https://i.dailymail.com/1s/2026/11/20/13/112631077-0-image-m-14_1795183100434.jpg",
-      "ts": 1795263801000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 3,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 3
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/trump-putin-ukraine-war-russia-37900851"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/putin-launches-ukraine-barrage-hours-after-trump-meeting-amid-alleged-russian-missile-breach-nato-airspace"
-          },
-          {
-            "n": "Daily Express World",
-            "b": "right",
-            "u": "https://www.express.co.uk/news/world/2268160/russia-missile-poland-wes-streeting-zelensky"
-          },
-          {
-            "n": "Daily Mail World",
-            "b": "right",
-            "u": "https://www.dailymail.com/news/article-16309085/Missiles-hit-Poland-Trump-defended-Putin-landing-couple-little-missiles-country-mistake.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-          }
-        ]
-      }
-    },
-    {
-      "id": "53dc3c298fd9",
-      "title": "Egyptian Committee: Gaza aid continues despite Israeli obstacles",
-      "description": "Egipto afirma que sigue enviando ayuda humanitaria a Gaza pese a los impedimentos impuestos por Israel.",
-      "lat": 31.14,
-      "lng": 31.24000000000001,
-      "severity": 1,
-      "location": "Cairo, Egypt",
-      "source": "Egypt Independent",
-      "url": "https://www.egyptindependent.com/egyptian-committee-gaza-aid-continues-despite-israeli-obstacles/",
-      "image": null,
-      "ts": 1795257538000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Egypt Independent",
-            "b": "center",
-            "u": "https://www.egyptindependent.com/egyptian-committee-gaza-aid-continues-despite-israeli-obstacles/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e64f6e279634",
-      "title": "Denmark accuses Russia of plotting to kill Ukrainian American rapper on its soil",
-      "description": "Danish authorities say they thwarted a Russian‑linked plot to assassinate a Ukrainian‑American citizen in Copenhagen.",
-      "lat": 56.78,
-      "lng": 12.569999999999993,
-      "severity": 3,
-      "location": "Copenhagen, Denmark",
-      "source": "NBC News World",
-      "url": "https://www.nbcnews.com/world/europe/denmark-accuses-russia-plotting-kill-ukrainian-american-rapper-soil-rcna610542",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261121-denmark-nd-a842f4.jpg",
-      "ts": 1795256112000,
-      "coverage": {
-        "left": 4,
-        "center": 3,
-        "right": 1,
-        "total": 8,
-        "buckets": {
-          "left": 0,
-          "lean_left": 4,
-          "center": 3,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/world/europe/denmark-accuses-russia-plotting-kill-ukrainian-american-rapper-soil-rcna610542"
-          },
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/denmark-accuses-russian-intelligence-plotting-kill-american-ukrainian-138323497"
-          },
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/denmark-accuses-russia-assassination-plot-against-us-ukrainian-citizen/"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/denmark-russia-plot-kill-rapper-37901013"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "IBTimes",
-            "b": "center",
-            "u": "https://www.ibtimes.com/denmark-russia-kyivstoner-assassination-plot-3810049"
-          },
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/denmark-says-it-thwarted-russian-plot-to-kill-us-ukrainian-rapper-kyivstoner-13614604"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/denmark-accuses-russia-plotting-kill-ukrainian-american-rapper-danish-soil"
           }
         ]
       }
