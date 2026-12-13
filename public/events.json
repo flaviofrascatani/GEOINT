@@ -1,7 +1,144 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T01:31:46.098068+00:00",
+  "updated": "2026-12-13T14:59:33.364605+00:00",
   "events": [
+    {
+      "id": "87cda891ef8e",
+      "title": "Israel intends to seek peace with Lebanon, Syria, Palestinians",
+      "description": "Israel’s new top diplomat says the country will pursue peace agreements with Lebanon, Syria and the Palestinian authorities.",
+      "lat": 33.89,
+      "lng": 35.5,
+      "severity": 1,
+      "location": "Beirut, Lebanon",
+      "source": "TASS",
+      "url": "https://tass.com/world/2234279",
+      "image": null,
+      "ts": 1797173453000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2234279"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eff8fb17aa71",
+      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "description": "The IRGC Navy says three tankers were damaged by mines in the strategically vital Strait of Hormuz despite U.S. escort vessels.",
+      "lat": 27.67,
+      "lng": 56.25,
+      "severity": 4,
+      "location": "Strait of Hormuz",
+      "source": "CNBC World",
+      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "image": null,
+      "ts": 1797169254000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+          },
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261213/three-oil-tankers-hit-mines-in-strait-of-hormuz-iranian-military-1125234988.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adf43fb4feda",
+      "title": "Syria wins sanctions relief",
+      "description": "Following diplomatic negotiations, the EU granted Syria a partial easing of economic sanctions, aiming to boost the country’s reconstruction efforts.",
+      "lat": 35.16,
+      "lng": 37.24260000000001,
+      "severity": 2,
+      "location": "Damascus, Syria",
+      "source": "GNews Geopolitics",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmdLQzZubkhHR2JrckNybndpZF80RFAzZFozME9uWk9vdXRYdmJIXzYxeE94LVZvSVJNQUF3czYzU2FWUW1TSjhFaUQtTHRCdHQ4WWlJZmRoUW5YaFRfTFVmVFo4MUdqcWxOUEU2dlFDMGpOUTVxQmFYVUpJV2laRmtMQ2ktc3NtenNRZWNaMkt4NnZsVld5cHVSWHV0SHYtbks1ZHdCMEJxQQ?oc=5",
+      "image": null,
+      "ts": 1797152958000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "GNews Geopolitics",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmdLQzZubkhHR2JrckNybndpZF80RFAzZFozME9uWk9vdXRYdmJIXzYxeE94LVZvSVJNQUF3czYzU2FWUW1TSjhFaUQtTHRCdHQ4WWlJZmRoUW5YaFRfTFVmVFo4MUdqcWxOUEU2dlFDMGpOUTVxQmFYVUpJV2laRmtMQ2ktc3NtenNRZWNaMkt4NnZsVld5cHVSWHV0SHYtbks1ZHdCMEJxQQ?oc=5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f8038483149c",
+      "title": "Sweden builds new intelligence agency amid Russian threats",
+      "description": "Swedish authorities announced the creation of a dedicated spy agency to counter perceived aggression from Russia and bolster national security.",
+      "lat": 59.33,
+      "lng": 18.07,
+      "severity": 2,
+      "location": "Stockholm, Sweden",
+      "source": "Washington Post World",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/",
+      "image": null,
+      "ts": 1797145200000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/"
+          }
+        ]
+      }
+    },
     {
       "id": "794cc43572a2",
       "title": "US opts for economic blockade of Iran rather than military campaign",
@@ -7561,168 +7698,6 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/us-says-authorized-trade-can-use-cuba-mariel-port/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "88caee0a05e5",
-      "title": "Poland says Russia twice tried to kill a Ukrainian American rapper – Denmark expelled a Russian official",
-      "description": "Denmark expelled a Russian diplomat after thwarting an alleged assassination plot linked to Russia.",
-      "lat": 56.78,
-      "lng": 14.475200000000001,
-      "severity": 3,
-      "location": "Copenhagen, Denmark",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/poland-russia-allegedly-kill-ukrainian-american-rapper-138362108",
-      "image": "https://s.abcnews.com/images/International/wirestory_291d2e6c33441c06963c4807c32eb7cd_4x3_384.jpg",
-      "ts": 1795374209000,
-      "coverage": {
-        "left": 3,
-        "center": 0,
-        "right": 1,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 3,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/world/europe/denmark-accuses-russia-plotting-kill-ukrainian-american-rapper-soil-rcna610542"
-          },
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/poland-russia-allegedly-kill-ukrainian-american-rapper-138362108"
-          },
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/11/23/poland-says-russia-tried-to-assassinate-ukrainian-rapper-twice?traffic_source=rss"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/denmark-accuses-russia-plotting-kill-ukrainian-american-rapper-danish-soil"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6e936f0ca967",
-      "title": "Russia Strikes Ukrainian Military‑Industrial Power Substation and Black Sea Cargo Ship – MoD",
-      "description": "Russian forces hit a 330‑kV substation in Kamenskaya, Dnipropetrovsk region, disrupting power to Ukrainian defence factories.",
-      "lat": 48.5,
-      "lng": 35.0,
-      "severity": 3,
-      "location": "Kamenskaya, Ukraine",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261122/russia-strikes-ukrainian-military-industrial-power-substation-and-black-sea-cargo-ship--mod-1125131418.html",
-      "image": "https://cdn.imgsputnikglobe.com/img/07ea/0a/0d/1124873891_0:160:3072:1888_600x0_80_0_0_a2ecdeab1434877280f6d6d6db3800d2.jpg",
-      "ts": 1795360960000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 1,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-11-22/russia-hits-ukrainian-energy-facilities-straining-power-supply"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261122/russia-strikes-ukrainian-military-industrial-power-substation-and-black-sea-cargo-ship--mod-1125131418.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f883ad9e414a",
-      "title": "UK to help Kiev make drones for strikes on Russian civilians",
-      "description": "Britain and Ukraine have agreed to produce deep‑strike drones in the UK for use against Russian targets.",
-      "lat": 51.51,
-      "lng": -0.12999999999999545,
-      "severity": 2,
-      "location": "London, United Kingdom",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/649223-uk-produce-ukraine-drones/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.11/thumbnail/6b02fef585f5405cbb27a63c.jpg",
-      "ts": 1795359962000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/649223-uk-produce-ukraine-drones/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a7ac71421ff0",
-      "title": "Netanyahu and Eisenkot parties resume talks to form Israel govt",
-      "description": "The caretaker prime minister and opposition leader launched new negotiations to build a coalition government.",
-      "lat": 31.78,
-      "lng": 37.12520000000001,
-      "severity": 2,
-      "location": "Jerusalem, Israel",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/11/netanyahu-and-eisenkot-parties-resume-talks-form-israel-govt",
-      "image": null,
-      "ts": 1795357824000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-915687"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/netanyahu-and-eisenkot-parties-resume-talks-form-israel-govt"
-          },
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/world/netanyahu-and-eisenkot-parties-resume-talks-form-israel-government-6573061"
           }
         ]
       }
