@@ -1,7 +1,182 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T18:53:05.853196+00:00",
+  "updated": "2026-12-17T00:53:46.815358+00:00",
   "events": [
+    {
+      "id": "8c0f80cec044",
+      "title": "EU appoints de Cos new head of European Central Bank",
+      "description": "Spanish economist Pablo Hernández de Cos will replace Christine Lagarde as ECB president, signalling continuity in EU monetary policy.",
+      "lat": 50.11,
+      "lng": 8.68,
+      "severity": 2,
+      "location": "Frankfurt, Germany",
+      "source": "DW News",
+      "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+      "image": null,
+      "ts": 1797468826670,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 1,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2236553"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a62980a0af97",
+      "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+      "description": "American representatives met with Russian and Ukrainian officials in Istanbul to oversee a large‑scale exchange of prisoners held by both sides.",
+      "lat": 41.01,
+      "lng": 28.96,
+      "severity": 1,
+      "location": "Istanbul, Turkey",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+      "image": null,
+      "ts": 1797467835000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8c1117745208",
+      "title": "Türkiye condemns Israel's unlawful attack on UN post in Syria",
+      "description": "Turkey denounced Israel’s strike on a United Nations observation post in southern Syria, calling it a breach of international law.",
+      "lat": 32.62,
+      "lng": 38.30000000000001,
+      "severity": 2,
+      "location": "Daraa, Syria",
+      "source": "Daily Sabah",
+      "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria",
+      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/16/475255.jpg",
+      "ts": 1797456540000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 1,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/12/17/israel-kills-four-un-peacekeepers-in-accidental-strike-in-syria_6805835_4.html"
+          },
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israels-unlawful-attack-on-un-post-in-syria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7a6a6f5d6e6e",
+      "title": "No agreement on next UN leader - as Guterres prepares to step down",
+      "description": "The UN Security Council failed to reach consensus on the successor to Secretary‑General Antonio Guterres, leaving the appointment unresolved.",
+      "lat": 40.71,
+      "lng": -74.01,
+      "severity": 3,
+      "location": "New York, United States",
+      "source": "Sky News World",
+      "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-antonio-guterres-united-nations_7435013.jpg?20261216213438",
+      "ts": 1797454140000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Sky News World",
+            "b": "center",
+            "u": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607"
+          }
+        ]
+      }
+    },
+    {
+      "id": "39a3f3beb55d",
+      "title": "Pope in call with Israel president raises Gaza humanitarian crisis, settler violence",
+      "description": "The Pope spoke with Israel’s president to express concern over the humanitarian situation in Gaza and ongoing settler attacks in the West Bank.",
+      "lat": 31.77,
+      "lng": 37.115200000000016,
+      "severity": 1,
+      "location": "Jerusalem, Israel",
+      "source": "ABC News International",
+      "url": "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736",
+      "image": "https://s.abcnews.com/images/International/wirestory_c54b656ff7acef155050a3bc28dce5d5_4x3_384.jpg",
+      "ts": 1797449095000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736"
+          }
+        ]
+      }
+    },
     {
       "id": "5af5c6b54d1a",
       "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria",
@@ -61,6 +236,77 @@
             "n": "South China Morning Post",
             "b": "center",
             "u": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e4d8d6de35e5",
+      "title": "Ukraine Strikes Training Center at Zaporozhye Nuclear Power Plant",
+      "description": "Ukrainian forces hit the roof of the training centre at the Zaporozhye NPP, damaging a unique reactor simulator.",
+      "lat": 47.84,
+      "lng": 35.14,
+      "severity": 4,
+      "location": "Zaporozhye, Ukraine",
+      "source": "Sputnik International",
+      "url": "https://sputnikglobe.com/20261216/ukraine-strikes-training-center-at-zaporozhye-nuclear-power-plant--1125264939.html",
+      "image": "https://cdn.imgsputnikglobe.com/img/07e8/06/16/1119067463_0:160:3072:1888_600x0_80_0_0_0d6ac2e30e128cc7ba5c503e78938051.jpg",
+      "ts": 1797444630000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261216/ukraine-strikes-training-center-at-zaporozhye-nuclear-power-plant--1125264939.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "339b469b1262",
+      "title": "Iran Shuts Down Schools, Factories, Businesses Amid Energy Crisis",
+      "description": "Severe energy shortfalls are forcing Iran to close schools, factories and businesses as war and decades of underinvestment cripple its gas production.",
+      "lat": 36.79,
+      "lng": 51.389999999999986,
+      "severity": 3,
+      "location": "Tehran, Iran",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+      "ts": 1797432846000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "New York Times World",
+            "b": "lean_left",
+            "u": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+          },
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/iran-winter-gas-shortage-strikes-production-exports-3810960"
           }
         ]
       }
@@ -7457,247 +7703,6 @@
             "n": "AGI Estero",
             "b": "center",
             "u": "https://www.agi.it/estero/news/2026-11-25/israele-gaza-bombe-40184538/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4a3c0248fd99",
-      "title": "Iran denounces U.S. use of AI in war",
-      "description": "L'ambasciatore iraniano alle Nazioni Unite accusa gli Stati Uniti di aver impiegato sistemi di intelligenza artificiale per selezionare circa 2.000 obiettivi in quattro giorni.",
-      "lat": 36.79,
-      "lng": 51.389999999999986,
-      "severity": 2,
-      "location": "Tehran, Iran",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/",
-      "image": null,
-      "ts": 1795608519000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3e91cc841440",
-      "title": "Overnight RSF drone attacks kill 19 in Sudan",
-      "description": "Droni della Rapid Support Forces hanno colpito lo Stato del Nilo Blu, provocando 19 morti e almeno 20 feriti.",
-      "lat": 11.78,
-      "lng": 34.33,
-      "severity": 3,
-      "location": "Ad-Damazin, Sudan",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan?traffic_source=rss",
-      "image": null,
-      "ts": 1795607895000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan?traffic_source=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "09ac58ba4bb5",
-      "title": "Cambodia hosts Chinese military for largest Golden Dragon joint exercise yet",
-      "description": "Cambodia and China conducted their biggest joint drill, deepening military cooperation in Southeast Asia.",
-      "lat": 11.55,
-      "lng": 104.92,
-      "severity": 2,
-      "location": "Phnom Penh, Cambodia",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/cambodia-hosts-chinese-military-largest-golden-dragon-joint-138435076",
-      "image": "https://s.abcnews.com/images/International/wirestory_45c1eb364c82c346340916e6174ea8e3_4x3_384.jpg",
-      "ts": 1795607115000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/cambodia-hosts-chinese-military-largest-golden-dragon-joint-138435076"
-          }
-        ]
-      }
-    },
-    {
-      "id": "58da42e9c4e7",
-      "title": "S. Korea, U.N. agree to set up working group on peacekeeping contributions",
-      "description": "South Korea and the United Nations signed an agreement to establish a joint working group to coordinate peacekeeping troop contributions.",
-      "lat": 37.56,
-      "lng": 128.8852,
-      "severity": 2,
-      "location": "Seoul, South Korea",
-      "source": "Yonhap News",
-      "url": "https://en.yna.co.kr/view/AEN20261125004400315",
-      "image": "https://img.yna.co.kr/etc/inner/EN/2026/11/25/AEN20261125004400315_02_i_P2.jpg",
-      "ts": 1795574986000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Yonhap News",
-            "b": "center",
-            "u": "https://en.yna.co.kr/view/AEN20261125004400315"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3f1a7495b73e",
-      "title": "WHO chief urges end to US fuel blockade on Cuba",
-      "description": "The Director‑General of the WHO called on the United States to lift its fuel embargo on Cuba, citing humanitarian impacts.",
-      "lat": 24.22,
-      "lng": -82.36,
-      "severity": 2,
-      "location": "Havana, Cuba",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/25/who-chief-urges-end-to-us-fuel-blockade-on-cuba?traffic_source=rss",
-      "image": null,
-      "ts": 1795573399000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/11/25/who-chief-urges-end-to-us-fuel-blockade-on-cuba?traffic_source=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5ae7745e2c66",
-      "title": "Iraq’s Prime Minister Aims to Wrest More Power from Kurdistan Region",
-      "description": "Prime Minister Ali al‑Zaidi moved to assert federal control over Kurdish border crossings and oil facilities, heightening Baghdad‑Erbil tensions.",
-      "lat": 33.31,
-      "lng": 44.36,
-      "severity": 3,
-      "location": "Baghdad, Iraq",
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
-      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24int-iraq-pm-01-vgct/24int-iraq-pm-01-vgct-mediumSquareAt3X.jpg",
-      "ts": 1795567114000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b8e98271a9e2",
-      "title": "China's Huawei convicted in sprawling US criminal trial over Iran business",
-      "description": "A New York jury found Huawei guilty in a U.S. case alleging illegal dealings related to Iran, marking a major legal blow to the Chinese tech giant.",
-      "lat": 40.71,
-      "lng": -74.01,
-      "severity": 3,
-      "location": "New York City, United States",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/11/chinas-huawei-convicted-sprawling-us-criminal-trial-over-iran-business",
-      "image": null,
-      "ts": 1795560392000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUV1kzeXRETGd2Z016cUVXUm50cE1RTW14Nmp2empqQ2Y3d2laSFBWN1dZSkQxeGpaamNLaTRYd1d3ZFE2TVN4cW4tc2I2ZXpSamg2MG1JZXpHeHdBVUdKbzhrMmFwOXh3MTJQTkdoamdDRFI5NU5MSUF0V190MUE?oc=5"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/chinas-huawei-convicted-sprawling-us-criminal-trial-over-iran-business"
-          },
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/business/2026/11/25/tech/china-huawei-us-iran-business/"
           }
         ]
       }
