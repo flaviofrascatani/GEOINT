@@ -1,7 +1,227 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T15:50:50.139765+00:00",
+  "updated": "2026-12-19T19:45:55.643695+00:00",
   "events": [
+    {
+      "id": "066109911b00",
+      "title": "Ukrainian attacks kill two and wound six in Zaporizhzhia region",
+      "description": "Ukrainian forces struck targets in the Zaporizhzhia oblast, causing two civilian deaths and six injuries, and damaging residential buildings.",
+      "lat": 48.94,
+      "lng": 35.139999999999986,
+      "severity": 3,
+      "location": "Zaporizhzhia, Ukraine",
+      "source": "TASS",
+      "url": "https://tass.com/emergencies/2238367",
+      "image": null,
+      "ts": 1797708039000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/emergencies/2238367"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06339944fd43",
+      "title": "Romanian F‑16s shoot down a drone over the Black Sea after Russian attacks on merchant ships",
+      "description": "Romanian fighter jets intercepted and destroyed a hostile drone that had entered Romanian‑controlled airspace on the Black Sea, following Russian strikes on three cargo vessels.",
+      "lat": 45.28,
+      "lng": 28.650000000000006,
+      "severity": 4,
+      "location": "Constanța, Romania",
+      "source": "AGI Estero",
+      "url": "https://www.agi.it/estero/news/2026-12-19/romania-abbatte-drone-russia-40514184/",
+      "image": null,
+      "ts": 1797706011000,
+      "coverage": {
+        "left": 4,
+        "center": 6,
+        "right": 2,
+        "total": 12,
+        "buckets": {
+          "left": 0,
+          "lean_left": 4,
+          "center": 6,
+          "lean_right": 1,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/romania-russia-nato-putin-drones-37995121"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/12/19/romania-blames-russia-over-drone-attacks-on-ships-in-black-sea_6808375_4.html"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
+          },
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316"
+          },
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/defense/2238343"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6c0f341d9dc8",
+      "title": "Two oil firms pledge US$130 million for gas plant and shale wells in Mendoza, Argentina",
+      "description": "Quintana Energy and TSB announced a US$130 million investment to develop a gas processing plant and two shale wells in the province of Mendoza.",
+      "lat": -32.89,
+      "lng": -68.84,
+      "severity": 2,
+      "location": "Mendoza, Argentina",
+      "source": "Rio Times",
+      "url": "https://www.riotimesonline.com/quintana-energy-tsb-130-million-mendoza-gas-vaca-muerta-2026/",
+      "image": null,
+      "ts": 1797704456000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/quintana-energy-tsb-130-million-mendoza-gas-vaca-muerta-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a91dcd14fe9",
+      "title": "Romanian authorities thwart Russian sabotage plots targeting defense sites and a U.S. air base",
+      "description": "Romanian security services foiled several Russian‑directed sabotage attempts on defence manufacturers, energy infrastructure and the Mihail Kogălniceu Air Base hosting American troops.",
+      "lat": 45.45,
+      "lng": 30.45519999999999,
+      "severity": 3,
+      "location": "Mihail Kogălniceu Air Base, Romania",
+      "source": "Washington Times World",
+      "url": "https://www.washingtontimes.com/news/2026/dec/19/russian-sabotage-threatens-nato-defenses-alliance-rearms/",
+      "image": "https://twt-thumbs.washtimes.com/media/image/2026/09/17/Romania_Politics__4765_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+      "ts": 1797700396000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Times World",
+            "b": "lean_right",
+            "u": "https://www.washingtontimes.com/news/2026/dec/19/russian-sabotage-threatens-nato-defenses-alliance-rearms/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "84fd7e24bd17",
+      "title": "Shipping disruption in the Strait of Hormuz drives $57 billion debt risk for developing economies",
+      "description": "A crisis in the Strait of Hormuz has spiked fuel, food and fertilizer prices, threatening debt‑laden developing nations with a $57 billion shock.",
+      "lat": 27.67,
+      "lng": 58.15520000000001,
+      "severity": 3,
+      "location": "Strait of Hormuz",
+      "source": "Sputnik International",
+      "url": "https://sputnikglobe.com/20261219/hormuz-crisis-triggered-by-iran-war-threatens-developing-economies-with-57b-debt-bomb-1125274960.html",
+      "image": null,
+      "ts": 1797697965000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261219/hormuz-crisis-triggered-by-iran-war-threatens-developing-economies-with-57b-debt-bomb-1125274960.html"
+          }
+        ]
+      }
+    },
     {
       "id": "4a31b6981cd9",
       "title": "Japanese companies issue record $160 bn in foreign‑currency bonds",
@@ -447,6 +667,39 @@
       }
     },
     {
+      "id": "cf5ab31dd1b9",
+      "title": "Tanzania’s economy accelerates to 6.3 % growth as government seeks private investment",
+      "description": "The Tanzanian government reports a 6.3 % GDP expansion and is courting private capital to boost industrialisation and job creation.",
+      "lat": -6.79,
+      "lng": 39.28,
+      "severity": 2,
+      "location": "Dar es Salaam, Tanzania",
+      "source": "All Africa",
+      "url": "https://allafrica.com/stories/202612180472.html",
+      "image": null,
+      "ts": 1797626191000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "All Africa",
+            "b": "center",
+            "u": "https://allafrica.com/stories/202612180472.html"
+          }
+        ]
+      }
+    },
+    {
       "id": "429e5603a2eb",
       "title": "Congo Minister Says US Firms Eye Its Mines",
       "description": "The deputy prime minister said US companies are interested in investing in Congolese mining projects following the US‑Congo minerals pact.",
@@ -475,54 +728,6 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/dr-congo-us-firms-mining-sites-mukoko/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "06339944fd43",
-      "title": "Romanian President reports Russian drone attacks on Black Sea ships",
-      "description": "Romanian President Nicușor Dan reported that Russian drones launched from Crimea struck three merchant vessels in the Black Sea.",
-      "lat": 45.28,
-      "lng": 28.650000000000006,
-      "severity": 3,
-      "location": "Constanța, Romania",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
-      "image": null,
-      "ts": 1797622618000,
-      "coverage": {
-        "left": 0,
-        "center": 4,
-        "right": 0,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 4,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
           }
         ]
       }
@@ -7323,181 +7528,6 @@
             "n": "Breitbart",
             "b": "right",
             "u": "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "64973ae26ad7",
-      "title": "Prabowo’s Office Says Military Backs Him, Warns Against Treason",
-      "description": "Indonesian President Prabowo Subianto announces broad military support and threatens decisive action against alleged treasoners, heightening political tension.",
-      "lat": -6.21,
-      "lng": 106.85,
-      "severity": 3,
-      "location": "Jakarta, Indonesia",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him",
-      "image": null,
-      "ts": 1796013158000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him"
-          }
-        ]
-      }
-    },
-    {
-      "id": "028af46a562d",
-      "title": "Spain’s conservatives and far‑right win general election",
-      "description": "The People’s Party and Vox secured a combined majority, ending Pedro Sánchez’s left‑wing government.",
-      "lat": 40.42,
-      "lng": -3.7,
-      "severity": 3,
-      "location": "Madrid, Spain",
-      "source": "DW News",
-      "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-      "image": null,
-      "ts": 1796007328633,
-      "coverage": {
-        "left": 1,
-        "center": 2,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Buenos Aires Times",
-            "b": "center",
-            "u": "https://www.batimes.com.ar/news/world/spanish-conservatives-win-look-to-govern-with-far-right-vox.phtml"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e55b217985cc",
-      "title": "U.S. defense firm Shield AI seeks to expand autonomous‑flight partnerships in South Korea",
-      "description": "Shield AI announced plans to deepen cooperation with South Korean partners on autonomous aerial systems.",
-      "lat": 37.56,
-      "lng": 126.98,
-      "severity": 2,
-      "location": "Seoul, South Korea",
-      "source": "Yonhap News",
-      "url": "https://en.yna.co.kr/view/AEN20261130006300320",
-      "image": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008270001300_P2.jpg",
-      "ts": 1796006827000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Yonhap News",
-            "b": "center",
-            "u": "https://en.yna.co.kr/view/AEN20261130006300320"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e4eb437134e8",
-      "title": "Taiwan local elections set back Xi’s unification ambitions",
-      "description": "Results of Taiwan’s elections weakened the China‑friendly opposition, complicating Beijing’s push for reunification.",
-      "lat": 26.13,
-      "lng": 121.56,
-      "severity": 3,
-      "location": "Taipei, Taiwan",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-30/taiwan-vote-deals-setback-to-xi-s-unification-ambitions-video",
-      "image": null,
-      "ts": 1796006179000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/videos/2026-11-30/taiwan-vote-deals-setback-to-xi-s-unification-ambitions-video"
-          }
-        ]
-      }
-    },
-    {
-      "id": "01d9c1287432",
-      "title": "Israeli cabinet approves pilot deployment of an international force to disarm Hamas",
-      "description": "Israel's cabinet gave the green light for a limited international force to enter Gaza with the aim of neutralising Hamas' weapons.",
-      "lat": 31.78,
-      "lng": 35.22,
-      "severity": 3,
-      "location": "Jerusalem, Israel",
-      "source": "Jerusalem Post",
-      "url": "https://www.jpost.com/international/article-916536",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3933,w_5900/703319",
-      "ts": 1795999088000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "The Hill",
-            "b": "center",
-            "u": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
           }
         ]
       }
