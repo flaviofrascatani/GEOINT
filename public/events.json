@@ -1,7 +1,139 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T04:58:24.678955+00:00",
+  "updated": "2026-12-19T10:40:46.271181+00:00",
   "events": [
+    {
+      "id": "bac76d2d34ec",
+      "title": "Israeli air attack on central Gaza kills mother and teenage daughter",
+      "description": "An Israeli airstrike on central Gaza resulted in civilian casualties, including a mother and her teenage daughter, amid ongoing conflict.",
+      "lat": 31.52,
+      "lng": 34.46000000000001,
+      "severity": 4,
+      "location": "Gaza City, Gaza Strip",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "image": null,
+      "ts": 1797676514000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b43c6137f85f",
+      "title": "With little progress made against U.S. blockade, Iran escalates attacks",
+      "description": "Iran broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and surrounding waters as diplomatic talks stalled.",
+      "lat": 26.57,
+      "lng": 56.25,
+      "severity": 4,
+      "location": "Strait of Hormuz",
+      "source": "Washington Post World",
+      "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+      "image": null,
+      "ts": 1797674400000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f8ea8e458d29",
+      "title": "Senior S. Korean, U.S. diplomats meet to discuss N.K. nuclear issue",
+      "description": "Senior diplomats from South Korea and the United States met in Seoul to coordinate policy on North Korea’s nuclear program.",
+      "lat": 37.56,
+      "lng": 126.98,
+      "severity": 2,
+      "location": "Seoul, South Korea",
+      "source": "Yonhap News",
+      "url": "https://en.yna.co.kr/view/AEN20261219004300315",
+      "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/19/AEN20261219004300315_01_i_P2.jpg",
+      "ts": 1797674215000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20261219004300315"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bc3f7bf5edba",
+      "title": "Cuba’s solar power drive gains momentum amid US oil blockade",
+      "description": "Cuba reports rapid expansion of solar capacity, installing 1,500 MW by 2026 and equipping over 190,000 homes with panels.",
+      "lat": 21.12,
+      "lng": -75.82,
+      "severity": 2,
+      "location": "Santiago de Cuba, Cuba",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
+      "image": "http://images.euronews.com/articles/stories/10/04/12/39/640x360_cmsv2_b8493b34-5de6-5df3-85c5-40e34f319e9f-10041239.jpg?1797604567",
+      "ts": 1797672265000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/"
+          }
+        ]
+      }
+    },
     {
       "id": "4a47bb866657",
       "title": "Türkiye wants to dispose of Russian S‑400s, says Defence Minister",
@@ -241,13 +373,13 @@
     {
       "id": "a5a1030ddf97",
       "title": "Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers",
-      "description": "El Departamento de Estado de EE. UU. anunció nuevas sanciones contra facilitadores financieros del régimen cubano.",
+      "description": "The United States announced additional sanctions targeting Cuban financial facilitators and economic enablers.",
       "lat": 24.23,
       "lng": -80.4748,
-      "severity": 2,
+      "severity": 3,
       "location": "La Habana, Cuba",
       "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc05rN2FnUG1aMEdZcVlSdkx1dHFOdTJ6MDd2Uk1BdExteEg3Nmo5alhUTmY2ak9hc3pIdUJuRWtad2FBdDdYSlJmY3FudnNRa05Sb2NTTEk3YzhxOG84NW8yekExcmlZUlctcjFralFmZEktX2xnYVRlU0pNZmNQOHVYdWxjTFZpckRtcnFPWTdmc0dxN21CbDB3clJyVWdrUTd1ZjVCMnZBamJ2bUx4WVJqeHplVkRWWXdqYTBhenBlTDRkZHBxbXRTUDFrMndXTGVVWGdPOHdpVlJXandsNk84R1IyXzJZZFMzaGluUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHhNLU00bHF0V00yR1hpU09uWlp6U0FRdlZTWUVvSXVOQjN4RzdfQWt3SzE1TlZPU19DNDZtU1BVaUl4T0p6VmZ3c0dZY1M3Tmlmb2NyUl9iZmJNd1BZXzVFcmt5cDU3dW00ZC1QZTN4cjFxX3Vya1dvZ1g3c1F0Qmc0VTNHVmo2ZjMyOUN6NndMMVBzTnAweXhubGRFU0ZtSWplbUV0MGJvTTRTZEQ2ejhfeWlEOTlibHhZZW1ZZVJJMlF0LVUwaVcwbE56M3B6eWwyOEt6WEVqTW1UdGZzV2otb0NUcUV4TnV2SnB3?oc=5",
       "image": null,
       "ts": 1797614690000,
       "coverage": {
@@ -266,7 +398,7 @@
           {
             "n": "GNews Geopolitics",
             "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQc05rN2FnUG1aMEdZcVlSdkx1dHFOdTJ6MDd2Uk1BdExteEg3Nmo5alhUTmY2ak9hc3pIdUJuRWtad2FBdDdYSlJmY3FudnNRa05Sb2NTTEk3YzhxOG84NW8yekExcmlZUlctcjFralFmZEktX2xnYVRlU0pNZmNQOHVYdWxjTFZpckRtcnFPWTdmc0dxN21CbDB3clJyVWdrUTd1ZjVCMnZBamJ2bUx4WVJqeHplVkRWWXdqYTBhenBlTDRkZHBxbXRTUDFrMndXTGVVWGdPOHdpVlJXandsNk84R1IyXzJZZFMzaGluUQ?oc=5"
+            "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHhNLU00bHF0V00yR1hpU09uWlp6U0FRdlZTWUVvSXVOQjN4RzdfQWt3SzE1TlZPU19DNDZtU1BVaUl4T0p6VmZ3c0dZY1M3Tmlmb2NyUl9iZmJNd1BZXzVFcmt5cDU3dW00ZC1QZTN4cjFxX3Vya1dvZ1g3c1F0Qmc0VTNHVmo2ZjMyOUN6NndMMVBzTnAweXhubGRFU0ZtSWplbUV0MGJvTTRTZEQ2ejhfeWlEOTlibHhZZW1ZZVJJMlF0LVUwaVcwbE56M3B6eWwyOEt6WEVqTW1UdGZzV2otb0NUcUV4TnV2SnB3?oc=5"
           }
         ]
       }
@@ -2773,69 +2905,6 @@
       }
     },
     {
-      "id": "bac76d2d34ec",
-      "title": "Newborn in Gaza in critical condition after Israeli strike kills mother",
-      "description": "A baby delivered alive in Gaza is in critical condition with shrapnel near the heart after the mother was killed by an Israeli airstrike.",
-      "lat": 31.52,
-      "lng": 34.46000000000001,
-      "severity": 3,
-      "location": "Gaza City, Gaza Strip",
-      "source": "HuffPost World",
-      "url": "https://www.huffpost.com/entry/gaza-israel-strike-newborn-critical_n_6b1daa34e4b0ae36ddeb55d1",
-      "image": null,
-      "ts": 1797106518000,
-      "coverage": {
-        "left": 2,
-        "center": 4,
-        "right": 1,
-        "total": 7,
-        "buckets": {
-          "left": 1,
-          "lean_left": 1,
-          "center": 4,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "HuffPost World",
-            "b": "left",
-            "u": "https://www.huffpost.com/entry/gaza-israel-strike-newborn-critical_n_6b1daa34e4b0ae36ddeb55d1"
-          },
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/gaza-doctors-say-saved-baby-womb-mother-killed-israeli-strike"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike"
-          },
-          {
-            "n": "Daily Sabah",
-            "b": "lean_right",
-            "u": "https://www.dailysabah.com/world/mid-east/gazan-baby-born-orphaned-after-israeli-strike-kills-pregnant-mother"
-          }
-        ]
-      }
-    },
-    {
       "id": "9005bb843ebb",
       "title": "Israel appoints Ron Prosor as new ambassador to the United States",
       "description": "Prime Minister Gadi Eisenkot named veteran diplomat Ron Prosor as Israel's next ambassador to Washington, signaling continued diplomatic engagement.",
@@ -3776,6 +3845,39 @@
             "n": "Buenos Aires Times",
             "b": "center",
             "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4c29196d7445",
+      "title": "From African classrooms to Egypt's medical app, China's open‑source AI initiative trains Global South teachers",
+      "description": "China launched an open‑source AI program to train teachers in Africa and Egypt, promoting affordable computing solutions.",
+      "lat": 31.14,
+      "lng": 33.14519999999999,
+      "severity": 1,
+      "location": "Cairo, Egypt",
+      "source": "Global Times",
+      "url": "https://www.globaltimes.cn/page/202612/1375961.shtml",
+      "image": null,
+      "ts": 1796860800000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Global Times",
+            "b": "right",
+            "u": "https://www.globaltimes.cn/page/202612/1375961.shtml"
           }
         ]
       }
@@ -7411,158 +7513,6 @@
             "n": "DW News",
             "b": "center",
             "u": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a9b94b78c62c",
-      "title": "China’s green energy trading revolution",
-      "description": "Beijing launches a national real‑time market for solar and wind power to reduce coal use.",
-      "lat": 39.9,
-      "lng": 116.4,
-      "severity": 2,
-      "location": "Beijing, China",
-      "source": "Financial Times World",
-      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-      "image": null,
-      "ts": 1795915000000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5259f46eb393",
-      "title": "Israel’s Netanyahu offers to let Eisenkot lead first in power‑sharing government",
-      "description": "Netanyahu and Gadi Eisenkot agreed to meet to discuss a rotating premiership and coalition formation after inconclusive elections.",
-      "lat": 32.88,
-      "lng": 37.12520000000001,
-      "severity": 2,
-      "location": "Jerusalem, Israel",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
-      "image": null,
-      "ts": 1795905021000,
-      "coverage": {
-        "left": 1,
-        "center": 4,
-        "right": 0,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 4,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/"
-          },
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/11/eisenkot-and-netanyahu-hold-coalition-talks-sunday-after-rotating-pm-offer"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2645981c83bf",
-      "title": "France and seven other countries call for Palestinian elections in early 2027",
-      "description": "France, the UK, Canada and others urged the Palestinian Authority to hold delayed parliamentary and presidential elections by March 2027.",
-      "lat": 48.86,
-      "lng": 2.35,
-      "severity": 2,
-      "location": "Paris, France",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
-      "image": "https://s.france24.com/media/display/7e496a74-eb66-11f1-b168-77d069279b82/w:1024/p:16x9/AFP-20050109-PAR2005010927432-v1-HighRes-ItalyPalestineElections.jpg",
-      "ts": 1795896256000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027"
-          }
-        ]
-      }
-    },
-    {
-      "id": "83bd33621447",
-      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-      "description": "The Iranian currency fell to a historic low amid soaring inflation and the impact of international sanctions.",
-      "lat": 36.79,
-      "lng": 53.295199999999994,
-      "severity": 3,
-      "location": "Tehran, Iran",
-      "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "image": null,
-      "ts": 1795894482000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "GNews Geopolitics",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5"
           }
         ]
       }
