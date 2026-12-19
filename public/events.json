@@ -1,7 +1,149 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T10:40:46.271181+00:00",
+  "updated": "2026-12-19T15:50:50.139765+00:00",
   "events": [
+    {
+      "id": "4a31b6981cd9",
+      "title": "Japanese companies issue record $160 bn in foreign‑currency bonds",
+      "description": "Japanese corporations raised a record $160 billion by issuing foreign‑currency bonds, marking a major financing push.",
+      "lat": 35.68,
+      "lng": 139.76,
+      "severity": 2,
+      "location": "Tokyo, Japan",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+      "image": null,
+      "ts": 1797695450012,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Nikkei Asia",
+            "b": "center",
+            "u": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ddbfe149a4a1",
+      "title": "Russia dismantles Ukraine's military industry",
+      "description": "Russian forces struck energy and transport infrastructure used to support Ukraine's military, according to the Russian Defense Ministry.",
+      "lat": 51.55,
+      "lng": 32.42519999999999,
+      "severity": 4,
+      "location": "Kyiv, Ukraine",
+      "source": "Sputnik International",
+      "url": "https://sputnikglobe.com/20261219/russia-dismantles-ukraines-military-industry--mod-1125274817.html",
+      "image": "https://cdn.imgsputnikglobe.com/img/07e9/0a/1e/1123036722_0:0:1860:1046_600x0_80_0_0_39fda8f80dcda20755537fcc220c4258.jpg",
+      "ts": 1797693494000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261219/russia-dismantles-ukraines-military-industry--mod-1125274817.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a7b82b8ac36d",
+      "title": "Moody's keeps Ecopetrol in risky credit tier",
+      "description": "Moody's placed Colombia's state oil company Ecopetrol in the Ba2 risky tier, citing the government's $3.3 billion debt to the firm.",
+      "lat": 4.71,
+      "lng": -74.07,
+      "severity": 3,
+      "location": "Bogotá, Colombia",
+      "source": "Rio Times",
+      "url": "https://www.riotimesonline.com/ecopetrol-moodys-ba2-negative-outlook-december-2026/",
+      "image": null,
+      "ts": 1797693018000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/ecopetrol-moodys-ba2-negative-outlook-december-2026/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eb46e4204d0b",
+      "title": "Romania accuses Russia of attacking three cargo ships in NATO country's waters",
+      "description": "Romania says Russian forces attacked three commercial cargo vessels in its Black Sea territorial waters.",
+      "lat": 44.18,
+      "lng": 28.65,
+      "severity": 3,
+      "location": "Constanța, Romania",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "ts": 1797692705000,
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 3,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
+          }
+        ]
+      }
+    },
     {
       "id": "bac76d2d34ec",
       "title": "Israeli air attack on central Gaza kills mother and teenage daughter",
@@ -333,6 +475,54 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/dr-congo-us-firms-mining-sites-mukoko/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06339944fd43",
+      "title": "Romanian President reports Russian drone attacks on Black Sea ships",
+      "description": "Romanian President Nicușor Dan reported that Russian drones launched from Crimea struck three merchant vessels in the Black Sea.",
+      "lat": 45.28,
+      "lng": 28.650000000000006,
+      "severity": 3,
+      "location": "Constanța, Romania",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea",
+      "image": null,
+      "ts": 1797622618000,
+      "coverage": {
+        "left": 0,
+        "center": 4,
+        "right": 0,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 4,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
           }
         ]
       }
@@ -7308,211 +7498,6 @@
             "n": "The Hill",
             "b": "center",
             "u": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2c23e5205fb2",
-      "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-      "description": "Israel’s caretaker government approved a pilot deployment of an International Stabilization Force in the Gaza Strip aimed at disarming Hamas.",
-      "lat": 31.5206,
-      "lng": 34.46000000000001,
-      "severity": 3,
-      "location": "Gaza City, Gaza Strip",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-      "image": "https://s.france24.com/media/display/10afd498-ec39-11f1-8f27-77d069279b82/w:1024/p:16x9/AP26312588697056.jpg",
-      "ts": 1795986954000,
-      "coverage": {
-        "left": 0,
-        "center": 4,
-        "right": 0,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 4,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "CNBC World",
-            "b": "center",
-            "u": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/middle-east/2026/1129/1601077-israel-gaza-force/"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
-          },
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/israel-news/article-916523"
-          }
-        ]
-      }
-    },
-    {
-      "id": "97be175243a0",
-      "title": "Netanyahu's push for unity government collapses in Israel",
-      "description": "Former chief of staff Gadi Eisenkot rejected Prime Minister Netanyahu’s offer to form a unity government, deepening the political deadlock.",
-      "lat": 31.7683,
-      "lng": 37.1189,
-      "severity": 3,
-      "location": "Jerusalem, Israel",
-      "source": "Fox News World",
-      "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/Netanyahu-Eisenkot-split.jpg?ve=1&tl=1",
-      "ts": 1795972959000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
-          }
-        ]
-      }
-    },
-    {
-      "id": "7ee531bdf20b",
-      "title": "Neutral Swiss vote on easing arms export rules",
-      "description": "Switzerland’s parliament approved a relaxation of its arms‑export regulations, citing changed security calculations after Russia’s invasion of Ukraine.",
-      "lat": 46.95,
-      "lng": 7.45,
-      "severity": 2,
-      "location": "Bern, Switzerland",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/576557.jpg",
-      "ts": 1795954020000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8d11fd06d918",
-      "title": "Saudi and Houthi forces continue to trade strikes",
-      "description": "The Saudi‑led coalition said it intercepted additional ballistic missile attacks from the Iran‑backed Houthi militia.",
-      "lat": 24.71,
-      "lng": 46.68,
-      "severity": 3,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-      "image": "https://th-i.thgim.com/public/incoming/arqxz1/article71752549.ece/alternates/LANDSCAPE_1200/Pakistan_62937.jpg",
-      "ts": 1795947941000,
-      "coverage": {
-        "left": 2,
-        "center": 1,
-        "right": 1,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 1,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
-          },
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/"
-          },
-          {
-            "n": "Daily Sabah",
-            "b": "lean_right",
-            "u": "https://www.dailysabah.com/world/mid-east/pakistan-sends-soldiers-to-saudi-arabia-to-tackle-houthi-threat"
-          }
-        ]
-      }
-    },
-    {
-      "id": "105c7a642ead",
-      "title": "UN expert Albanese denied entry to Costa Rica",
-      "description": "UN special rapporteur for Palestinian territories was turned away at Costa Rica’s border over alleged security concerns.",
-      "lat": 9.93,
-      "lng": -84.09,
-      "severity": 3,
-      "location": "San José, Costa Rica",
-      "source": "DW News",
-      "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
-      "image": null,
-      "ts": 1795923668228,
-      "coverage": {
-        "left": 2,
-        "center": 1,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf"
           }
         ]
       }
