@@ -1,7 +1,73 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T14:24:12.063073+00:00",
+  "updated": "2026-12-20T18:47:35.744155+00:00",
   "events": [
+    {
+      "id": "8e898e59961e",
+      "title": "US intelligence points to Russia in deadly Serbian blast",
+      "description": "Belgrade officials said U.S. intelligence linked the recent explosion in the Serbian capital to Russian involvement ahead of the presidential election.",
+      "lat": 44.8,
+      "lng": 22.375200000000007,
+      "severity": 3,
+      "location": "Belgrade, Serbia",
+      "source": "Financial Times World",
+      "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+      "image": null,
+      "ts": 1797791296000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "669150721253",
+      "title": "Türkiye expands diplomatic network to 267 missions: Fidan",
+      "description": "Foreign Minister Hakan Fidan announced that Turkey has increased its diplomatic missions to 267, making it one of the three largest networks worldwide.",
+      "lat": 41.03,
+      "lng": 34.76519999999999,
+      "severity": 1,
+      "location": "Ankara, Turkey",
+      "source": "Daily Sabah",
+      "url": "https://www.dailysabah.com/politics/diplomacy/turkiye-expands-diplomatic-network-to-267-missions-fidan",
+      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/20/475768.jpg",
+      "ts": 1797791220000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/politics/diplomacy/turkiye-expands-diplomatic-network-to-267-missions-fidan"
+          }
+        ]
+      }
+    },
     {
       "id": "dfd60e39d305",
       "title": "Russia suspected behind Serbia explosives factory blasts, US intelligence says",
@@ -7437,72 +7503,6 @@
             "n": "Al Jazeera",
             "b": "lean_left",
             "u": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e389b2213408",
-      "title": "UK sets up new command centre to boost homeland defence",
-      "description": "Britain launched a new military command centre to better coordinate responses to rising hybrid threats.",
-      "lat": 51.51,
-      "lng": 1.7752000000000123,
-      "severity": 2,
-      "location": "London, United Kingdom",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/uk-sets-new-command-centre-boost-homeland-defence",
-      "image": null,
-      "ts": 1796165202000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/uk-sets-new-command-centre-boost-homeland-defence"
-          }
-        ]
-      }
-    },
-    {
-      "id": "9faffc4db395",
-      "title": "Delcy Rodríguez says Venezuela will issue pardons in December for protest participants",
-      "description": "Venezuela's acting president announced a forthcoming pardon for individuals involved in recent anti‑government protests.",
-      "lat": 11.58,
-      "lng": -66.9,
-      "severity": 1,
-      "location": "Caracas, Venezuela",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877",
-      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg",
-      "ts": 1796164483000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877"
           }
         ]
       }
