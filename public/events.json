@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T18:47:35.744155+00:00",
+  "updated": "2026-12-20T22:17:02.512384+00:00",
   "events": [
+    {
+      "id": "590a84191d9d",
+      "title": "SOUTHCOM: U.S. forces strike 3 alleged drug boats in recent days",
+      "description": "U.S. Southern Command reported that American forces intercepted and struck three vessels suspected of drug trafficking in the Caribbean region.",
+      "lat": 15.0,
+      "lng": -85.0,
+      "severity": 2,
+      "location": "Caribbean Sea",
+      "source": "OAN",
+      "url": "https://www.oann.com/newsroom/southcom-u-s-forces-strike-3-alleged-drug-boats-in-recent-days/",
+      "image": null,
+      "ts": 1797797978000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "OAN",
+            "b": "right",
+            "u": "https://www.oann.com/newsroom/southcom-u-s-forces-strike-3-alleged-drug-boats-in-recent-days/"
+          }
+        ]
+      }
+    },
     {
       "id": "8e898e59961e",
       "title": "US intelligence points to Russia in deadly Serbian blast",
@@ -64,6 +97,163 @@
             "n": "Daily Sabah",
             "b": "lean_right",
             "u": "https://www.dailysabah.com/politics/diplomacy/turkiye-expands-diplomatic-network-to-267-missions-fidan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e41b1d95c487",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "Hezbollah supporters gathered in central Beirut for a large demonstration amid heightened tensions with the Lebanese state.",
+      "lat": 33.89,
+      "lng": 37.4152,
+      "severity": 3,
+      "location": "Beirut, Lebanon",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "ts": 1797789428000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "Google News Top",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ac74a59fe1a",
+      "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "description": "Drone strikes on a displacement camp near Nyala, Sudan, killed dozens of civilians, including children, according to the United Nations.",
+      "lat": 12.05,
+      "lng": 24.95,
+      "severity": 4,
+      "location": "Nyala, Sudan",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+      "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
+      "ts": 1797789227000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
+          },
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/sudan-drone-strikes-kill-dozens-nyala-camp-un-says/"
+          },
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/world/africa/drone-strikes-kill-civilians-in-sudan-as-army-rsf-escalate-attacks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "27c5a9b78559",
+      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+      "description": "France’s foreign minister called on Israel to pull its forces out of southern Lebanon and condemned ongoing settlement expansion.",
+      "lat": 31.78,
+      "lng": 35.22,
+      "severity": 3,
+      "location": "Jerusalem, Israel",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+      "image": null,
+      "ts": 1797784222000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/12/20/france-s-foreign-minister-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion_6809035_4.html"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8161aa76e7a2",
+      "title": "Jordan executes NINE death row inmates on terror charges",
+      "description": "Jordan carried out the execution of nine prisoners convicted of terrorism, including those responsible for a deadly church attack.",
+      "lat": 31.95,
+      "lng": 35.93000000000001,
+      "severity": 4,
+      "location": "Amman, Jordan",
+      "source": "Mirror World",
+      "url": "https://www.mirror.co.uk/news/world-news/jordan-executes-nine-death-row-37996893",
+      "image": "https://i2-prod.mirror.co.uk/incoming/article37805388.ece/ALTERNATES/s615/2_JORDAN-UNREST-SHOOTING-RELIGION.jpg",
+      "ts": 1797775219000,
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/jordan-executes-3-convicted-church-attack-mideast-news-139070690"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/jordan-executes-nine-death-row-37996893"
           }
         ]
       }
@@ -816,6 +1006,39 @@
       }
     },
     {
+      "id": "8a7cb7589a0c",
+      "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+      "description": "A shipwreck near Lampedusa, Italy, claimed 19 lives, among them nine children, as rescue teams recovered additional bodies.",
+      "lat": 35.5,
+      "lng": 12.61,
+      "severity": 3,
+      "location": "Lampedusa, Italy",
+      "source": "ABC News International",
+      "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
+      "image": "https://s.abcnews.com/images/International/wirestory_5b3e5547f3d5e8538276685fca181c6f_4x3_384.jpg",
+      "ts": 1797697236000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522"
+          }
+        ]
+      }
+    },
+    {
       "id": "4a31b6981cd9",
       "title": "Japanese companies issue record $160 bn in foreign‑currency bonds",
       "description": "Japanese corporations raised a record $160 billion by issuing foreign‑currency bonds, marking a major financing push.",
@@ -1430,7 +1653,7 @@
       "description": "The United States announced additional sanctions targeting Cuban financial facilitators and economic enablers.",
       "lat": 24.23,
       "lng": -80.4748,
-      "severity": 3,
+      "severity": 2,
       "location": "La Habana, Cuba",
       "source": "GNews Geopolitics",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHhNLU00bHF0V00yR1hpU09uWlp6U0FRdlZTWUVvSXVOQjN4RzdfQWt3SzE1TlZPU19DNDZtU1BVaUl4T0p6VmZ3c0dZY1M3Tmlmb2NyUl9iZmJNd1BZXzVFcmt5cDU3dW00ZC1QZTN4cjFxX3Vya1dvZ1g3c1F0Qmc0VTNHVmo2ZjMyOUN6NndMMVBzTnAweXhubGRFU0ZtSWplbUV0MGJvTTRTZEQ2ejhfeWlEOTlibHhZZW1ZZVJJMlF0LVUwaVcwbE56M3B6eWwyOEt6WEVqTW1UdGZzV2otb0NUcUV4TnV2SnB3?oc=5",
@@ -7240,269 +7463,6 @@
             "n": "The Africa Report",
             "b": "center",
             "u": "https://www.theafricareport.com/438494/niger-how-abdourahamane-tiani-is-securing-niamey-and-his-grip-on-power/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0cccc8a8f9ca",
-      "title": "Netanyahu renews unity government offer, Eisenkot accuses him of insincerity",
-      "description": "Israeli Prime Minister Netanyahu offered a unity government arrangement, which Defense Minister Eisenkot criticized as insincere.",
-      "lat": 31.78,
-      "lng": 35.22,
-      "severity": 2,
-      "location": "Jerusalem, Israel",
-      "source": "Jerusalem Post",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916900",
-      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_1414,w_2000/743934",
-      "ts": 1796239006000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916900"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6c0191c540d0",
-      "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
-      "description": "Foreign ministers in Brussels failed to agree on a policy to intercept Russian missiles targeting Ukraine.",
-      "lat": 50.85,
-      "lng": 4.35,
-      "severity": 3,
-      "location": "Brussels, Belgium",
-      "source": "DW News",
-      "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf",
-      "image": null,
-      "ts": 1796235040937,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 1,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit"
-          },
-          {
-            "n": "Daily Sabah",
-            "b": "lean_right",
-            "u": "https://www.dailysabah.com/world/europe/russian-strikes-kill-17-in-ukraine-damage-german-embassy-in-kyiv"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4aeca3697fa2",
-      "title": "Strike in Kyiv kills 9, damages German Embassy",
-      "description": "A Russian missile strike hit the German Embassy in Kyiv, killing nine people and damaging diplomatic premises.",
-      "lat": 51.55,
-      "lng": 32.42519999999999,
-      "severity": 4,
-      "location": "Kyiv, Ukraine",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
-      "image": null,
-      "ts": 1796233404000,
-      "coverage": {
-        "left": 2,
-        "center": 6,
-        "right": 1,
-        "total": 9,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 6,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/"
-          },
-          {
-            "n": "Le Monde English",
-            "b": "lean_left",
-            "u": "https://www.lemonde.fr/en/international/article/2026/12/02/russian-attack-near-german-embassy-in-kyiv-kills-8_6793869_4.html"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "IBTimes",
-            "b": "center",
-            "u": "https://www.ibtimes.com/russian-drone-strikes-near-german-embassy-kyiv-3810405"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-02/zelenskyy-visits-frontline-troops-as-moscow-targets-kyiv"
-          },
-          {
-            "n": "Daily Sabah",
-            "b": "lean_right",
-            "u": "https://www.dailysabah.com/world/europe/russian-strikes-kill-17-in-ukraine-damage-german-embassy-in-kyiv"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a0d29a193b11",
-      "title": "India, Bangladesh Hold Joint Border Talks Amid Sheikh Hasina's Planned Return",
-      "description": "The sixth joint boundary conference between India and Bangladesh commenced at the Sushma Swaraj Bhawan in New Delhi.",
-      "lat": 29.71,
-      "lng": 77.23000000000002,
-      "severity": 2,
-      "location": "New Delhi, India",
-      "source": "NDTV World",
-      "url": "https://www.ndtv.com/world-news/india-bangladesh-hold-joint-border-talks-amid-sheikh-hasinas-planned-return-12409172#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/4yczz1a7x_sheikh-hasina_625x300_01_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "ts": 1796233033000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/india-bangladesh-hold-joint-border-talks-amid-sheikh-hasinas-planned-return-12409172#publisher=newsstand"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4f33799a907e",
-      "title": "China holds air patrols in East China Sea in response to Japan",
-      "description": "Chinese military aircraft conducted patrols over the East China Sea amid tensions with Japan.",
-      "lat": 25.75,
-      "lng": 123.5,
-      "severity": 3,
-      "location": "East China Sea, near Diaoyu/Senkaku Islands",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/02/577251.jpg",
-      "ts": 1796212680000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations"
-          },
-          {
-            "n": "Straits Times Asia",
-            "b": "center",
-            "u": "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ef71df492c8b",
-      "title": "Yemeni government forces attack Houthi-held territory as battles spread",
-      "description": "Yemeni government forces launched offensives against Houthi positions in several key battlegrounds, intensifying the civil war.",
-      "lat": 16.57,
-      "lng": 45.31999999999999,
-      "severity": 4,
-      "location": "Marib, Yemen",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
-      "image": null,
-      "ts": 1796165894000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss"
           }
         ]
       }
