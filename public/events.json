@@ -1,7 +1,93 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T22:17:02.512384+00:00",
+  "updated": "2026-12-21T01:31:49.732818+00:00",
   "events": [
+    {
+      "id": "eb46e4204d0b",
+      "title": "Romania accuses Russia of attacking its ships and shoots down drone",
+      "description": "Romania reported that Russian forces attacked three of its vessels and a drone was downed in NATO airspace, heightening regional tensions.",
+      "lat": 44.18,
+      "lng": 28.65,
+      "severity": 4,
+      "location": "Constanța, Romania",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "ts": 1797813093000,
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/romania-russia-nato-putin-drones-37995121"
+          },
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "338753f031e5",
+      "title": "Houthis claim strikes on Saudi ports and oil pipeline",
+      "description": "Yemen’s Houthi movement says it targeted two Saudi ports and an oil pipeline in retaliation for a Saudi strike on the Ras Isa port.",
+      "lat": 15.23,
+      "lng": 44.9726,
+      "severity": 2,
+      "location": "Taiz, Yemen",
+      "source": "RT News",
+      "url": "https://rt-english.com/news/650383-houthis-strike-saudi-ports/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "image": "https://c.ndtvimg.com/2026-11/u5r31ces_saudi-strikes-yemen_625x300_07_November_26.jpeg",
+      "ts": 1797811509000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 1,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation"
+          },
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650383-houthis-strike-saudi-ports/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          }
+        ]
+      }
+    },
     {
       "id": "590a84191d9d",
       "title": "SOUTHCOM: U.S. forces strike 3 alleged drug boats in recent days",
@@ -216,6 +302,39 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "28fb0c56ae5a",
+      "title": "Iraqi and Kurdish authorities sign border‑security coordination deal",
+      "description": "Iraq’s central government and the semi‑autonomous Kurdish region agreed to coordinate security operations along their international borders to reduce tensions.",
+      "lat": 36.1911,
+      "lng": 44.0092,
+      "severity": 2,
+      "location": "Erbil, Iraq",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/iraqi-kurdish-authorities-strike-international-borders-deal-after-tensions",
+      "image": null,
+      "ts": 1797777987000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/iraqi-kurdish-authorities-strike-international-borders-deal-after-tensions"
           }
         ]
       }
@@ -1133,49 +1252,6 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/ecopetrol-moodys-ba2-negative-outlook-december-2026/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "eb46e4204d0b",
-      "title": "Romania accuses Russia of attacking three cargo ships in NATO country's waters",
-      "description": "Romania says Russian forces attacked three commercial cargo vessels in its Black Sea territorial waters.",
-      "lat": 44.18,
-      "lng": 28.65,
-      "severity": 3,
-      "location": "Constanța, Romania",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
-      "ts": 1797692705000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-18/romania-says-three-cargo-ships-struck-by-drones-in-black-sea"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
           }
         ]
       }
@@ -5763,54 +5839,6 @@
       }
     },
     {
-      "id": "338753f031e5",
-      "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
-      "description": "Houthis reported that Saudi airstrikes killed nine people following a symbolic attack on a Riyadh skyscraper.",
-      "lat": 15.23,
-      "lng": 44.9726,
-      "severity": 3,
-      "location": "Taiz, Yemen",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
-      "image": "https://c.ndtvimg.com/2026-11/u5r31ces_saudi-strikes-yemen_625x300_07_November_26.jpeg",
-      "ts": 1796679026000,
-      "coverage": {
-        "left": 3,
-        "center": 1,
-        "right": 0,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 3,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
-          },
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit"
-          }
-        ]
-      }
-    },
-    {
       "id": "7556138211c9",
       "title": "UK pledges more long-range missiles for Ukraine",
       "description": "Britain will supply Ukraine with additional Storm Shadow cruise missiles starting in January.",
@@ -7430,39 +7458,6 @@
             "n": "Washington Post World",
             "b": "lean_left",
             "u": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "1fbf41364f23",
-      "title": "Niger: How Abdourahamane Tiani is securing Niamey, and his grip on power",
-      "description": "Following the failed August coup, Niger’s junta leader has surrounded the capital with security forces, new army appointments and increased Russian support.",
-      "lat": 13.51,
-      "lng": 2.11,
-      "severity": 3,
-      "location": "Niamey, Niger",
-      "source": "The Africa Report",
-      "url": "https://www.theafricareport.com/438494/niger-how-abdourahamane-tiani-is-securing-niamey-and-his-grip-on-power/",
-      "image": null,
-      "ts": 1796303821000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "The Africa Report",
-            "b": "center",
-            "u": "https://www.theafricareport.com/438494/niger-how-abdourahamane-tiani-is-securing-niamey-and-his-grip-on-power/"
           }
         ]
       }
