@@ -1,14 +1,80 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T01:31:49.732818+00:00",
+  "updated": "2026-12-21T07:50:11.917698+00:00",
   "events": [
     {
+      "id": "8161aa76e7a2",
+      "title": "Jordan executes nine convicted of terrorism offences",
+      "description": "Jordan hanged nine individuals sentenced for terrorism, including those linked to a 2023 church attack.",
+      "lat": 31.95,
+      "lng": 35.93000000000001,
+      "severity": 3,
+      "location": "Amman, Jordan",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
+      "image": "https://i2-prod.mirror.co.uk/incoming/article37805388.ece/ALTERNATES/s615/2_JORDAN-UNREST-SHOOTING-RELIGION.jpg",
+      "ts": 1797838905000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5de4350438ac",
+      "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+      "description": "One person was killed and several wounded in a shooting in Beirut following a protest by Hezbollah supporters.",
+      "lat": 33.89,
+      "lng": 35.5,
+      "severity": 3,
+      "location": "Beirut, Lebanon",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hezbollah-beirut-protest.jpg?ve=1&tl=1",
+      "ts": 1797822528000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon"
+          }
+        ]
+      }
+    },
+    {
       "id": "eb46e4204d0b",
-      "title": "Romania accuses Russia of attacking its ships and shoots down drone",
-      "description": "Romania reported that Russian forces attacked three of its vessels and a drone was downed in NATO airspace, heightening regional tensions.",
+      "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+      "description": "Romania shot down a Russian drone in NATO airspace and blamed Moscow for recent attacks on three of its vessels.",
       "lat": 44.18,
       "lng": 28.65,
-      "severity": 4,
+      "severity": 3,
       "location": "Constanța, Romania",
       "source": "CBS News World",
       "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
@@ -16,13 +82,13 @@
       "ts": 1797813093000,
       "coverage": {
         "left": 2,
-        "center": 1,
+        "center": 0,
         "right": 0,
-        "total": 3,
+        "total": 2,
         "buckets": {
           "left": 0,
           "lean_left": 2,
-          "center": 1,
+          "center": 0,
           "lean_right": 0,
           "right": 0
         },
@@ -36,11 +102,6 @@
             "n": "Mirror World",
             "b": "lean_left",
             "u": "https://www.mirror.co.uk/news/world-news/romania-russia-nato-putin-drones-37995121"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
@@ -335,44 +396,6 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/12/iraqi-kurdish-authorities-strike-international-borders-deal-after-tensions"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8161aa76e7a2",
-      "title": "Jordan executes NINE death row inmates on terror charges",
-      "description": "Jordan carried out the execution of nine prisoners convicted of terrorism, including those responsible for a deadly church attack.",
-      "lat": 31.95,
-      "lng": 35.93000000000001,
-      "severity": 4,
-      "location": "Amman, Jordan",
-      "source": "Mirror World",
-      "url": "https://www.mirror.co.uk/news/world-news/jordan-executes-nine-death-row-37996893",
-      "image": "https://i2-prod.mirror.co.uk/incoming/article37805388.ece/ALTERNATES/s615/2_JORDAN-UNREST-SHOOTING-RELIGION.jpg",
-      "ts": 1797775219000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/jordan-executes-3-convicted-church-attack-mideast-news-139070690"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/jordan-executes-nine-death-row-37996893"
           }
         ]
       }
@@ -7425,39 +7448,6 @@
             "n": "Yonhap News",
             "b": "center",
             "u": "https://en.yna.co.kr/view/AEN20261204000200315"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3d4fda17df2a",
-      "title": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
-      "description": "Brazil says it will restore diplomatic relations with the United States after a row over alleged election interference.",
-      "lat": 38.9,
-      "lng": -77.04,
-      "severity": 1,
-      "location": "Washington, USA",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
-      "image": null,
-      "ts": 1796321022000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/"
           }
         ]
       }
