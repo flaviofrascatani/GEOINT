@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T14:55:47.955428+00:00",
+  "updated": "2026-12-22T20:48:16.752548+00:00",
   "events": [
     {
       "id": "1034b1de1474",
-      "title": "Chip stocks fall on US export curbs",
-      "description": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing, sending chip‑related shares lower.",
+      "title": "Chip stocks fall on US export curbs — Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+      "description": "US export restrictions on advanced chips hit Chinese manufacturers, causing a sharp drop in chip‑related stocks.",
       "lat": 38.9,
       "lng": -77.04,
-      "severity": 2,
+      "severity": 3,
       "location": "Washington, DC, USA",
       "source": "Financial Times World",
       "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
       "image": null,
-      "ts": 1797950880000,
+      "ts": 1797971843000,
       "coverage": {
         "left": 0,
         "center": 1,
@@ -31,6 +31,105 @@
             "n": "Financial Times World",
             "b": "center",
             "u": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c92965110fba",
+      "title": "Malawi's gold rush offers a glint of hope amid dollar drought",
+      "description": "Facing a foreign‑exchange shortage, many Malawians turn to informal gold mining as an alternative source of income.",
+      "lat": 13.99,
+      "lng": 33.78,
+      "severity": 3,
+      "location": "Lilongwe, Malawi",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2026/12/22/malawis-gold-rush-offers-a-glint-of-hope-amid-dollar-drought/",
+      "image": "http://images.euronews.com/articles/stories/10/04/52/30/640x360_cmsv2_100d1433-cc1b-5497-895b-5798669900cd-10045230.jpg?1797942894",
+      "ts": 1797970104000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/22/malawis-gold-rush-offers-a-glint-of-hope-amid-dollar-drought/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20b68fa9c40e",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "description": "S&P downgraded Nvidia’s credit rating, citing possible export‑control breaches and governance concerns.",
+      "lat": 37.32,
+      "lng": -122.03,
+      "severity": 3,
+      "location": "Cupertino, United States",
+      "source": "CNBC World",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "image": null,
+      "ts": 1797969209000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "034df5b70c69",
+      "title": "IRGC Co‑Founder Issues Warning After Targeting of Iranian Figures",
+      "description": "Mohsen Rafighdoost warned of retaliation after the killing of an Iranian scientist and three Quds Force officers.",
+      "lat": 36.79,
+      "lng": 53.295199999999994,
+      "severity": 2,
+      "location": "Tehran, Iran",
+      "source": "IBTimes",
+      "url": "https://www.ibtimes.com/former-irgc-founder-retaliation-killings-assassinations-3811214",
+      "image": null,
+      "ts": 1797966339000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/former-irgc-founder-retaliation-killings-assassinations-3811214"
           }
         ]
       }
@@ -7279,160 +7378,6 @@
             "n": "AGI Estero",
             "b": "center",
             "u": "https://www.agi.it/estero/news/2026-12-05/russia-ucraina-lavrov-nato-40315091/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f48c260b3dc4",
-      "title": "Pak says all militants dead in mining camp attack which killed 3 foreigners",
-      "description": "Pakistani security forces eliminated seven attackers after an assault on a copper‑gold mining camp in Balochistan that left eight hostages dead.",
-      "lat": 29.61,
-      "lng": 66.99,
-      "severity": 3,
-      "location": "Balochistan, Pakistan",
-      "source": "NDTV World",
-      "url": "https://www.ndtv.com/world-news/pakistan-says-all-7-attackers-dead-in-mining-camp-attack-which-killed-8-including-3-foreign-nationals-12423103#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/ud605oomw_barrick_625x300_05_December_26.jpg",
-      "ts": 1796494729000,
-      "coverage": {
-        "left": 2,
-        "center": 2,
-        "right": 0,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/pakistan-says-all-7-attackers-dead-in-mining-camp-attack-which-killed-8-including-3-foreign-nationals-12423103#publisher=newsstand"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0JyVUM4RG9YMHVYWHg1TzhsT2swQ013XzBpRUdLT0ZVUzRRTFU4a3pXTzM5dVhiM3BGTDFNUGo5WnlmbFVTeWhxQVA5UkNDZTJ6Yk1OeWlXS1JXc0dnOURLT2hhSU9qdXZiMWk3c1M5YnIwUVk1VFl4UWcyaTlYSnI4U011YkluYzFFSVlYcl9MYUh2V3I2SmktNl9DSEkzejZBRUdZbHhfTzFLdzJnTVY0N3RZRXdfaUE?oc=5"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2c9c2811be53",
-      "title": "Nidal Hasan execution scheduled at Fort Hood",
-      "description": "The US military will carry out the firing‑squad execution of former Fort Hood shooter Nidal Hasan.",
-      "lat": 31.87,
-      "lng": -97.73,
-      "severity": 3,
-      "location": "Fort Hood, Texas, USA",
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/",
-      "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338783065135-e1796493995121.jpg?w=900",
-      "ts": 1796494055000,
-      "coverage": {
-        "left": 1,
-        "center": 6,
-        "right": 0,
-        "total": 7,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 6,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/nidal-hasan-execution-supreme-court-37947286"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/2026/1205/1601786-firing-squad-to-execute-convicted-military-base-shooter/"
-          },
-          {
-            "n": "The Hill",
-            "b": "center",
-            "u": "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
-          },
-          {
-            "n": "AGI Estero",
-            "b": "center",
-            "u": "https://www.agi.it/estero/news/2026-12-05/fucilazione-hasan-fort-hood-40315903/"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/us-army-prepares-execute-fort-hood-shooter-nidal-hasan"
-          },
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986"
-          }
-        ]
-      }
-    },
-    {
-      "id": "22071ea15094",
-      "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
-      "description": "Iran’s Khatam al‑Anbiya Central Headquarters reported that a U.S. F‑16 crashed in the Strait of Hormuz, attributing the incident to friendly fire.",
-      "lat": 26.57,
-      "lng": 58.15520000000001,
-      "severity": 3,
-      "location": "Strait of Hormuz",
-      "source": "Africanews",
-      "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
-      "image": "http://images.euronews.com/articles/stories/10/02/21/04/640x360_cmsv2_e0e4386c-cbe0-5ffc-bd03-7db867374138-10022104.jpg?1796476677",
-      "ts": 1796490124000,
-      "coverage": {
-        "left": 1,
-        "center": 2,
-        "right": 0,
-        "total": 3,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/"
           }
         ]
       }
