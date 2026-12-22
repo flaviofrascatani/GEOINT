@@ -1,7 +1,250 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:50:58.679851+00:00",
+  "updated": "2026-12-22T00:25:16.883547+00:00",
   "events": [
+    {
+      "id": "d34b1c603219",
+      "title": "Cuban regime’s new threats to U.S.",
+      "description": "Cuba’s leader warned of severe retaliation if the United States invades the island.",
+      "lat": 38.9,
+      "lng": -77.04,
+      "severity": 2,
+      "location": "Washington, D.C., United States",
+      "source": "NBC News World",
+      "url": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797897617643_nn_gha_cuba_threat_trump_261221_S3_1920x1080-x81qs8.jpg",
+      "ts": 1797897622000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/nightly-news/video/cuban-regime-s-new-threats-to-u-s-275686469620"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5f0ceaaeab50",
+      "title": "EU Expresses Dismay Over US Chip Curb Vote, Vows to Seek Relief",
+      "description": "The European Union plans to lobby for exemptions from the new U.S. semiconductor export restrictions.",
+      "lat": 38.9,
+      "lng": -77.04,
+      "severity": 2,
+      "location": "Washington, D.C., United States",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief",
+      "image": null,
+      "ts": 1797894585000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-21/eu-expresses-dismay-over-us-chip-curb-vote-vows-to-seeks-relief"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2c098ff89c1c",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "description": "Congress approved new export controls on semiconductor equipment destined for China.",
+      "lat": 41.01,
+      "lng": 116.39999999999998,
+      "severity": 2,
+      "location": "Beijing, China",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "ts": 1797893544000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "Nikkei Asia",
+            "b": "center",
+            "u": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4f526833db5d",
+      "title": "North Korea's Kim Jong Un Vows To Bolster Nuclear Forces",
+      "description": "Kim reaffirmed the commitment to expand North Korea’s nuclear arsenal.",
+      "lat": 40.13,
+      "lng": 125.75,
+      "severity": 2,
+      "location": "Pyongyang, North Korea",
+      "source": "NDTV World",
+      "url": "https://www.ndtv.com/world-news/north-koreas-kim-jong-un-vows-to-bolster-nuclear-forces-12496718#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-08/f623vu44_north-korea-dong-soup_625x300_06_August_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "ts": 1797893278000,
+      "coverage": {
+        "left": 2,
+        "center": 2,
+        "right": 1,
+        "total": 5,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 2,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/north-koreas-kim-jong-un-vows-to-bolster-nuclear-forces-12496718#publisher=newsstand"
+          },
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss"
+          },
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20261222000651315"
+          },
+          {
+            "n": "Straits Times Asia",
+            "b": "center",
+            "u": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces"
+          },
+          {
+            "n": "Wall Street Journal World",
+            "b": "lean_right",
+            "u": "https://www.wsj.com/articles/kim-jong-un-is-doing-everything-he-can-to-keep-north-koreas-youth-in-line-0866a1de"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17ad05ea8714",
+      "title": "House sends China chip sales crackdown to Trump's desk",
+      "description": "The U.S. House passed legislation restricting China's access to advanced AI chips.",
+      "lat": 39.91,
+      "lng": 116.4,
+      "severity": 2,
+      "location": "Beijing, China",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+      "image": "https://images.axios.com/pkiPJajpmk81a8nCXUtqoirqmZc=/0x0:1920x1080/1366x768/2026/08/10/1786383453940.jpeg",
+      "ts": 1797888899000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Axios",
+            "b": "center",
+            "u": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "40ecffcb934a",
+      "title": "UNSC Recommends Pollard as Caretaker Secretary‑General",
+      "description": "The United Nations Security Council put forward Catherine Pollard as interim SG amid deadlock over a permanent appointment.",
+      "lat": 41.81,
+      "lng": -74.01,
+      "severity": 2,
+      "location": "New York City, United States",
+      "source": "Sputnik International",
+      "url": "https://sputnikglobe.com/20261221/unsc-recommends-pollard-as-caretaker-secretary-general---colombian-ambassador-1125284188.html",
+      "image": "https://cdn.imgsputnikglobe.com/img/07e8/0a/06/1120436117_0:136:3160:1914_600x0_80_0_0_ca6ac9f7478e6a898f141970f1ba47fa.jpg",
+      "ts": 1797888899000,
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 2,
+        "total": 5,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 3,
+          "lean_right": 1,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-21/united-nations-security-council-names-interim-secretary-general"
+          },
+          {
+            "n": "The Africa Report",
+            "b": "center",
+            "u": "https://www.theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock/"
+          },
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2239063"
+          },
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261221/unsc-recommends-pollard-as-caretaker-secretary-general---colombian-ambassador-1125284188.html"
+          }
+        ]
+      }
+    },
     {
       "id": "d6e4b5a0b7ee",
       "title": "Lebanon begins legal action against ex-president Michel Aoun over 2020 port blast",
@@ -130,6 +373,39 @@
             "n": "France 24",
             "b": "center",
             "u": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences"
+          }
+        ]
+      }
+    },
+    {
+      "id": "54e1f0daf393",
+      "title": "Falklands ship row derails Chile-Argentina energy summit",
+      "description": "Dispute over the Chilean cargo ship Danstar's voyage to the Falklands suspends the bilateral energy summit.",
+      "lat": -51.51,
+      "lng": -69.9574,
+      "severity": 3,
+      "location": "Punta Arenas, Chile",
+      "source": "MercoPress",
+      "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "image": "https://en.mercopress.com/data/cache/noticias/112510/100x80/milei-kast-falklands.jpg",
+      "ts": 1797823740000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "MercoPress",
+            "b": "center",
+            "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
           }
         ]
       }
@@ -7157,297 +7433,6 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/jet-flies-low-havana-provocation-denounced-cuban-government"
-          }
-        ]
-      }
-    },
-    {
-      "id": "7471dcf89cff",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "description": "An explosion occurred at a Russian nuclear weapons development and research facility, killing five people.",
-      "lat": 55.93,
-      "lng": 43.34,
-      "severity": 3,
-      "location": "Sarov, Russia",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-      "ts": 1796408392000,
-      "coverage": {
-        "left": 2,
-        "center": 2,
-        "right": 1,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 2,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/"
-          },
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/nightly-news/video/deadly-blast-at-russian-nuclear-facility-274692677653"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
-          },
-          {
-            "n": "Daily Star World",
-            "b": "right",
-            "u": "https://www.dailystar.co.uk/news/latest-news/five-dead-abnormal-incident-russian-37944021"
-          }
-        ]
-      }
-    },
-    {
-      "id": "584e7dbd9466",
-      "title": "Plane flies over Cuba, dropping leaflets that challenge communist rule",
-      "description": "Two small planes over Havana dropped leaflets demanding free elections and free speech, heightening tensions with Washington.",
-      "lat": 23.13,
-      "lng": -82.38,
-      "severity": 2,
-      "location": "Havana, Cuba",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
-      "image": null,
-      "ts": 1796408270000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/"
-          },
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3316432d18fd",
-      "title": "Trump Touts TSMC Investment in US Chip Plant to Support AI Boom",
-      "description": "President Trump highlighted a new TSMC‑backed chip manufacturing facility in Arizona as a boost for the U.S. AI industry.",
-      "lat": 32.22,
-      "lng": -110.97,
-      "severity": 2,
-      "location": "Tucson, Arizona, USA",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
-      "image": null,
-      "ts": 1796407570000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet"
-          }
-        ]
-      }
-    },
-    {
-      "id": "eb01dfcfaca1",
-      "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
-      "description": "Western partners consider new sanctions aimed at cutting off Russian fuel exports in response to the war.",
-      "lat": 55.75,
-      "lng": 37.62,
-      "severity": 2,
-      "location": "Moscow, Russia",
-      "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
-      "image": null,
-      "ts": 1796395207000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
-          },
-          {
-            "n": "GNews Geopolitics",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6c5b442b7965",
-      "title": "EU aims to become Mercosur's top trading partner after trade deal's strong start",
-      "description": "The European Union seeks to cement its role as Mercosur’s main trading partner following the provisional entry into force of the agreement.",
-      "lat": 51.95,
-      "lng": 4.349999999999994,
-      "severity": 2,
-      "location": "Brussels, Belgium",
-      "source": "MercoPress",
-      "url": "https://en.mercopress.com/2026/12/04/eu-aims-to-become-mercosur-s-top-trading-partner-after-trade-deal-s-strong-start?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "image": "https://en.mercopress.com/data/cache/noticias/112323/100x80/ue-mercosur.jpg",
-      "ts": 1796342760000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "MercoPress",
-            "b": "center",
-            "u": "https://en.mercopress.com/2026/12/04/eu-aims-to-become-mercosur-s-top-trading-partner-after-trade-deal-s-strong-start?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b74b79a93c57",
-      "title": "US fighter jet goes down over Strait of Hormuz",
-      "description": "A US fighter jet crashed during a routine patrol over the strategic Strait of Hormuz.",
-      "lat": 27.67,
-      "lng": 58.15520000000001,
-      "severity": 4,
-      "location": "Strait of Hormuz",
-      "source": "Sky News World",
-      "url": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-usa-jet_7424684.jpg?20261204234341",
-      "ts": 1796342460000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876"
-          }
-        ]
-      }
-    },
-    {
-      "id": "372f732fac76",
-      "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
-      "description": "Norway’s ruling party decided not to renominate the Nobel Peace Prize chair, ending a 125‑year tradition.",
-      "lat": 59.91,
-      "lng": 10.75,
-      "severity": 2,
-      "location": "Oslo, Norway",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
-      "image": null,
-      "ts": 1796326662000,
-      "coverage": {
-        "left": 5,
-        "center": 0,
-        "right": 2,
-        "total": 7,
-        "buckets": {
-          "left": 1,
-          "lean_left": 4,
-          "center": 0,
-          "lean_right": 0,
-          "right": 2
-        },
-        "sources": [
-          {
-            "n": "HuffPost World",
-            "b": "left",
-            "u": "https://www.huffpost.com/entry/norway-nobel-peace-prize-committee_n_6b116aa6e4b027e2a8724c89"
-          },
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/03/trump-lauds-norways-decision-replace-nobel-peace-prize-committee-chair/"
-          },
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/head-nobel-peace-prize-committee-term-rare-move-138628745"
-          },
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece"
-          },
-          {
-            "n": "OAN",
-            "b": "right",
-            "u": "https://www.oann.com/newsroom/trump-nobel-peace-prize-heads-ouster-proves-cmte-highly-political-and-politically-controlled/"
-          },
-          {
-            "n": "Daily Mail World",
-            "b": "right",
-            "u": "https://www.dailymail.com/news/article-16342259/Israeli-woman-hostage-Hamas-nominated-Nobel-prize.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
           }
         ]
       }
