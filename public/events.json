@@ -1,7 +1,88 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:43:35.329160+00:00",
+  "updated": "2026-12-23T21:15:52.085351+00:00",
   "events": [
+    {
+      "id": "40ecffcb934a",
+      "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+      "description": "Catherine Pollard was sworn in as interim UN secretary‑general at the UN headquarters in New York.",
+      "lat": 41.81,
+      "lng": -74.01,
+      "severity": 1,
+      "location": "New York City, United States",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+      "image": "https://cdn.imgsputnikglobe.com/img/07e8/0a/06/1120436117_0:136:3160:1914_600x0_80_0_0_ca6ac9f7478e6a898f141970f1ba47fa.jpg",
+      "ts": 1798059923000,
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 3,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/2026/1223/1603966-catherine-pollard-un/"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+          },
+          {
+            "n": "MercoPress",
+            "b": "center",
+            "u": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8b0a62e0342b",
+      "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
+      "description": "The Afghan Ministry of Defense announced strikes on a facility in the Datoi area of Datta Khel district, Khyber Pakhtunkhwa, Pakistan.",
+      "lat": 34.55,
+      "lng": 69.21,
+      "severity": 4,
+      "location": "Kabul, Afghanistan",
+      "source": "The Hindu International",
+      "url": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece",
+      "image": null,
+      "ts": 1798059898000,
+      "coverage": {
+        "left": 2,
+        "center": 0,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/pakistan-releases-afghan-strikes-video-india-slams-attack-on-residential-areas-12505458#publisher=newsstand"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece"
+          }
+        ]
+      }
+    },
     {
       "id": "d0ab3b89b743",
       "title": "Pakistan's mineral ambitions hampered by division, violence",
@@ -64,6 +145,39 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/egypt-sells-300-tonnes-of-dates-on-exchange/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dbc29881f396",
+      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+      "description": "Members of Russia’s military intelligence have been observed moving toward Zaporizhzhia, indicating a possible escalation.",
+      "lat": 48.94,
+      "lng": 37.045199999999994,
+      "severity": 4,
+      "location": "Zaporizhzhia, Ukraine",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
+      "ts": 1798036335000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "New York Times World",
+            "b": "lean_left",
+            "u": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html"
           }
         ]
       }
@@ -183,6 +297,44 @@
       }
     },
     {
+      "id": "944f74b71879",
+      "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+      "description": "British officials publicly urged the Hong Kong authorities to release detained media mogul Jimmy Lai.",
+      "lat": 51.51,
+      "lng": -0.13,
+      "severity": 2,
+      "location": "London, United Kingdom",
+      "source": "Sky News World",
+      "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658",
+      "ts": 1798009620000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Sky News World",
+            "b": "center",
+            "u": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962"
+          },
+          {
+            "n": "Japan Times",
+            "b": "center",
+            "u": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/"
+          }
+        ]
+      }
+    },
+    {
       "id": "97608b6384bd",
       "title": "Senegal's finance minister defends IMF bailout",
       "description": "Senegal’s finance minister defended a $2 billion IMF loan, rejecting claims it undermines national sovereignty.",
@@ -211,39 +363,6 @@
             "n": "Africanews",
             "b": "center",
             "u": "http://www.africanews.com/2026/12/23/funding-our-childrens-future-senegals-finance-minister-defends-imf-bailout/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8b0a62e0342b",
-      "title": "Afghanistan says Pakistan strike kills 12 civilians",
-      "description": "Afghanistan reported that a Pakistani airstrike killed 12 civilians, heightening tensions between the neighbours.",
-      "lat": 34.55,
-      "lng": 69.21,
-      "severity": 3,
-      "location": "Kabul, Afghanistan",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
-      "image": null,
-      "ts": 1798005323000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
           }
         ]
       }
@@ -1181,59 +1300,6 @@
             "n": "Axios",
             "b": "center",
             "u": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
-          }
-        ]
-      }
-    },
-    {
-      "id": "40ecffcb934a",
-      "title": "UNSC Recommends Pollard as Caretaker Secretary‑General",
-      "description": "The United Nations Security Council put forward Catherine Pollard as interim SG amid deadlock over a permanent appointment.",
-      "lat": 41.81,
-      "lng": -74.01,
-      "severity": 2,
-      "location": "New York City, United States",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261221/unsc-recommends-pollard-as-caretaker-secretary-general---colombian-ambassador-1125284188.html",
-      "image": "https://cdn.imgsputnikglobe.com/img/07e8/0a/06/1120436117_0:136:3160:1914_600x0_80_0_0_ca6ac9f7478e6a898f141970f1ba47fa.jpg",
-      "ts": 1797888899000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 2,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 1,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-21/united-nations-security-council-names-interim-secretary-general"
-          },
-          {
-            "n": "The Africa Report",
-            "b": "center",
-            "u": "https://www.theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock/"
-          },
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/world/2239063"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261221/unsc-recommends-pollard-as-caretaker-secretary-general---colombian-ambassador-1125284188.html"
           }
         ]
       }
@@ -7382,97 +7448,6 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a536eae155d2",
-      "title": "UN raises 2027 humanitarian aid appeal to $37 billion",
-      "description": "The United Nations announced a $37 billion appeal for 2027 to address Ebola, El Niño‑related needs and other humanitarian crises.",
-      "lat": 46.2,
-      "lng": 6.14,
-      "severity": 1,
-      "location": "Geneva, Switzerland",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/un-raises-2027-aid-appeal-37-billion-ebola-el-nino-fuel-needs",
-      "image": null,
-      "ts": 1796622389000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/un-raises-2027-aid-appeal-37-billion-ebola-el-nino-fuel-needs"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c144491d8db7",
-      "title": "Israel’s Eisenkot says he has votes to form new government",
-      "description": "Gadi Eisenkot announced he secured a parliamentary majority to replace Netanyahu and form an emergency coalition government.",
-      "lat": 32.88,
-      "lng": 37.12520000000001,
-      "severity": 3,
-      "location": "Jerusalem, Israel",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
-      "image": null,
-      "ts": 1796599934000,
-      "coverage": {
-        "left": 2,
-        "center": 4,
-        "right": 0,
-        "total": 6,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 4,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/benjamin-netanyahu-eisenkot-israel-government-37950749"
-          },
-          {
-            "n": "DW News",
-            "b": "center",
-            "u": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-rdf"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-07/eisenkot-readies-for-vote-on-fragile-coalition-to-oust-netanyahu"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu-0"
           }
         ]
       }
