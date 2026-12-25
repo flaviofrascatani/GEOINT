@@ -1,7 +1,171 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T16:29:09.511228+00:00",
+  "updated": "2026-12-25T21:32:57.488743+00:00",
   "events": [
+    {
+      "id": "c156c14998ba",
+      "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+      "description": "Bangladesh tightens border and airport security as the former prime minister prepares to re‑enter the country from India, raising fears of unrest.",
+      "lat": 23.81,
+      "lng": 90.41,
+      "severity": 3,
+      "location": "Dhaka, Bangladesh",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/asia/sheikh-hasina-bangladeshs-ousted-pm-plans-return-home-despite-death-sentence-6737071",
+      "image": null,
+      "ts": 1798232650000,
+      "coverage": {
+        "left": 2,
+        "center": 3,
+        "right": 0,
+        "total": 5,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 3,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/asia/sheikh-hasina-bangladeshs-ousted-pm-plans-return-home-despite-death-sentence-6737071"
+          },
+          {
+            "n": "Straits Times Asia",
+            "b": "center",
+            "u": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "42e3ff7711e5",
+      "title": "Diplomats pulled from Cuba amid fears Donald Trump will soon launch invasion",
+      "description": "The United States withdraws its diplomatic staff from Havana following heightened rhetoric and security concerns.",
+      "lat": 24.22,
+      "lng": -80.4748,
+      "severity": 3,
+      "location": "Havana, Cuba",
+      "source": "Mirror World",
+      "url": "https://www.mirror.co.uk/news/world-news/donald-trump-cuba-trinidad-tobago-38013325",
+      "image": "https://i2-prod.dailystar.co.uk/incoming/article38013327.ece/ALTERNATES/s615/2_CUBA-CHRISTMAS.jpg",
+      "ts": 1798230998000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/donald-trump-cuba-trinidad-tobago-38013325"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d56c0ca2a81d",
+      "title": "Finland says downed object was probably a Russian cruise missile",
+      "description": "Finnish authorities report that a suspected Russian cruise missile was intercepted over Finnish airspace, part of a series of incursions near NATO borders.",
+      "lat": 60.17,
+      "lng": 24.94,
+      "severity": 3,
+      "location": "Helsinki, Finland",
+      "source": "Financial Times World",
+      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+      "image": null,
+      "ts": 1798224851000,
+      "coverage": {
+        "left": 3,
+        "center": 6,
+        "right": 1,
+        "total": 10,
+        "buckets": {
+          "left": 0,
+          "lean_left": 3,
+          "center": 6,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+          },
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/finland-says-object-shot-down-by-fighter-jets-was-russian-cruise-missile-12513048#publisher=newsstand"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/12/25/finland-says-downed-object-highly-likely-russian-missile_6812731_4.html"
+          },
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+          },
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Google News Top",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
+          },
+          {
+            "n": "Breitbart",
+            "b": "right",
+            "u": "https://www.breitbart.com/europe/2026/12/25/finland-claims-russian-cruise-missile-shot-down-over-its-territory/"
+          }
+        ]
+      }
+    },
     {
       "id": "4ee3cd306bb1",
       "title": "Trinidad and Tobago downgrades ties with Cuba",
@@ -31,6 +195,79 @@
             "n": "Bloomberg Politics",
             "b": "center",
             "u": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c65fb3a57b6c",
+      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+      "description": "Both sides accuse each other of using drones and artillery along the front line, breaking the U.S‑brokered Christmas ceasefire.",
+      "lat": 50.45,
+      "lng": 30.52000000000001,
+      "severity": 4,
+      "location": "Kyiv, Ukraine",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+      "image": null,
+      "ts": 1798212466000,
+      "coverage": {
+        "left": 3,
+        "center": 4,
+        "right": 2,
+        "total": 9,
+        "buckets": {
+          "left": 0,
+          "lean_left": 3,
+          "center": 4,
+          "lean_right": 1,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Washington Post World",
+            "b": "lean_left",
+            "u": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/"
+          },
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/russia-violates-ukraine-christmas-ceasefire-38012038"
+          },
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/ukraine/2026/1225/1604026-ukraine-russia/"
+          },
+          {
+            "n": "Sky News World",
+            "b": "center",
+            "u": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/world/europe/russia-ukraine-trade-blame-over-christmas-cease-fire-violations"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire"
           }
         ]
       }
@@ -639,94 +876,6 @@
             "n": "Africanews",
             "b": "center",
             "u": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c65fb3a57b6c",
-      "title": "Russia and Ukraine largely observe holiday ceasefire",
-      "description": "Both sides reported that the Christmas‑time ceasefire, brokered by the United States, was largely being respected, though isolated violations were noted.",
-      "lat": 50.45,
-      "lng": 30.52000000000001,
-      "severity": 1,
-      "location": "Kyiv, Ukraine",
-      "source": "Financial Times World",
-      "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-      "image": null,
-      "ts": 1798120965000,
-      "coverage": {
-        "left": 4,
-        "center": 5,
-        "right": 3,
-        "total": 12,
-        "buckets": {
-          "left": 0,
-          "lean_left": 4,
-          "center": 5,
-          "lean_right": 0,
-          "right": 3
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/"
-          },
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/ukraine-russia-ceasefire-war-bloodbath-38007389"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/"
-          },
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
-          },
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace"
-          },
-          {
-            "n": "Breitbart",
-            "b": "right",
-            "u": "https://www.breitbart.com/europe/2026/12/24/ukraine-and-russia-trade-accusations-of-violating-christmas-ceasefire/"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261223/russia-to-respond-immediately-if-ukraine-violates-ceasefire-agreements---kremlin-1125300552.html"
           }
         ]
       }
@@ -7469,110 +7618,6 @@
             "n": "Al Jazeera",
             "b": "lean_left",
             "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ecc182caa043",
-      "title": "Gadi Eisenkot sworn in as prime minister of Israel, ousting Netanyahu",
-      "description": "Former general Gadi Eisenkot becomes Israel's prime minister, inheriting a multi‑front war and strained ties with the United States.",
-      "lat": 31.78,
-      "lng": 35.22,
-      "severity": 3,
-      "location": "Jerusalem, Israel",
-      "source": "NBC News World",
-      "url": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796955753251_now_topstory_gadi_eisenkot_israel_pm_261210_S3_1920x1080-8lq58f.jpg",
-      "ts": 1796955760000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/video/gadi-eisenkot-sworn-in-as-prime-minister-of-israel-ousting-netanyahu-275078213786"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece"
-          }
-        ]
-      }
-    },
-    {
-      "id": "7cb2f49d4dd2",
-      "title": "India, Czech Republic elevate ties to strategic partnership, set five‑year goal to triple bilateral trade",
-      "description": "Both governments signed seven agreements covering nuclear energy, health, defence and people‑to‑people mobility, launching a joint working group on mining.",
-      "lat": 28.61,
-      "lng": 77.21,
-      "severity": 2,
-      "location": "New Delhi, India",
-      "source": "The Hindu International",
-      "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece",
-      "image": "https://th-i.thgim.com/public/incoming/xx4fxn/article71802507.ece/alternates/LANDSCAPE_1200/2026-12-10T190727Z_1150542796_RC275PAWNH2N_RTRMADP_3_CZECH-INDIA.JPG",
-      "ts": 1796953911000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c77327e02eda",
-      "title": "US lawmakers blast Nvidia CEO after classified hearing",
-      "description": "Congressional members criticised Jensen Huang for alleged security risks and called for tighter controls on AI chip exports.",
-      "lat": 40.0,
-      "lng": -77.04,
-      "severity": 2,
-      "location": "Washington, DC, USA",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
-      "image": null,
-      "ts": 1796953851000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
           }
         ]
       }
