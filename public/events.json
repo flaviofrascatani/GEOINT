@@ -1,7 +1,139 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T01:44:14.131023+00:00",
+  "updated": "2026-12-25T08:54:54.535949+00:00",
   "events": [
+    {
+      "id": "e74672389cd4",
+      "title": "Ukrainian military reports numerous clashes despite cease‑fire",
+      "description": "Ukrainian forces said fighting continued along a 1,000‑km front line even during the holiday weapons‑freeze, with artillery exchanges reported.",
+      "lat": 48.38,
+      "lng": 30.62,
+      "severity": 4,
+      "location": "Kyiv, Ukraine",
+      "source": "Die Welt",
+      "url": "https://www.welt.de/politik/article6b2e2712a11b8fcd3184878c/ueber-100-angriffsversuche-ukrainisches-militaer-meldet-zahlreiche-gefechte-trotz-waffenruhe.html",
+      "image": "https://images.welt.de/6b2e2712a11b8fcd3184878c/8ea8a6b29d321c86bd8963152bd26f83-master/ci23x11-w1200/dpa-com-261225-935-1829238-jpg",
+      "ts": 1798188078000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Die Welt",
+            "b": "lean_right",
+            "u": "https://www.welt.de/politik/article6b2e2712a11b8fcd3184878c/ueber-100-angriffsversuche-ukrainisches-militaer-meldet-zahlreiche-gefechte-trotz-waffenruhe.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cf48fcc281db",
+      "title": "Top diplomats of S. Korea, Japan vow cooperation on shuttle diplomacy next month",
+      "description": "South Korean and Japanese foreign ministers pledged to coordinate shuttle diplomacy efforts, aiming to improve bilateral ties and regional security.",
+      "lat": 37.56,
+      "lng": 128.8852,
+      "severity": 2,
+      "location": "Seoul, South Korea",
+      "source": "Yonhap News",
+      "url": "https://en.yna.co.kr/view/AEN20261225002900315",
+      "image": "https://img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502190050400_P2.jpg",
+      "ts": 1798187037000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20261225002900315"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4b27410c6ff3",
+      "title": "Four wounded in Russian strikes on Zaporizhzhia despite holiday truce",
+      "description": "Russian forces shelled the Zaporizhzhia region, causing civilian casualties and violating the agreed Christmas cease‑fire.",
+      "lat": 47.84,
+      "lng": 35.14,
+      "severity": 4,
+      "location": "Zaporizhzhia, Ukraine",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+      "image": "https://s.france24.com/media/display/f651d376-0029-11f2-a151-93f4f5b28d02/w:1024/p:16x9/2026-12-25T000018Z-2109916966-RC2GEPAMHZD0-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+      "ts": 1798179502000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5674526786a6",
+      "title": "Türkiye to transfer Russian‑made S‑400s to Indonesia",
+      "description": "Turkey announced it will deliver its S‑400 air‑defence systems to Indonesia, clearing the way for Jakarta to acquire U.S. fighter jets.",
+      "lat": 6.21,
+      "lng": 106.85,
+      "severity": 2,
+      "location": "Jakarta, Indonesia",
+      "source": "RT News",
+      "url": "https://rt-english.com/news/650564-turkiye-s-400s-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "image": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2df42885f540021a6eb1bf.jpg",
+      "ts": 1798173879000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650564-turkiye-s-400s-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          }
+        ]
+      }
+    },
     {
       "id": "00da60991325",
       "title": "Libya reopens Tripoli International Airport after 12 years of closure",
@@ -74,6 +206,39 @@
             "n": "CBS News World",
             "b": "lean_left",
             "u": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a5ee9024cc18",
+      "title": "Qatar buys stake in Hollywood studios",
+      "description": "Qatar Investment Authority acquired equity positions in several U.S. film studios, expanding its cultural‑media footprint abroad.",
+      "lat": 25.28,
+      "lng": 51.53,
+      "severity": 2,
+      "location": "Doha, Qatar",
+      "source": "Washington Times World",
+      "url": "https://www.washingtontimes.com/news/2026/dec/24/qatar-buys-stake-hollywood-studios/",
+      "image": "https://twt-thumbs.washtimes.com/media/image/2026/10/07/Skydance_Merger_99843_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+      "ts": 1798147020000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Washington Times World",
+            "b": "lean_right",
+            "u": "https://www.washingtontimes.com/news/2026/dec/24/qatar-buys-stake-hollywood-studios/"
           }
         ]
       }
@@ -7363,176 +7528,6 @@
             "n": "The Africa Report",
             "b": "center",
             "u": "https://www.theafricareport.com/439223/drc-10-things-to-know-about-johnny-luboya-felix-tshisekedis-new-military-chief-of-staff/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b41850e2f02b",
-      "title": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
-      "description": "State‑linked Chinese defence firms displayed cheap, fast, swarming drones designed for mass‑production strike missions.",
-      "lat": 22.27,
-      "lng": 113.57,
-      "severity": 3,
-      "location": "Zhuhai, China",
-      "source": "Egypt Independent",
-      "url": "https://www.egyptindependent.com/china-showcases-swarm-drones-and-networked-warfare-in-challenge-to-us-superiority-in-asia/",
-      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308920883.jpg?c=original&amp;q=w_780,c_fill",
-      "ts": 1796908682000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Egypt Independent",
-            "b": "center",
-            "u": "https://www.egyptindependent.com/china-showcases-swarm-drones-and-networked-warfare-in-challenge-to-us-superiority-in-asia/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f8f5403d7bb7",
-      "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
-      "description": "North Korea launched several short‑range ballistic missiles toward the sea for a second day in a row.",
-      "lat": 39.03,
-      "lng": 125.75,
-      "severity": 4,
-      "location": "Pyongyang, North Korea",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578640.jpg",
-      "ts": 1796893893000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 1,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505"
-          },
-          {
-            "n": "Daily Star World",
-            "b": "right",
-            "u": "https://www.dailystar.co.uk/news/world-news/kim-jong-un-ramps-up-37963229"
-          }
-        ]
-      }
-    },
-    {
-      "id": "76dc6648cc6b",
-      "title": "Israel kills two commanders in Hamas’s military wing",
-      "description": "Le forze israeliane hanno annunciato l'eliminazione di due comandanti di Hamas, uno legato all'intelligence militare e l'altro allo sviluppo di droni.",
-      "lat": 30.2574,
-      "lng": 34.91,
-      "severity": 4,
-      "location": "Gaza City, Gaza Strip",
-      "source": "Egypt Independent",
-      "url": "https://www.egyptindependent.com/israel-kills-two-commanders-in-hamass-military-wing/",
-      "image": null,
-      "ts": 1796890753000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Egypt Independent",
-            "b": "center",
-            "u": "https://www.egyptindependent.com/israel-kills-two-commanders-in-hamass-military-wing/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "825e8f768fd1",
-      "title": "Accordo UE sullo Schengen militare per accelerare il trasporto di truppe",
-      "description": "Il Parlamento europeo e il Consiglio dell'UE hanno raggiunto un accordo politico per un nuovo regolamento che velocizza la mobilità militare tra gli Stati membri.",
-      "lat": 50.85,
-      "lng": 4.35,
-      "severity": 2,
-      "location": "Brussels, Belgium",
-      "source": "AGI Estero",
-      "url": "https://www.agi.it/estero/news/2026-12-10/ue-accordo-mobilita-militare-schengen-40368064/",
-      "image": "https://images.agi.it/pictures/agi/agi/2026/12/10/080935894-33cd6209-d91e-444b-86e1-8bfdfd65d2e4.jpg",
-      "ts": 1796890261000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "AGI Estero",
-            "b": "center",
-            "u": "https://www.agi.it/estero/news/2026-12-10/ue-accordo-mobilita-militare-schengen-40368064/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d0e1c1772aa2",
-      "title": "Egypt and Germany reject military solutions to regional conflicts",
-      "description": "In una conferenza stampa congiunta al Cairo, i ministri egiziani e tedeschi hanno dichiarato il rifiuto di soluzioni militari per le crisi del Golfo.",
-      "lat": 31.14,
-      "lng": 31.24000000000001,
-      "severity": 1,
-      "location": "Cairo, Egypt",
-      "source": "Africanews",
-      "url": "http://www.africanews.com/2026/12/10/egypt-and-germany-reject-military-solutions-to-regional-conflicts/",
-      "image": "http://images.euronews.com/articles/stories/10/02/81/83/640x360_cmsv2_44a0012f-2b5d-5915-936f-24a2e0f24c4a-10028183.jpg?1796883902",
-      "ts": 1796888086000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/12/10/egypt-and-germany-reject-military-solutions-to-regional-conflicts/"
           }
         ]
       }
