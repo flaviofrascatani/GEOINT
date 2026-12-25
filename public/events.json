@@ -1,7 +1,83 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T21:28:09.428799+00:00",
+  "updated": "2026-12-25T01:44:14.131023+00:00",
   "events": [
+    {
+      "id": "00da60991325",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "description": "Libya's Tripoli International Airport resumes commercial flights after more than a decade of shutdown due to conflict.",
+      "lat": 32.88,
+      "lng": 13.19,
+      "severity": 1,
+      "location": "Tripoli, Libya",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "image": null,
+      "ts": 1798161321000,
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure"
+          },
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/tripoli-international-airport-reopens-after-12-years/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ed018852d1be",
+      "title": "Cuban ambassador on talks with U.S., potential military action",
+      "description": "Cuba's UN ambassador discusses rising tensions with the United States and the possibility of U.S. military steps.",
+      "lat": 40.0072,
+      "lng": -75.1317,
+      "severity": 2,
+      "location": "Washington, United States",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+      "image": null,
+      "ts": 1798160357000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/"
+          }
+        ]
+      }
+    },
     {
       "id": "7ec7049dd4dc",
       "title": "India, Nepal committed to taking ties to new heights: Modi",
@@ -112,34 +188,39 @@
       }
     },
     {
-      "id": "00da60991325",
-      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
-      "description": "Tripoli International Airport resumes commercial flights, ending a decade‑long suspension caused by conflict.",
-      "lat": 32.88,
-      "lng": 13.19,
-      "severity": 2,
-      "location": "Tripoli, Libya",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure",
-      "image": null,
-      "ts": 1798141592000,
+      "id": "06fc045e806c",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "description": "Both leaders report that the cease‑fire remains mostly intact, with only minor violations.",
+      "lat": 50.4501,
+      "lng": 30.52340000000001,
+      "severity": 1,
+      "location": "Kyiv, Ukraine",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "ts": 1798132475000,
       "coverage": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0,
-        "total": 1,
+        "total": 2,
         "buckets": {
           "left": 0,
           "lean_left": 0,
-          "center": 1,
+          "center": 2,
           "lean_right": 0,
           "right": 0
         },
         "sources": [
           {
-            "n": "Al-Monitor",
+            "n": "BBC World",
             "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure"
+            "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
           }
         ]
       }
@@ -206,6 +287,49 @@
             "n": "Sputnik International",
             "b": "right",
             "u": "https://sputnikglobe.com/20261224/legitimacy-of-ukrainian-authorities-matters-for-potential-peace-agreement-with-russia--putin-1125302860.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "57436b6a1478",
+      "title": "US and China agree to extend trade truce by six months",
+      "description": "Washington and Beijing extend their trade cease‑fire, easing tariff tensions for another half‑year.",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "severity": 2,
+      "location": "Washington, United States",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "ts": 1798122311000,
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 3,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "BBC Business",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/world/2026/1224/1603976-china-us-trade/"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/"
           }
         ]
       }
@@ -507,6 +631,39 @@
             "n": "Straits Times Asia",
             "b": "center",
             "u": "https://www.straitstimes.com/asia/us-urges-humanitarian-release-of-jailed-hong-kong-activist-jimmy-lai"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5b0839c39810",
+      "title": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+      "description": "Satellite imagery shows a sharp decline in North Korean artillery shipments to Russia, reducing Moscow's firepower in Ukraine.",
+      "lat": 40.1339,
+      "lng": 127.6592,
+      "severity": 3,
+      "location": "Pyongyang, North Korea",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts",
+      "image": null,
+      "ts": 1798074000000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts"
           }
         ]
       }
@@ -7376,143 +7533,6 @@
             "n": "Africanews",
             "b": "center",
             "u": "http://www.africanews.com/2026/12/10/egypt-and-germany-reject-military-solutions-to-regional-conflicts/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fc3ab2e9b5d0",
-      "title": "Milei signs Central Bank reform banning it from financing the state",
-      "description": "Il presidente argentino Javier Milei ha firmato una riforma della Carta della Banca Centrale che ne vieta il finanziamento del bilancio statale.",
-      "lat": 34.6,
-      "lng": -58.38,
-      "severity": 3,
-      "location": "Buenos Aires, Argentina",
-      "source": "MercoPress",
-      "url": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "image": "https://en.mercopress.com/data/cache/noticias/112388/100x80/milei.jpg",
-      "ts": 1796876820000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "MercoPress",
-            "b": "center",
-            "u": "https://en.mercopress.com/2026/12/10/milei-signs-central-bank-reform-banning-it-from-financing-the-state?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-          },
-          {
-            "n": "Buenos Aires Times",
-            "b": "center",
-            "u": "https://www.batimes.com.ar/news/argentina/kirchnerite-charter-out-milei-hails-central-bank-charter-reform-with-rally.phtml"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4c29196d7445",
-      "title": "From African classrooms to Egypt's medical app, China's open‑source AI initiative trains Global South teachers",
-      "description": "China launched an open‑source AI program to train teachers in Africa and Egypt, promoting affordable computing solutions.",
-      "lat": 31.14,
-      "lng": 33.14519999999999,
-      "severity": 1,
-      "location": "Cairo, Egypt",
-      "source": "Global Times",
-      "url": "https://www.globaltimes.cn/page/202612/1375961.shtml",
-      "image": null,
-      "ts": 1796860800000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Global Times",
-            "b": "right",
-            "u": "https://www.globaltimes.cn/page/202612/1375961.shtml"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e4d861bac458",
-      "title": "Macron and Zelenskyy Postpone Meeting on Air Defenses",
-      "description": "French President Emmanuel Macron and Ukrainian President Volodymyr Zelenskyy decided to delay their Paris talks on Ukraine’s air‑defence needs.",
-      "lat": 49.96,
-      "lng": 2.3499999999999943,
-      "severity": 3,
-      "location": "Paris, France",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/macron-to-meet-with-zelenskyy-in-paris-thursday-on-air-defenses",
-      "image": null,
-      "ts": 1796839483000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-09/macron-to-meet-with-zelenskyy-in-paris-thursday-on-air-defenses"
-          }
-        ]
-      }
-    },
-    {
-      "id": "9630437d88e6",
-      "title": "L'Unesco riconosce il taekwondo della Corea del Nord",
-      "description": "UNESCO ha inserito il taekwondo praticato in Corea del Nord nella Lista rappresentativa del patrimonio culturale immateriale dell'umanità.",
-      "lat": 48.86,
-      "lng": 2.35,
-      "severity": 1,
-      "location": "Paris, France",
-      "source": "AGI Estero",
-      "url": "https://www.agi.it/estero/news/2026-12-09/taekwondo-corea-nord-patrimonio-unesco-40362900/",
-      "image": "https://images.agi.it/pictures/agi/agi/2026/12/09/162651538-36b81034-7977-4fd4-a650-334e86807fd5.jpg",
-      "ts": 1796833307000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "AGI Estero",
-            "b": "center",
-            "u": "https://www.agi.it/estero/news/2026-12-09/taekwondo-corea-nord-patrimonio-unesco-40362900/"
           }
         ]
       }
