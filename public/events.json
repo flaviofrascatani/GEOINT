@@ -1,7 +1,121 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T01:43:14.797667+00:00",
+  "updated": "2026-12-26T08:32:39.330060+00:00",
   "events": [
+    {
+      "id": "dddc861a526b",
+      "title": "Mali, Morocco look to deepen cooperation on military infrastructure",
+      "description": "A Malian delegation visited Morocco to discuss joint projects on military bases and logistics.",
+      "lat": 13.75,
+      "lng": -8.0,
+      "severity": 2,
+      "location": "Bamako, Mali",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure/",
+      "image": "http://images.euronews.com/articles/stories/10/04/87/76/640x360_cmsv2_71e5b403-d05b-5ae7-9e46-af99f694e2f7-10048776.jpg?1798261832",
+      "ts": 1798273530000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c37cca82428e",
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "description": "Sudan’s foreign minister declared that Ethiopia’s support for the RSF amounts to a formal declaration of war, calling for immediate international intervention.",
+      "lat": 15.5,
+      "lng": 32.56,
+      "severity": 5,
+      "location": "Khartoum, Sudan",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "image": null,
+      "ts": 1798271715000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "98d2026f7bad",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "description": "Boko Haram militants attacked a Chadian patrol in the Lake Chad area, killing 56 soldiers and wounding more than 140.",
+      "lat": 13.5,
+      "lng": 14.0,
+      "severity": 4,
+      "location": "Lake Chad region, Chad",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "image": null,
+      "ts": 1798269327000,
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 1,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 2,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "The Guardian World",
+            "b": "lean_left",
+            "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+          },
+          {
+            "n": "Jerusalem Post",
+            "b": "center",
+            "u": "https://www.jpost.com/international/article-919391"
+          },
+          {
+            "n": "Arab News",
+            "b": "lean_right",
+            "u": "https://www.arabnews.com/world/boko-haram-attack-on-military-patrol-in-chad-kills-56-soldiers-army-3017788"
+          }
+        ]
+      }
+    },
     {
       "id": "f4e6eff664e8",
       "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
@@ -37,43 +151,91 @@
     },
     {
       "id": "735992b91203",
-      "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-      "description": "Russia launched missile strikes on Kyiv moments after a Christmas ceasefire expired, causing civilian casualties.",
+      "title": "Missiles struck Kyiv an hour after truce ended - mayor",
+      "description": "Ballistic missiles hit Kyiv overnight, violating a Christmas cease‑fire and causing civilian casualties.",
       "lat": 50.45,
       "lng": 30.52000000000001,
-      "severity": 3,
+      "severity": 4,
       "location": "Kyiv, Ukraine",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+      "source": "RTE News",
+      "url": "https://www.rte.ie/news/2026/1226/1604044-ukraine-russia/",
       "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/refinery-attack.jpg?ve=1&tl=1",
       "ts": 1798248577000,
       "coverage": {
         "left": 1,
-        "center": 2,
+        "center": 1,
         "right": 0,
-        "total": 3,
+        "total": 2,
         "buckets": {
           "left": 0,
           "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/russian-missiles-target-kyiv-after-christmas-truce-ends-12513514#publisher=newsstand"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/2026/1226/1604044-ukraine-russia/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "96c99ac074ba",
+      "title": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+      "description": "Trinidad and Tobago withdrew its diplomatic staff from Havana over concerns about a possible U.S. military move against Cuba.",
+      "lat": 23.13,
+      "lng": -82.38,
+      "severity": 3,
+      "location": "Havana, Cuba",
+      "source": "HuffPost World",
+      "url": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+      "image": null,
+      "ts": 1798247998000,
+      "coverage": {
+        "left": 3,
+        "center": 2,
+        "right": 0,
+        "total": 5,
+        "buckets": {
+          "left": 1,
+          "lean_left": 2,
           "center": 2,
           "lean_right": 0,
           "right": 0
         },
         "sources": [
           {
-            "n": "CBS News World",
+            "n": "HuffPost World",
+            "b": "left",
+            "u": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216"
+          },
+          {
+            "n": "ABC News International",
             "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+            "u": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
           },
           {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-warship-with-helicopters-on-it-seen-off-cuba-amid-military-attack-fears-12513556#publisher=newsstand"
           },
           {
-            "n": "Jerusalem Post",
+            "n": "Google News Top",
             "b": "center",
-            "u": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384"
+            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRGFONzI4aW9qa05aTDhOeUk5T05tZ2s4VW56ZnZFQ0hFcEN3NmhKd2VSWDgtVXpnYnRuYmNFb2VUTUJ2bmp1YzB3R3NXdE50c0lFc21UbHpFeGU0RzZoTTBwMWR1aldYUTV5MjZoaXBpdU1kVkpF?oc=5"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba"
           }
         ]
       }
@@ -7411,203 +7573,6 @@
             "n": "Mirror World",
             "b": "lean_left",
             "u": "https://www.mirror.co.uk/news/world-news/massive-blast-serbian-explosives-factory-37932056"
-          }
-        ]
-      }
-    },
-    {
-      "id": "90959f24fbda",
-      "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-      "description": "President Trump announced that President Putin consented to two temporary ceasefires and a prisoner exchange with Ukraine.",
-      "lat": 50.45,
-      "lng": 30.52000000000001,
-      "severity": 1,
-      "location": "Kyiv, Ukraine",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/068d95e8-8529-4072-8c00-f31c71963513_38351c10.jpg?itok=wx-CWL0E&v=1797011077",
-      "ts": 1797011088000,
-      "coverage": {
-        "left": 1,
-        "center": 5,
-        "right": 4,
-        "total": 10,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 5,
-          "lean_right": 1,
-          "right": 3
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/trump-says-putin-agreed-to-2-separate-holiday-ceasefires-with-ukraine-12451973#publisher=newsstand"
-          },
-          {
-            "n": "CNBC World",
-            "b": "center",
-            "u": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/"
-          },
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine"
-          },
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/politics/2233881"
-          },
-          {
-            "n": "Daily Express World",
-            "b": "right",
-            "u": "https://www.express.co.uk/news/world/2273551/putin-holiday-ceasefire-ukraine-war"
-          },
-          {
-            "n": "Washington Examiner",
-            "b": "right",
-            "u": "https://www.washingtonexaminer.com/news/world/4831348/trump-announce-new-year-ceasefire-russia-ukraine-war/"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261211/putin-trump-discuss-efforts-being-made-to-resolve-ukrainian-conflict---kremlin-aide-1125227367.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ec1f7f737c5e",
-      "title": "Russian ships U‑turned in Mediterranean after Ukraine strikes",
-      "description": "Blacklisted Russian vessels suspected of carrying weapons reversed course in the Mediterranean following Ukrainian attacks off Libya.",
-      "lat": 52.23,
-      "lng": 22.9152,
-      "severity": 3,
-      "location": "Warsaw, Poland",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/russian-ships-u-turned-mediterranean-after-ukraine-strikes-afp-analysis",
-      "image": null,
-      "ts": 1797010229000,
-      "coverage": {
-        "left": 2,
-        "center": 3,
-        "right": 0,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 3,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/20-killed-11-injured-in-russian-strike-on-ukraines-zaporizhzhia-12451367#publisher=newsstand"
-          },
-          {
-            "n": "Le Monde English",
-            "b": "lean_left",
-            "u": "https://www.lemonde.fr/en/international/article/2026/12/11/russian-strikes-on-ukraine-bus-kill-25-car-bomb-leaves-four-others-dead-in-kyiv_6801445_4.html"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/russian-ships-u-turned-mediterranean-after-ukraine-strikes-afp-analysis"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "40148351a8cf",
-      "title": "USTR accuses South Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs",
-      "description": "The U.S. Trade Representative warned South Korean manufacturers over alleged tariff‑evading practices, hinting at possible tariff actions.",
-      "lat": 37.56,
-      "lng": 126.98,
-      "severity": 2,
-      "location": "Seoul, South Korea",
-      "source": "Yonhap News",
-      "url": "https://en.yna.co.kr/view/AEN20261212000200315",
-      "image": "https://img.yna.co.kr/etc/inner/EN/2026/12/12/AEN20261212000200315_01_i_P2.jpg",
-      "ts": 1797009405000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Yonhap News",
-            "b": "center",
-            "u": "https://en.yna.co.kr/view/AEN20261212000200315"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4b945e803127",
-      "title": "Who’s in and who’s out? AfDB’s overhaul nears completion",
-      "description": "The African Development Bank is finalising a structural overhaul that will reshape its governance and operations across the continent.",
-      "lat": 5.35,
-      "lng": -4.01,
-      "severity": 2,
-      "location": "Abidjan, Côte d’Ivoire",
-      "source": "The Africa Report",
-      "url": "https://www.theafricareport.com/439255/whos-in-and-whos-out-afdbs-overhaul-nears-completion/",
-      "image": null,
-      "ts": 1797001200000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "The Africa Report",
-            "b": "center",
-            "u": "https://www.theafricareport.com/439255/whos-in-and-whos-out-afdbs-overhaul-nears-completion/"
           }
         ]
       }
