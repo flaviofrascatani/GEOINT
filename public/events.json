@@ -1,7 +1,149 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T21:32:57.488743+00:00",
+  "updated": "2026-12-26T01:43:14.797667+00:00",
   "events": [
+    {
+      "id": "f4e6eff664e8",
+      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "description": "Sudanese army and Rapid Support Forces fought near the Ethiopia border, with artillery fire also hitting Ethiopian towns and injuring civilians.",
+      "lat": 12.0,
+      "lng": 36.0,
+      "severity": 3,
+      "location": "Ethiopia–Sudan border region",
+      "source": "DW News",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+      "image": null,
+      "ts": 1798249394642,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "735992b91203",
+      "title": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+      "description": "Russia launched missile strikes on Kyiv moments after a Christmas ceasefire expired, causing civilian casualties.",
+      "lat": 50.45,
+      "lng": 30.52000000000001,
+      "severity": 3,
+      "location": "Kyiv, Ukraine",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/refinery-attack.jpg?ve=1&tl=1",
+      "ts": 1798248577000,
+      "coverage": {
+        "left": 1,
+        "center": 2,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+          },
+          {
+            "n": "BBC World",
+            "b": "center",
+            "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "n": "Jerusalem Post",
+            "b": "center",
+            "u": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a45cf80fbb5f",
+      "title": "Cuba braces for possible US military strike with air‑raid drills, school exercises",
+      "description": "Cuban forces conducted air‑raid drills and mobilized troops in response to heightened US rhetoric.",
+      "lat": 24.23,
+      "lng": -82.38,
+      "severity": 2,
+      "location": "Havana, Cuba",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
+      "ts": 1798247376000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+          }
+        ]
+      }
+    },
+    {
+      "id": "efc0336e7936",
+      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+      "description": "Pakistani authorities ordered the shutdown of Al Jazeera’s office in Islamabad, citing alleged regulatory violations.",
+      "lat": 33.72,
+      "lng": 73.09,
+      "severity": 3,
+      "location": "Islamabad, Pakistan",
+      "source": "ABC News International",
+      "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+      "image": "https://s.abcnews.com/images/International/wirestory_a431eee64d0350a861c3c2539b44e818_4x3_384.jpg",
+      "ts": 1798233811000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776"
+          }
+        ]
+      }
+    },
     {
       "id": "c156c14998ba",
       "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
@@ -6218,44 +6360,6 @@
       }
     },
     {
-      "id": "735992b91203",
-      "title": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
-      "description": "Russian ballistic missile strike on Kyiv killed four people and devastated a bus stop.",
-      "lat": 50.45,
-      "lng": 30.52000000000001,
-      "severity": 4,
-      "location": "Kyiv, Ukraine",
-      "source": "Africanews",
-      "url": "http://www.africanews.com/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv/",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/refinery-attack.jpg?ve=1&tl=1",
-      "ts": 1797406056000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561"
-          },
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv/"
-          }
-        ]
-      }
-    },
-    {
       "id": "0dc124a66124",
       "title": "Brazil and India increase bilateral trade and celebrate 80 years of diplomatic relations",
       "description": "Bilateral trade between Brazil and India rose 25% to $15.2 billion, marking deeper economic ties.",
@@ -7504,120 +7608,6 @@
             "n": "The Africa Report",
             "b": "center",
             "u": "https://www.theafricareport.com/439255/whos-in-and-whos-out-afdbs-overhaul-nears-completion/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5b6dc11a34b7",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "description": "A car bomb in central Kyiv killed Brig Gen Serhiy Sirchenko and two other senior Ukrainian officers.",
-      "lat": 50.45,
-      "lng": 30.52000000000001,
-      "severity": 4,
-      "location": "Kyiv, Ukraine",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/f070aa50-f56a-11f1-9834-4106e3e29939.png",
-      "ts": 1796998967000,
-      "coverage": {
-        "left": 1,
-        "center": 1,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/3-ukrainian-army-officials-among-4-killed-in-kyiv-car-bomb-blast-12450978#publisher=newsstand"
-          },
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c6e12c04d450",
-      "title": "Four dead after car blast and fire in central Kyiv",
-      "description": "A car bomb detonated in downtown Kyiv, killing four people and injuring several others, claimed by Ukrainian authorities as a Russian terrorist attack.",
-      "lat": 50.45,
-      "lng": 30.52000000000001,
-      "severity": 4,
-      "location": "Kyiv, Ukraine",
-      "source": "NBC News World",
-      "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-kyiv-car-rs-a876b4.jpg",
-      "ts": 1796985436000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "NBC News World",
-            "b": "lean_left",
-            "u": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
-          },
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/car-bomb-kyiv-ukraine-russia-37967502"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d92bc173b4b2",
-      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
-      "description": "Gen. Oleksandr Syrskyi warned that Western allies are not doing enough to modernize defenses against Russia.",
-      "lat": 51.55,
-      "lng": 32.42519999999999,
-      "severity": 3,
-      "location": "Kyiv, Ukraine",
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-ukraine-syrskyi-01-gwjh/10int-ukraine-syrskyi-01-gwjh-mediumSquareAt3X.jpg",
-      "ts": 1796984059000,
-      "coverage": {
-        "left": 2,
-        "center": 0,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html"
-          },
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss"
           }
         ]
       }
