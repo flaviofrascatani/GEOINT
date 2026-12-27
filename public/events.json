@@ -1,7 +1,78 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T23:36:25.381688+00:00",
+  "updated": "2026-12-27T02:51:00.241428+00:00",
   "events": [
+    {
+      "id": "8f6b04854bd9",
+      "title": "Japan agrees to 57% spending hike for hosting U.S. troops",
+      "description": "Tokyo approved a record‑high increase in defence spending to fund the expanded presence of US forces on Japanese soil.",
+      "lat": 36.78,
+      "lng": 139.76,
+      "severity": 2,
+      "location": "Tokyo, Japan",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581229.jpg",
+      "ts": 1798336500000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Japan Times",
+            "b": "center",
+            "u": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8a7a3dbbe75",
+      "title": "2 Women Killed, Indians Among 24 Injured In Houthi Missile Attack On Saudi Arabia",
+      "description": "A Houthi missile strike hit Riyadh, killing two women and injuring dozens, including several foreign nationals.",
+      "lat": 24.71,
+      "lng": 46.68,
+      "severity": 4,
+      "location": "Riyadh, Saudi Arabia",
+      "source": "NDTV World",
+      "url": "https://www.ndtv.com/world-news/2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi-attacks-12516279#publisher=newsstand",
+      "image": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2b4b2285f5406fe070cc2c.jpg",
+      "ts": 1798336407000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi-attacks-12516279#publisher=newsstand"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital"
+          }
+        ]
+      }
+    },
     {
       "id": "35be7a329577",
       "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
@@ -75,27 +146,27 @@
     },
     {
       "id": "3dcfb41dbdba",
-      "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
-      "description": "The Israeli army announced a strike aimed at the head of Hezbollah’s military wing in an area south of Beirut.",
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "description": "The Israeli military struck a senior Hezbollah operative in the Mount Lebanon area close to Beirut, the first such attack near the capital in months.",
       "lat": 33.85,
       "lng": 35.55000000000001,
-      "severity": 3,
+      "severity": 4,
       "location": "Beirut, Lebanon",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+      "source": "Washington Times World",
+      "url": "https://www.washingtontimes.com/news/2026/dec/26/israel-says-targets-hezbollah-official-first-strike-near-lebanese/",
       "image": null,
       "ts": 1798324323000,
       "coverage": {
-        "left": 2,
-        "center": 4,
-        "right": 0,
-        "total": 6,
+        "left": 3,
+        "center": 2,
+        "right": 3,
+        "total": 8,
         "buckets": {
           "left": 0,
-          "lean_left": 2,
-          "center": 4,
-          "lean_right": 0,
-          "right": 0
+          "lean_left": 3,
+          "center": 2,
+          "lean_right": 2,
+          "right": 1
         },
         "sources": [
           {
@@ -109,24 +180,34 @@
             "u": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
           },
           {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece"
+          },
+          {
             "n": "BBC World",
             "b": "center",
             "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/israel-news/defense-news/article-919420"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5"
-          },
-          {
             "n": "South China Morning Post",
             "b": "center",
             "u": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+          },
+          {
+            "n": "Washington Times World",
+            "b": "lean_right",
+            "u": "https://www.washingtontimes.com/news/2026/dec/26/israel-says-targets-hezbollah-official-first-strike-near-lebanese/"
+          },
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          },
+          {
+            "n": "Breitbart",
+            "b": "right",
+            "u": "https://www.breitbart.com/politics/2026/12/26/srael-strikes-hezbollah-military-chief-near-beirut-third-successive-commander-believed-killed/"
           }
         ]
       }
@@ -685,25 +766,25 @@
     },
     {
       "id": "96c99ac074ba",
-      "title": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
-      "description": "Trinidad and Tobago withdrew its diplomatic staff from Havana over concerns about a possible U.S. military move against Cuba.",
+      "title": "Trinidad and Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+      "description": "Trinidad and Tobago announced the withdrawal of its diplomatic staff from Havana amid concerns over a possible US military move against Cuba.",
       "lat": 23.13,
       "lng": -82.38,
-      "severity": 3,
+      "severity": 2,
       "location": "Havana, Cuba",
       "source": "HuffPost World",
       "url": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
       "image": null,
       "ts": 1798247998000,
       "coverage": {
-        "left": 3,
-        "center": 2,
+        "left": 2,
+        "center": 0,
         "right": 0,
-        "total": 5,
+        "total": 2,
         "buckets": {
           "left": 1,
-          "lean_left": 2,
-          "center": 2,
+          "lean_left": 1,
+          "center": 0,
           "lean_right": 0,
           "right": 0
         },
@@ -717,21 +798,6 @@
             "n": "ABC News International",
             "b": "lean_left",
             "u": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
-          },
-          {
-            "n": "NDTV World",
-            "b": "lean_left",
-            "u": "https://www.ndtv.com/world-news/us-warship-with-helicopters-on-it-seen-off-cuba-amid-military-attack-fears-12513556#publisher=newsstand"
-          },
-          {
-            "n": "Google News Top",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRGFONzI4aW9qa05aTDhOeUk5T05tZ2s4VW56ZnZFQ0hFcEN3NmhKd2VSWDgtVXpnYnRuYmNFb2VUTUJ2bmp1YzB3R3NXdE50c0lFc21UbHpFeGU0RzZoTTBwMWR1aldYUTV5MjZoaXBpdU1kVkpF?oc=5"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba"
           }
         ]
       }
@@ -2655,39 +2721,6 @@
             "n": "Sputnik International",
             "b": "right",
             "u": "https://sputnikglobe.com/20261223/trump-and-eisenkot-give-press-conference-following-first-meeting-1125292920.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c8a7a3dbbe75",
-      "title": "US approves missile warning equipment sale to Saudi Arabia",
-      "description": "The U.S. State Department approved a $12 billion sale of ballistic missile warning systems to Saudi Arabia.",
-      "lat": 24.71,
-      "lng": 46.68,
-      "severity": 3,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/650475-us-sale-missile-stations-saudi/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2b4b2285f5406fe070cc2c.jpg",
-      "ts": 1798000442000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/650475-us-sale-missile-stations-saudi/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
           }
         ]
       }
@@ -7560,44 +7593,6 @@
             "n": "TASS",
             "b": "lean_right",
             "u": "https://tass.com/world/2234279"
-          }
-        ]
-      }
-    },
-    {
-      "id": "eff8fb17aa71",
-      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "description": "The IRGC Navy says three tankers were damaged by mines in the strategically vital Strait of Hormuz despite U.S. escort vessels.",
-      "lat": 27.67,
-      "lng": 56.25,
-      "severity": 4,
-      "location": "Strait of Hormuz",
-      "source": "CNBC World",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "image": null,
-      "ts": 1797169254000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 1,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "CNBC World",
-            "b": "center",
-            "u": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261213/three-oil-tankers-hit-mines-in-strait-of-hormuz-iranian-military-1125234988.html"
           }
         ]
       }
