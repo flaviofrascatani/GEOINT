@@ -1,7 +1,208 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T20:45:36.010274+00:00",
+  "updated": "2026-12-29T03:37:35.249339+00:00",
   "events": [
+    {
+      "id": "5971d50da5b0",
+      "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+      "description": "President Trump announced predawn airstrikes on a Cuban military facility and a naval shipyard, describing the operation as a complete success.",
+      "lat": 23.1136,
+      "lng": -82.3666,
+      "severity": 2,
+      "location": "Havana, Cuba",
+      "source": "CBS News World",
+      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+      "image": null,
+      "ts": 1798513436000,
+      "coverage": {
+        "left": 9,
+        "center": 13,
+        "right": 6,
+        "total": 28,
+        "buckets": {
+          "left": 0,
+          "lean_left": 9,
+          "center": 13,
+          "lean_right": 1,
+          "right": 5
+        },
+        "sources": [
+          {
+            "n": "New York Times World",
+            "b": "lean_left",
+            "u": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+          },
+          {
+            "n": "The Guardian World",
+            "b": "lean_left",
+            "u": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+          },
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/video/trump-defends-cuba-strike-saying-weapons-program-was-direct-threat-to-our-homeland-275953221841"
+          },
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+          },
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-cuba-tensions-was-president-donald-trumps-cuba-strike-legal-what-us-law-and-un-charter-say-12524170#publisher=newsstand"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/cuba-trump-attack-strike-news-38016965"
+          },
+          {
+            "n": "Time",
+            "b": "lean_left",
+            "u": "https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-struggles-to-clarify-his-cuba-strategy-doesn-t-rule-out-additional-strikes_6814975_4.html"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece"
+          },
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+          },
+          {
+            "n": "Axios",
+            "b": "center",
+            "u": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
+          },
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/stocks-fall-cuba-strikes-chip-bill-tensions-3811356"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/world/2026/1228/1604148-cuba-us-legislators/"
+          },
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes"
+          },
+          {
+            "n": "The Hill",
+            "b": "center",
+            "u": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/"
+          },
+          {
+            "n": "Jerusalem Post",
+            "b": "center",
+            "u": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615"
+          },
+          {
+            "n": "Google News Top",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd01YZ3ZZY05wVnJKcVRhRy1oMUZyM3Q3Zm9PTGt6cXM1cUZ2X29BY0ZfUXhDLV9nNndaaEk0NDQ4eER6UTl0MHlmcEhYTUJMS2l6ZW1qb001Yk0?oc=5"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum"
+          },
+          {
+            "n": "Egypt Independent",
+            "b": "center",
+            "u": "https://www.egyptindependent.com/why-did-trump-strike-cuba/"
+          },
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/cuba-strike-sets-trump-against-congress/"
+          },
+          {
+            "n": "Buenos Aires Times",
+            "b": "center",
+            "u": "https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml"
+          },
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650735-trump-cuba-strike-weapons-threat/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          },
+          {
+            "n": "Daily Express World",
+            "b": "right",
+            "u": "https://www.express.co.uk/news/uk/2277586/british-overseas-territories-trump-cuba"
+          },
+          {
+            "n": "Breitbart",
+            "b": "right",
+            "u": "https://www.breitbart.com/entertainment/2026/12/28/hollywood-celebrities-defend-communist-cuba-rage-at-trump-after-airstrikes/"
+          },
+          {
+            "n": "Daily Star World",
+            "b": "right",
+            "u": "https://www.dailystar.co.uk/news/latest-news/breaking-andy-burnhams-government-issues-38017621"
+          },
+          {
+            "n": "Washington Examiner",
+            "b": "right",
+            "u": "https://www.washingtonexaminer.com/news/white-house/4846218/donroe-doctrine-democrat-outrage-trump-cuba-strike/"
+          },
+          {
+            "n": "Sputnik International",
+            "b": "right",
+            "u": "https://sputnikglobe.com/20261228/trump-calls-us-strikes-on-cuba-complete-success-1125316044.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9d1e6c2a22a1",
+      "title": "Mercuria set to bring first oil imports to Argentina since 2018",
+      "description": "Commodity trader Mercuria Energy Group will import a cargo of Brazilian crude oil, reopening a flow of foreign oil to Argentina that has been shut since 2018.",
+      "lat": -34.6,
+      "lng": -58.38,
+      "severity": 1,
+      "location": "Buenos Aires, Argentina",
+      "source": "Buenos Aires Times",
+      "url": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
+      "image": "https://fotos.perfil.com/2026/12/27/trim/540/304/oil-drums-stock-2380926.jpg",
+      "ts": 1798490677000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Buenos Aires Times",
+            "b": "center",
+            "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml"
+          }
+        ]
+      }
+    },
     {
       "id": "25b7f8628430",
       "title": "Gunmen kill at least 18 people in Nigeria’s Zamfara state",
@@ -206,84 +407,6 @@
             "n": "The Africa Report",
             "b": "center",
             "u": "https://www.theafricareport.com/440712/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5971d50da5b0",
-      "title": "US strikes Cuban drone and missile sites, Trump says",
-      "description": "President Trump announced a precision strike on a military facility and naval shipyard in the Port of Havana, targeting Cuba's drone and missile program.",
-      "lat": 23.1136,
-      "lng": -82.3666,
-      "severity": 4,
-      "location": "Havana, Cuba",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/",
-      "image": null,
-      "ts": 1798443088000,
-      "coverage": {
-        "left": 2,
-        "center": 6,
-        "right": 2,
-        "total": 10,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 6,
-          "lean_right": 0,
-          "right": 2
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/"
-          },
-          {
-            "n": "Al Jazeera",
-            "b": "lean_left",
-            "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
-          },
-          {
-            "n": "RTE News",
-            "b": "center",
-            "u": "https://www.rte.ie/news/us/2026/1228/1604153-us-cuba/"
-          },
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5"
-          },
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/international/article-919554"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war"
-          },
-          {
-            "n": "South China Morning Post",
-            "b": "center",
-            "u": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
-          },
-          {
-            "n": "Channel News Asia",
-            "b": "center",
-            "u": "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266"
-          },
-          {
-            "n": "Daily Star World",
-            "b": "right",
-            "u": "https://www.dailystar.co.uk/news/world-news/breaking-trump-launches-strike-against-38016876"
-          },
-          {
-            "n": "Washington Examiner",
-            "b": "right",
-            "u": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/"
           }
         ]
       }
@@ -7615,39 +7738,6 @@
             "n": "NBC News World",
             "b": "lean_left",
             "u": "https://www.nbcnews.com/video/china-shows-off-military-robots-drones-and-fighter-jets-as-u-s-tightens-grip-on-chips-275411525684"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a62980a0af97",
-      "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-      "description": "American representatives met with Russian and Ukrainian officials in Istanbul to oversee a large‑scale exchange of prisoners held by both sides.",
-      "lat": 41.01,
-      "lng": 28.96,
-      "severity": 1,
-      "location": "Istanbul, Turkey",
-      "source": "CBS News World",
-      "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
-      "image": null,
-      "ts": 1797467835000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "CBS News World",
-            "b": "lean_left",
-            "u": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/"
           }
         ]
       }
