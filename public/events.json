@@ -1,7 +1,159 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T01:33:05.784659+00:00",
+  "updated": "2026-12-30T08:35:34.365650+00:00",
   "events": [
+    {
+      "id": "a63701c9c668",
+      "title": "North Korean leader says world faces its largest crisis since WWII",
+      "description": "Kim Jong Un warned that the international geopolitical situation has entered an unprecedentedly difficult period, calling it the biggest crisis since the Second World War.",
+      "lat": 39.03,
+      "lng": 125.75,
+      "severity": 2,
+      "location": "Pyongyang, North Korea",
+      "source": "TASS",
+      "url": "https://tass.com/world/2243231",
+      "image": null,
+      "ts": 1798619480000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "TASS",
+            "b": "lean_right",
+            "u": "https://tass.com/world/2243231"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d5cbdf610b11",
+      "title": "Türkiye sends away Russian S‑400 systems pending US deal on F‑35",
+      "description": "Turkey’s defence ministry announced the removal of Russian‑made S‑400 air‑defence missiles from the country as it prepares a procurement deal for U.S. F‑35 jets.",
+      "lat": 41.03,
+      "lng": 32.860000000000014,
+      "severity": 2,
+      "location": "Ankara, Turkey",
+      "source": "Daily Sabah",
+      "url": "https://www.dailysabah.com/politics/turkiye-sends-away-russian-s-400-systems-pending-us-deal-on-f-35/news",
+      "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/30/477246.jpg",
+      "ts": 1798617240000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/politics/turkiye-sends-away-russian-s-400-systems-pending-us-deal-on-f-35/news"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bbc1f1424a58",
+      "title": "Bangladesh launches security operation after 17 die in Hasina‑linked unrest",
+      "description": "Bangladesh began a nationwide security crackdown involving the army, police and intelligence agencies following deadly protests linked to ousted leader Sheikh Hasina.",
+      "lat": 24.91,
+      "lng": 90.40999999999997,
+      "severity": 4,
+      "location": "Dhaka, Bangladesh",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/bangladesh-launches-security-operation-after-17-die-in-hasina-linked-unrest",
+      "image": null,
+      "ts": 1798599625000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-30/bangladesh-launches-security-operation-after-17-die-in-hasina-linked-unrest"
+          },
+          {
+            "n": "Straits Times Asia",
+            "b": "center",
+            "u": "https://www.straitstimes.com/asia/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e10d149fa0c0",
+      "title": "Trump convenes reps from Latin American and Caribbean nations for Shield of the Americas coalition",
+      "description": "President Donald Trump hosted leaders from 14 Latin American and Caribbean countries at his Mar‑a‑Lago club in Palm Beach, Florida, to discuss the coalition’s agenda.",
+      "lat": 26.71,
+      "lng": -80.04,
+      "severity": 2,
+      "location": "Palm Beach, United States",
+      "source": "OAN",
+      "url": "https://www.oann.com/newsroom/trump-convenes-reps-from-latin-american-and-caribbean-nations-for-gathering-of-shield-of-the-americas-coalition/",
+      "image": null,
+      "ts": 1798597103000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 2,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 1,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "MercoPress",
+            "b": "center",
+            "u": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+          },
+          {
+            "n": "Buenos Aires Times",
+            "b": "center",
+            "u": "https://www.batimes.com.ar/news/latin-america/trumps-attack-on-cuba-widens-rift-among-latin-american-leaders.phtml"
+          },
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650808-trump-cuba-communism-our-hemisphere/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          },
+          {
+            "n": "OAN",
+            "b": "right",
+            "u": "https://www.oann.com/newsroom/trump-convenes-reps-from-latin-american-and-caribbean-nations-for-gathering-of-shield-of-the-americas-coalition/"
+          }
+        ]
+      }
+    },
     {
       "id": "09f943471a1e",
       "title": "Iraq's Kataib Hezbollah reaffirms commitment to weapons agreement with government amid tensions",
@@ -31,6 +183,39 @@
             "n": "Al-Monitor",
             "b": "center",
             "u": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-government-amid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ab05001f1b89",
+      "title": "Pentagon admits U.S. troops in Cuba were living in squalor before attack",
+      "description": "A senior U.S. defence official disclosed that American service members stationed in Cuba were housed in poor conditions prior to the recent strike.",
+      "lat": 23.13,
+      "lng": -82.38,
+      "severity": 3,
+      "location": "Havana, Cuba",
+      "source": "The Intercept",
+      "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/",
+      "image": "https://theintercept.com/wp-content/uploads/2026/12/GettyImages-2311013134-e1798470583179.jpg?w=440&amp;h=440&amp;crop=1",
+      "ts": 1798587048000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 1,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "The Intercept",
+            "b": "left",
+            "u": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/"
           }
         ]
       }
@@ -7508,191 +7693,6 @@
             "n": "Africanews",
             "b": "center",
             "u": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5a566689154d",
-      "title": "EU hits TikTok with record €1.9 billion fine over 'addictive design'",
-      "description": "La Commissione europea infligge a TikTok una multa record per presunte pratiche di design addictive.",
-      "lat": 51.95,
-      "lng": 6.255200000000002,
-      "severity": 3,
-      "location": "Brussels, Belgium",
-      "source": "Africanews",
-      "url": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/",
-      "image": "http://images.euronews.com/articles/stories/10/03/97/73/640x360_cmsv2_d8e47b3c-d30a-5e92-a37e-513c829420a0-10039773.jpg?1797530600",
-      "ts": 1797540524000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Africanews",
-            "b": "center",
-            "u": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "38e7cdc564be",
-      "title": "Israel vows to crack down on violent settlers",
-      "description": "Israel announced a crackdown on settler violence in the occupied West Bank, including outpost removals and possible arrests.",
-      "lat": 31.9,
-      "lng": 35.19999999999999,
-      "severity": 2,
-      "location": "Ramallah, West Bank",
-      "source": "RT News",
-      "url": "https://rt-english.com/news/650295-israel-crackdown-illegal-settlers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "image": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2444e72030277474679ea6.jpg",
-      "ts": 1797537354000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "RT News",
-            "b": "lean_right",
-            "u": "https://rt-english.com/news/650295-israel-crackdown-illegal-settlers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-          }
-        ]
-      }
-    },
-    {
-      "id": "50c507073e1b",
-      "title": "Russia, Ethiopia discuss expanding nuclear energy cooperation",
-      "description": "Russian and Ethiopian officials reviewed progress and planned to deepen cooperation on nuclear power projects and specialist training.",
-      "lat": 9.03,
-      "lng": 38.74,
-      "severity": 2,
-      "location": "Addis Ababa, Ethiopia",
-      "source": "TASS",
-      "url": "https://tass.com/economy/2237407",
-      "image": null,
-      "ts": 1797533763000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/economy/2237407"
-          }
-        ]
-      }
-    },
-    {
-      "id": "83a19b95b896",
-      "title": "White House details Argentina deals in technology, space, energy and defence",
-      "description": "The Milei administration signed multiple agreements with the United States covering energy, technology, defence, transport and critical minerals.",
-      "lat": 40.0,
-      "lng": -75.1348,
-      "severity": 2,
-      "location": "Washington, DC, USA",
-      "source": "Buenos Aires Times",
-      "url": "https://www.batimes.com.ar/news/economy/white-house-details-argentina-deals-in-technology-space-energy-and-defence.phtml",
-      "image": "https://fotos.perfil.com/2026/04/25/trim/540/304/white-house-stock-2227345.jpg",
-      "ts": 1797533733000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Buenos Aires Times",
-            "b": "center",
-            "u": "https://www.batimes.com.ar/news/economy/white-house-details-argentina-deals-in-technology-space-energy-and-defence.phtml"
-          }
-        ]
-      }
-    },
-    {
-      "id": "bb61e98fdcd5",
-      "title": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
-      "description": "A US‑backed Palestinian administration and Egypt signed an agreement to train a civilian police unit for Gaza, aiming to improve security and governance.",
-      "lat": 31.14,
-      "lng": 31.24000000000001,
-      "severity": 1,
-      "location": "Cairo, Egypt",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-egypt-deal-train-new-gaza-police-force",
-      "image": null,
-      "ts": 1797533190000,
-      "coverage": {
-        "left": 2,
-        "center": 3,
-        "right": 0,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 3,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "New York Times World",
-            "b": "lean_left",
-            "u": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
-          },
-          {
-            "n": "The Guardian World",
-            "b": "lean_left",
-            "u": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-          },
-          {
-            "n": "Financial Times World",
-            "b": "center",
-            "u": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e"
-          },
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/middle-east/article-918573"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-egypt-deal-train-new-gaza-police-force"
           }
         ]
       }
