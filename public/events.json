@@ -1,7 +1,154 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T03:01:21.332010+00:00",
+  "updated": "2026-12-31T10:37:58.245649+00:00",
   "events": [
+    {
+      "id": "92a9c5af89da",
+      "title": "Trump slaps 15% tariff on copper imports",
+      "description": "The United States imposed a 15 % tariff on refined copper imports, raising copper prices worldwide.",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "severity": 3,
+      "location": "Washington, DC, USA",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/9fc4bc99-aebc-4817-85b7-c92c94e0830a_6fd7aee3.jpg?itok=abC0yq7Y&v=1798713110",
+      "ts": 1798713111000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+          }
+        ]
+      }
+    },
+    {
+      "id": "502127e3ff79",
+      "title": "Johor Bahru‑Singapore RTS Link completes systems testing",
+      "description": "The cross‑border rail service completed testing and trial runs ahead of its planned opening in February 2027.",
+      "lat": 1.4625,
+      "lng": 103.7625,
+      "severity": 2,
+      "location": "Johor Bahru, Malaysia",
+      "source": "Channel News Asia",
+      "url": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
+      "image": null,
+      "ts": 1798711307000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626"
+          }
+        ]
+      }
+    },
+    {
+      "id": "219de22319f8",
+      "title": "Singapore’s Wong Warns of Rising Cyber Threats, Economic Risks",
+      "description": "Prime Minister Lawrence Wong warned of increasingly sophisticated cyber‑attacks and mounting global uncertainties.",
+      "lat": 3.0021,
+      "lng": 104.7724,
+      "severity": 2,
+      "location": "Singapore, Singapore",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-s-wong-warns-of-rising-cyber-threats-economic-risks",
+      "image": null,
+      "ts": 1798711307000,
+      "coverage": {
+        "left": 0,
+        "center": 2,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 2,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-s-wong-warns-of-rising-cyber-threats-economic-risks"
+          },
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3dbb90d73c46",
+      "title": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+      "description": "President Trump signed an order removing South Africa and Rwanda from the African Growth and Opportunity Act, ending their duty‑free access to the US market.",
+      "lat": -25.746,
+      "lng": 28.188,
+      "severity": 3,
+      "location": "Pretoria, South Africa",
+      "source": "All Africa",
+      "url": "https://allafrica.com/stories/202612310203.html",
+      "image": null,
+      "ts": 1798701011000,
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 3,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-rwanda-south-africa-from-duty-free-trade-pact"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2026/12/31/south-africa-and-rwanda-brace-for-loss-of-access-to-us-free-trade-deal/"
+          },
+          {
+            "n": "All Africa",
+            "b": "center",
+            "u": "https://allafrica.com/stories/202612310203.html"
+          }
+        ]
+      }
+    },
     {
       "id": "ddeb5926821b",
       "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
@@ -97,6 +244,54 @@
             "n": "TASS",
             "b": "lean_right",
             "u": "https://tass.com/world/2243767"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c89ec031c39b",
+      "title": "Pentagon: China intensified military preparations for Taiwan takeover last year",
+      "description": "U.S. defense assessment says China continued advancing forces and preparations for a possible invasion of Taiwan.",
+      "lat": 25.033,
+      "lng": 123.47059999999999,
+      "severity": 3,
+      "location": "Taipei, Taiwan",
+      "source": "Washington Times World",
+      "url": "https://www.washingtontimes.com/news/2026/dec/30/pentagon-china-intensified-military-preparations-taiwan-takeover-last/",
+      "image": "https://twt-thumbs.washtimes.com/media/image/2026/07/06/China_Missile_Test_71919_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+      "ts": 1798673094000,
+      "coverage": {
+        "left": 0,
+        "center": 3,
+        "right": 1,
+        "total": 4,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 3,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "CNBC World",
+            "b": "center",
+            "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+          },
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/pentagon-report-china-military-taiwan-conflict-3811436"
+          },
+          {
+            "n": "GNews Geopolitics",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5"
+          },
+          {
+            "n": "Washington Times World",
+            "b": "lean_right",
+            "u": "https://www.washingtontimes.com/news/2026/dec/30/pentagon-china-intensified-military-preparations-taiwan-takeover-last/"
           }
         ]
       }
@@ -7598,171 +7793,6 @@
             "n": "Rio Times",
             "b": "center",
             "u": "https://www.riotimesonline.com/dr-congo-us-firms-mining-sites-mukoko/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "26225b359e7a",
-      "title": "(Reuters) Putin ramps up army recruitment and prepares bases for more troops near Nato border",
-      "description": "Il presidente russo Vladimir Putin ha firmato un decreto per aumentare il personale militare a 1.552.700 soldati e potenziare le basi vicino al confine NATO.",
-      "lat": 56.85,
-      "lng": 37.620000000000005,
-      "severity": 2,
-      "location": "Moscow, Russia",
-      "source": "Daily Mail World",
-      "url": "https://www.dailymail.com/news/article-16379297/vladimir-putin-army-recruitment-fears-russia-war-europe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "image": "https://i.dailymail.com/1s/2026/12/18/14/113167383-0-image-a-19_1797604220794.jpg",
-      "ts": 1797619485000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Daily Mail World",
-            "b": "right",
-            "u": "https://www.dailymail.com/news/article-16379297/vladimir-putin-army-recruitment-fears-russia-war-europe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-          }
-        ]
-      }
-    },
-    {
-      "id": "41dc653469ca",
-      "title": "Putin signs decree to increase Russian army size to 1,552,700 troops",
-      "description": "President Vladimir Putin signs a law expanding the Russian armed forces, signaling a further militarisation of the country’s defence posture.",
-      "lat": 56.85,
-      "lng": 39.525199999999984,
-      "severity": 3,
-      "location": "Moscow, Russia",
-      "source": "Daily Mail World",
-      "url": "https://www.dailymail.com/news/article-16379297/vladimir-putin-army-recruitment-fears-russia-war-europe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "image": "https://i.dailymail.com/1s/2026/12/18/14/113167383-0-image-a-19_1797604220794.jpg",
-      "ts": 1797619485000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Daily Mail World",
-            "b": "right",
-            "u": "https://www.dailymail.com/news/article-16379297/vladimir-putin-army-recruitment-fears-russia-war-europe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a5a1030ddf97",
-      "title": "Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers",
-      "description": "The United States announced additional sanctions targeting Cuban financial facilitators and economic enablers.",
-      "lat": 24.23,
-      "lng": -80.4748,
-      "severity": 2,
-      "location": "La Habana, Cuba",
-      "source": "GNews Geopolitics",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHhNLU00bHF0V00yR1hpU09uWlp6U0FRdlZTWUVvSXVOQjN4RzdfQWt3SzE1TlZPU19DNDZtU1BVaUl4T0p6VmZ3c0dZY1M3Tmlmb2NyUl9iZmJNd1BZXzVFcmt5cDU3dW00ZC1QZTN4cjFxX3Vya1dvZ1g3c1F0Qmc0VTNHVmo2ZjMyOUN6NndMMVBzTnAweXhubGRFU0ZtSWplbUV0MGJvTTRTZEQ2ejhfeWlEOTlibHhZZW1ZZVJJMlF0LVUwaVcwbE56M3B6eWwyOEt6WEVqTW1UdGZzV2otb0NUcUV4TnV2SnB3?oc=5",
-      "image": null,
-      "ts": 1797614690000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "GNews Geopolitics",
-            "b": "center",
-            "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHhNLU00bHF0V00yR1hpU09uWlp6U0FRdlZTWUVvSXVOQjN4RzdfQWt3SzE1TlZPU19DNDZtU1BVaUl4T0p6VmZ3c0dZY1M3Tmlmb2NyUl9iZmJNd1BZXzVFcmt5cDU3dW00ZC1QZTN4cjFxX3Vya1dvZ1g3c1F0Qmc0VTNHVmo2ZjMyOUN6NndMMVBzTnAweXhubGRFU0ZtSWplbUV0MGJvTTRTZEQ2ejhfeWlEOTlibHhZZW1ZZVJJMlF0LVUwaVcwbE56M3B6eWwyOEt6WEVqTW1UdGZzV2otb0NUcUV4TnV2SnB3?oc=5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f999a97aabfc",
-      "title": "Japan approves record defence budget after U.S. urges it to ‘pull its weight’",
-      "description": "Japan increased its defence spending by more than 50 % to bolster its military capabilities amid rising tensions with China and Russia.",
-      "lat": 35.68,
-      "lng": 141.66520000000003,
-      "severity": 3,
-      "location": "Tokyo, Japan",
-      "source": "Washington Post World",
-      "url": "https://www.washingtonpost.com/world/2026/12/18/japan-approves-record-defense-budget-after-us-urges-it-pull-its-weight/",
-      "image": null,
-      "ts": 1797608700000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Washington Post World",
-            "b": "lean_left",
-            "u": "https://www.washingtonpost.com/world/2026/12/18/japan-approves-record-defense-budget-after-us-urges-it-pull-its-weight/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "99a373396a42",
-      "title": "UK responds after Argentine MP tears British flag in Congress",
-      "description": "El embajador británico en Buenos Aires calificó como \"inapropiado y ofensivo\" el acto de un congresista argentino que rompió la bandera del Reino Unido.",
-      "lat": -33.51,
-      "lng": -56.4748,
-      "severity": 3,
-      "location": "Buenos Aires, Argentina",
-      "source": "MercoPress",
-      "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "image": "https://en.mercopress.com/data/cache/noticias/112495/100x80/uk-flag-argentina.jpg",
-      "ts": 1797607620000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "MercoPress",
-            "b": "center",
-            "u": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
           }
         ]
       }
