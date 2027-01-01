@@ -1,7 +1,187 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T07:35:17.769950+00:00",
+  "updated": "2027-01-01T16:02:29.954504+00:00",
   "events": [
+    {
+      "id": "a4e674146fa8",
+      "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+      "description": "Cuba is building aerial and underwater drones with Chinese technology, expanding its military cooperation with Nicaragua.",
+      "lat": 23.13,
+      "lng": -82.38,
+      "severity": 2,
+      "location": "Havana, Cuba",
+      "source": "Fox News World",
+      "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-post.png?ve=1&tl=1",
+      "ts": 1798818798000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 0,
+          "right": 1
+        },
+        "sources": [
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d2e3e590822a",
+      "title": "First European country introduces lifetime cigarette sales ban",
+      "description": "The United Kingdom has introduced a generational ban that permanently bars anyone born after 2008 from buying cigarettes and other tobacco products.",
+      "lat": 51.51,
+      "lng": -0.13,
+      "severity": 2,
+      "location": "London, United Kingdom",
+      "source": "RT News",
+      "url": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "image": "https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b37a24e20302734cf04d499.jpg",
+      "ts": 1798817620000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 2,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 2,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          },
+          {
+            "n": "Daily Sabah",
+            "b": "lean_right",
+            "u": "https://www.dailysabah.com/world/europe/uk-introduces-historic-generational-ban-on-tobacco-sales"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8ad67d0d4f2f",
+      "title": "Ivory Coast Troops Land in Gang‑Hit Haiti",
+      "description": "More than 300 Ivorian soldiers landed in Haiti, the first Ivory Coast deployment outside Africa, with a total of 750 planned.",
+      "lat": 18.54,
+      "lng": -72.34,
+      "severity": 3,
+      "location": "Port‑au‑Prince, Haiti",
+      "source": "Rio Times",
+      "url": "https://www.riotimesonline.com/ivory-coast-troops-land-haiti-gang-suppression-force/",
+      "image": null,
+      "ts": 1798814862000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/ivory-coast-troops-land-haiti-gang-suppression-force/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8f663db815a",
+      "title": "Hezbollah Supporters Attack Security Forces in Lebanon’s Capital",
+      "description": "Hezbollah supporters attacked soldiers and police during anti‑government protests in Beirut on New Year’s Eve, injuring 24 security forces.",
+      "lat": 45.36,
+      "lng": 36.58,
+      "severity": 3,
+      "location": "Kerch, Russia",
+      "source": "Bloomberg Politics",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/hezbollah-supporters-attack-security-forces-in-lebanon-s-capital",
+      "image": null,
+      "ts": 1798812599000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2027-01-01/hezbollah-supporters-attack-security-forces-in-lebanon-s-capital"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b723987ed2c2",
+      "title": "Strikes in Gaza kill 15 including two children - rescuers",
+      "description": "Israeli airstrikes and gunfire have killed 15 people in Gaza, including two children, according to rescue services.",
+      "lat": 32.6,
+      "lng": 34.44999999999999,
+      "severity": 3,
+      "location": "Gaza City, Gaza Strip",
+      "source": "RTE News",
+      "url": "https://www.rte.ie/news/2027/0101/1604450-gaza-middle-east/",
+      "image": "https://www.rte.ie/images/00259664-800.jpg",
+      "ts": 1798792364000,
+      "coverage": {
+        "left": 2,
+        "center": 1,
+        "right": 0,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 2,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "New York Times World",
+            "b": "lean_left",
+            "u": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2027/01/01/israeli-strikes-in-gaza-kill-13-including-two-children_6816865_4.html"
+          },
+          {
+            "n": "RTE News",
+            "b": "center",
+            "u": "https://www.rte.ie/news/2027/0101/1604450-gaza-middle-east/"
+          }
+        ]
+      }
+    },
     {
       "id": "c307b07f7ab3",
       "title": "Hongkongers, mainland visitors mark New Year’s Day with rare PLA garrison visit",
@@ -7170,59 +7350,6 @@
       }
     },
     {
-      "id": "c8f663db815a",
-      "title": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days",
-      "description": "Ukrainian forces launched a missile and drone strike on the Kerch Bridge linking Russia to occupied Crimea, halting traffic across the structure.",
-      "lat": 45.36,
-      "lng": 36.58,
-      "severity": 4,
-      "location": "Kerch, Russia",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days",
-      "image": null,
-      "ts": 1797751459000,
-      "coverage": {
-        "left": 2,
-        "center": 2,
-        "right": 1,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 2,
-          "center": 2,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Mirror World",
-            "b": "lean_left",
-            "u": "https://www.mirror.co.uk/news/world-news/ukraine-russia-crimea-putin-zelensky-37991484"
-          },
-          {
-            "n": "The Hindu International",
-            "b": "lean_left",
-            "u": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece"
-          },
-          {
-            "n": "France 24",
-            "b": "center",
-            "u": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says"
-          },
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days"
-          },
-          {
-            "n": "Daily Mail World",
-            "b": "right",
-            "u": "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-          }
-        ]
-      }
-    },
-    {
       "id": "b241c6c3c881",
       "title": "Colombia's Congress Approves President de la Espriella's Tax Reform",
       "description": "Both chambers of Colombia's Congress passed a sweeping tax reform bill aimed at raising revenue and stabilising public finances.",
@@ -7656,138 +7783,6 @@
             "n": "Sputnik International",
             "b": "right",
             "u": "https://sputnikglobe.com/20261219/hormuz-crisis-triggered-by-iran-war-threatens-developing-economies-with-57b-debt-bomb-1125274960.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "af6b3b57c089",
-      "title": "(Sputnik International) Hormuz Crisis Triggered by Iran War Threatens Developing Economies With $57B Debt Bomb",
-      "description": "La crisi nello Stretto di Hormuz, scatenata da minacce di guerra dell’Iran, ha aumentato i costi di carburante, cibo e fertilizzanti, colpendo le economie indebitate.",
-      "lat": 26.57,
-      "lng": 58.15520000000001,
-      "severity": 3,
-      "location": "Strait of Hormuz",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261219/hormuz-crisis-triggered-by-iran-war-threatens-developing-economies-with-57b-debt-bomb-1125274960.html",
-      "image": null,
-      "ts": 1797697965000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261219/hormuz-crisis-triggered-by-iran-war-threatens-developing-economies-with-57b-debt-bomb-1125274960.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8a7cb7589a0c",
-      "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
-      "description": "A shipwreck near Lampedusa, Italy, claimed 19 lives, among them nine children, as rescue teams recovered additional bodies.",
-      "lat": 35.5,
-      "lng": 12.61,
-      "severity": 3,
-      "location": "Lampedusa, Italy",
-      "source": "ABC News International",
-      "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
-      "image": "https://s.abcnews.com/images/International/wirestory_5b3e5547f3d5e8538276685fca181c6f_4x3_384.jpg",
-      "ts": 1797697236000,
-      "coverage": {
-        "left": 1,
-        "center": 0,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 1,
-          "center": 0,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "ABC News International",
-            "b": "lean_left",
-            "u": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4a31b6981cd9",
-      "title": "Japanese companies issue record $160 bn in foreign‑currency bonds",
-      "description": "Japanese corporations raised a record $160 billion by issuing foreign‑currency bonds, marking a major financing push.",
-      "lat": 35.68,
-      "lng": 139.76,
-      "severity": 2,
-      "location": "Tokyo, Japan",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
-      "image": null,
-      "ts": 1797695450012,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Nikkei Asia",
-            "b": "center",
-            "u": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ddbfe149a4a1",
-      "title": "Russia dismantles Ukraine's military industry",
-      "description": "Russian forces struck energy and transport infrastructure used to support Ukraine's military, according to the Russian Defense Ministry.",
-      "lat": 51.55,
-      "lng": 32.42519999999999,
-      "severity": 4,
-      "location": "Kyiv, Ukraine",
-      "source": "Sputnik International",
-      "url": "https://sputnikglobe.com/20261219/russia-dismantles-ukraines-military-industry--mod-1125274817.html",
-      "image": "https://cdn.imgsputnikglobe.com/img/07e9/0a/1e/1123036722_0:0:1860:1046_600x0_80_0_0_39fda8f80dcda20755537fcc220c4258.jpg",
-      "ts": 1797693494000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 0,
-          "right": 1
-        },
-        "sources": [
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261219/russia-dismantles-ukraines-military-industry--mod-1125274817.html"
           }
         ]
       }
