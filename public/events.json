@@ -1,7 +1,362 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T22:11:27.204353+00:00",
+  "updated": "2027-01-02T02:54:18.892544+00:00",
   "events": [
+    {
+      "id": "a62bed818afd",
+      "title": "Trump vows to keep bombing Iran ‘whatever it takes’",
+      "description": "Il presidente Donald Trump ha dichiarato che gli Stati Uniti continueranno a bombardare l’Iran, promettendo un’intensificazione dell’offensiva militare.",
+      "lat": 36.79,
+      "lng": 53.295199999999994,
+      "severity": 2,
+      "location": "Tehran, Iran",
+      "source": "RT News",
+      "url": "https://rt-english.com/news/650940-trump-double-epic-fury/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+      "image": "https://mf.b37mrtl.ru/files/2027.01/thumbnail/6b3863e320302777791fe1b1.png",
+      "ts": 1798858187000,
+      "coverage": {
+        "left": 0,
+        "center": 0,
+        "right": 1,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 0,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650940-trump-double-epic-fury/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f24e888b5345",
+      "title": "U.S. and Israel launch new strikes against Iran after month‑long lull",
+      "description": "Gli Stati Uniti e Israele hanno ripreso le operazioni aeree contro l’Iran, colpendo obiettivi militari dopo un periodo di relativa calma.",
+      "lat": 35.69,
+      "lng": 51.39,
+      "severity": 4,
+      "location": "Tehran, Iran",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204",
+      "ts": 1798857900000,
+      "coverage": {
+        "left": 8,
+        "center": 12,
+        "right": 2,
+        "total": 22,
+        "buckets": {
+          "left": 1,
+          "lean_left": 7,
+          "center": 12,
+          "lean_right": 0,
+          "right": 2
+        },
+        "sources": [
+          {
+            "n": "The Intercept",
+            "b": "left",
+            "u": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/"
+          },
+          {
+            "n": "NBC News World",
+            "b": "lean_left",
+            "u": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520"
+          },
+          {
+            "n": "ABC News International",
+            "b": "lean_left",
+            "u": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281"
+          },
+          {
+            "n": "CBS News World",
+            "b": "lean_left",
+            "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+          },
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand"
+          },
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+          },
+          {
+            "n": "Le Monde English",
+            "b": "lean_left",
+            "u": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-joint-strikes-against-iran_6816899_4.html"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+          },
+          {
+            "n": "Axios",
+            "b": "center",
+            "u": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+          },
+          {
+            "n": "Financial Times World",
+            "b": "center",
+            "u": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+          },
+          {
+            "n": "France 24",
+            "b": "center",
+            "u": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Jerusalem Post",
+            "b": "center",
+            "u": "https://www.jpost.com/middle-east/iran-news/article-920067"
+          },
+          {
+            "n": "GNews Geopolitics",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDZQTG1mVDI2QkllY2JTNG4wakVuMl9XM04tZjU3dGtZNDNjNElydkdQNE5PNU9UMGZTUUpUVlhPaXZMUm1saXVBb28wVFBDYkpmWk5YdHFoRkNRVmo4QXJ3TGN1NkZCTjZManp4TFVLcEt6aEl5a0ZXNnNLUFZGQ0MtYm1tYWtIeFZnQW05T0JMeEY4Tjh0M3BwZER5Y18weUJwcmR3QjZrck9sc1NRRHNR?oc=5"
+          },
+          {
+            "n": "Bloomberg Politics",
+            "b": "center",
+            "u": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2027/01/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader"
+          },
+          {
+            "n": "Japan Times",
+            "b": "center",
+            "u": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
+          },
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"
+          },
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20270102001100315"
+          },
+          {
+            "n": "Channel News Asia",
+            "b": "center",
+            "u": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186"
+          },
+          {
+            "n": "Breitbart",
+            "b": "right",
+            "u": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/"
+          },
+          {
+            "n": "Washington Examiner",
+            "b": "right",
+            "u": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2869ffeaab97",
+      "title": "US drops ‘Mother Of All Bombs’ on Iran, targeting nuclear sites",
+      "description": "Gli Stati Uniti hanno impiegato la bomba GBU‑43 “Mother of All Bombs” in un attacco aereo contro installazioni nucleari e militari in Iran.",
+      "lat": 36.79,
+      "lng": 51.389999999999986,
+      "severity": 4,
+      "location": "Tehran, Iran",
+      "source": "NDTV World",
+      "url": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/avnvsw4u2_tehran-explosion_625x300_02_January_27.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "ts": 1798857385000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 1,
+        "total": 3,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 1,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294#publisher=newsstand"
+          },
+          {
+            "n": "Axios",
+            "b": "center",
+            "u": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130"
+          },
+          {
+            "n": "New York Post",
+            "b": "lean_right",
+            "u": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0f88122a236b",
+      "title": "South Korea’s annual exports rise fastest in 53 years on AI boom",
+      "description": "Le esportazioni sudcoreane hanno registrato la crescita più rapida degli ultimi 53 anni, trainate dalla domanda globale di semiconduttori per l’intelligenza artificiale.",
+      "lat": 37.57,
+      "lng": 126.98,
+      "severity": 2,
+      "location": "Seoul, South Korea",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/b223d811-4417-4713-83c8-9f178d69f5ff_3ec28b7c.jpg?itok=lN4kLZnh&v=1798816546",
+      "ts": 1798855219000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "South China Morning Post",
+            "b": "center",
+            "u": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fe447d1c4807",
+      "title": "Joint US‑Israeli strikes on Iran's Mashhad target Supreme Leader Mojtaba Khamenei",
+      "description": "Gli Stati Uniti e Israele hanno lanciato attacchi aerei contro obiettivi a Mashhad, Iran, presumibilmente mirati al leader supremo Mojtaba Khamenei.",
+      "lat": 36.3,
+      "lng": 59.6,
+      "severity": 4,
+      "location": "Mashhad, Iran",
+      "source": "Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-920072",
+      "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_3918,w_5876/724277",
+      "ts": 1798847651000,
+      "coverage": {
+        "left": 4,
+        "center": 8,
+        "right": 4,
+        "total": 16,
+        "buckets": {
+          "left": 0,
+          "lean_left": 4,
+          "center": 8,
+          "lean_right": 1,
+          "right": 3
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294#publisher=newsstand"
+          },
+          {
+            "n": "Mirror World",
+            "b": "lean_left",
+            "u": "https://www.mirror.co.uk/news/world-news/iran-war-trump-middle-east-38030992"
+          },
+          {
+            "n": "Al Jazeera",
+            "b": "lean_left",
+            "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+          },
+          {
+            "n": "The Hindu International",
+            "b": "lean_left",
+            "u": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
+          },
+          {
+            "n": "Axios",
+            "b": "center",
+            "u": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+          },
+          {
+            "n": "IBTimes",
+            "b": "center",
+            "u": "https://www.ibtimes.com/israel-reportedly-targeted-mojtaba-khamenei-mashhad-3811512"
+          },
+          {
+            "n": "DW News",
+            "b": "center",
+            "u": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf"
+          },
+          {
+            "n": "Jerusalem Post",
+            "b": "center",
+            "u": "https://www.jpost.com/middle-east/iran-news/article-920072"
+          },
+          {
+            "n": "Google News Top",
+            "b": "center",
+            "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tckFwMFlZZkVtLVVycUxaemQ4cUw1bjBoeHFtSXBoZlotbjlOeW9ocU9NejI2V2ZwSDNMYTREeVdUVTF4bjBneEVDZXVBaUZFRlF3Qjctem5pSUkxZ2FESVBPU0tieTZyakdhOHBmSQ?oc=5"
+          },
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2027/01/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports"
+          },
+          {
+            "n": "Yonhap News",
+            "b": "center",
+            "u": "https://en.yna.co.kr/view/AEN20270102001200320"
+          },
+          {
+            "n": "Rio Times",
+            "b": "center",
+            "u": "https://www.riotimesonline.com/iran-leader-exit-odds-jump-after-us-strikes/"
+          },
+          {
+            "n": "RT News",
+            "b": "lean_right",
+            "u": "https://rt-english.com/news/650895-iran-mashhad-multiple-explosions/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+          },
+          {
+            "n": "Fox News World",
+            "b": "right",
+            "u": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials"
+          },
+          {
+            "n": "Daily Express World",
+            "b": "right",
+            "u": "https://www.express.co.uk/news/world/2278499/iran-us-strikes-economic-threat"
+          },
+          {
+            "n": "Breitbart",
+            "b": "right",
+            "u": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/"
+          }
+        ]
+      }
+    },
     {
       "id": "175cacc6ee93",
       "title": "47,000 Flee Gang Violence Near Haiti Capital",
@@ -183,6 +538,39 @@
             "n": "Fox News World",
             "b": "right",
             "u": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "66eba6595f4a",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "description": "Il governo della Repubblica Democratica del Congo e i gruppi ribelli hanno firmato un accordo di cessazione delle ostilità di un mese nelle province di Nord e Sud Kivu per facilitare gli sforzi di soccorso umanitario.",
+      "lat": 2.77,
+      "lng": 27.99,
+      "severity": 1,
+      "location": "Goma, Democratic Republic of the Congo",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "image": null,
+      "ts": 1798818589000,
+      "coverage": {
+        "left": 1,
+        "center": 0,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 0,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "The Guardian World",
+            "b": "lean_left",
+            "u": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
           }
         ]
       }
@@ -6716,59 +7104,6 @@
       }
     },
     {
-      "id": "f24e888b5345",
-      "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
-      "description": "Former prime minister Benjamin Netanyahu warns that aborting a planned strike on Iran will have serious consequences for Israel’s security.",
-      "lat": 35.69,
-      "lng": 51.39,
-      "severity": 2,
-      "location": "Tehran, Iran",
-      "source": "Sky News World",
-      "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204",
-      "ts": 1797871860000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 2,
-        "total": 5,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 0,
-          "right": 2
-        },
-        "sources": [
-          {
-            "n": "Axios",
-            "b": "center",
-            "u": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
-          },
-          {
-            "n": "Sky News World",
-            "b": "center",
-            "u": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564"
-          },
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/israel-news/article-918941"
-          },
-          {
-            "n": "Fox News World",
-            "b": "right",
-            "u": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting"
-          },
-          {
-            "n": "Sputnik International",
-            "b": "right",
-            "u": "https://sputnikglobe.com/20261221/netanyahu-says-eisenkot-lieberman-called-off-planned-strike-on-iran-1125283726.html"
-          }
-        ]
-      }
-    },
-    {
       "id": "b96884a6ce6f",
       "title": "Kast chiede sanzioni contro la società Anglo American per sversamento miniera in Cile",
       "description": "Italian minister Kast calls for sanctions on Anglo American over a severe spill at the Los Bronces mine in Chile.",
@@ -7588,186 +7923,6 @@
             "n": "DW News",
             "b": "center",
             "u": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2ba65057a793",
-      "title": "(AGI Estero) Scontri anti-Eisenkot in Israele. A Tel Aviv almeno 10 agenti feriti",
-      "description": "Le proteste contro il nuovo governo di Netanyahu a Tel Aviv hanno provocato scontri con la polizia, ferendo almeno dieci agenti.",
-      "lat": 32.07,
-      "lng": 34.78,
-      "severity": 3,
-      "location": "Tel Aviv, Israel",
-      "source": "AGI Estero",
-      "url": "https://www.agi.it/estero/news/2026-12-19/scontri-israele-eisenkot-feriti-40515656/",
-      "image": "https://images.agi.it/pictures/agi/agi/2026/12/19/223322466-750674d8-9553-43c6-a4a2-e8b1358a6b2e.jpg",
-      "ts": 1797720499000,
-      "coverage": {
-        "left": 0,
-        "center": 3,
-        "right": 1,
-        "total": 4,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 3,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Jerusalem Post",
-            "b": "center",
-            "u": "https://www.jpost.com/israel-news/article-918712"
-          },
-          {
-            "n": "AGI Estero",
-            "b": "center",
-            "u": "https://www.agi.it/estero/news/2026-12-19/scontri-israele-eisenkot-feriti-40515656/"
-          },
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn"
-          },
-          {
-            "n": "Die Welt",
-            "b": "lean_right",
-            "u": "https://www.welt.de/politik/article6b2700318046f03a1d38de95/israel-rechte-opposition-protestiert-in-tel-aviv-netanjahu-will-sturz-von-regierung-eisenkot.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "71c69807cf7d",
-      "title": "Jordan to execute three men over deadly church attack",
-      "description": "Jordan announces imminent executions of three men convicted for the October attack on a church that killed dozens.",
-      "lat": 31.95,
-      "lng": 35.93000000000001,
-      "severity": 3,
-      "location": "Amman, Jordan",
-      "source": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/jordan-execute-three-men-over-deadly-church-attack-state-media-says",
-      "image": null,
-      "ts": 1797720387000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Al-Monitor",
-            "b": "center",
-            "u": "https://www.al-monitor.com/originals/2026/12/jordan-execute-three-men-over-deadly-church-attack-state-media-says"
-          }
-        ]
-      }
-    },
-    {
-      "id": "1e9592bbb9cf",
-      "title": "Bangladesh clashes leave seven dead as violence spreads",
-      "description": "Security forces and activists of the banned Awami League clash in Bangladesh, resulting in seven fatalities and dozens injured.",
-      "lat": 25.46,
-      "lng": 91.36259999999999,
-      "severity": 3,
-      "location": "Dhaka, Bangladesh",
-      "source": "Bloomberg Politics",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/bangladesh-clashes-leave-seven-dead-as-violence-spreads",
-      "image": null,
-      "ts": 1797716096000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Bloomberg Politics",
-            "b": "center",
-            "u": "https://www.bloomberg.com/news/articles/2026-12-19/bangladesh-clashes-leave-seven-dead-as-violence-spreads"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8595ddd3ea5c",
-      "title": "(TASS) Slovakia to defend its interests in negotiations on Ukraine’s EU membership",
-      "description": "Il Primo Ministro slovacco Robert Fico ha dichiarato che la Slovacchia difenderà fermamente i propri interessi agricoli nelle trattative sull’adesione dell’Ucraina all’UE.",
-      "lat": 48.15,
-      "lng": 17.11,
-      "severity": 2,
-      "location": "Bratislava, Slovakia",
-      "source": "TASS",
-      "url": "https://tass.com/world/2238383",
-      "image": null,
-      "ts": 1797714347000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/world/2238383"
-          }
-        ]
-      }
-    },
-    {
-      "id": "066109911b00",
-      "title": "Ukrainian attacks kill two and wound six in Zaporizhzhia region",
-      "description": "Ukrainian forces struck targets in the Zaporizhzhia oblast, causing two civilian deaths and six injuries, and damaging residential buildings.",
-      "lat": 48.94,
-      "lng": 35.139999999999986,
-      "severity": 3,
-      "location": "Zaporizhzhia, Ukraine",
-      "source": "TASS",
-      "url": "https://tass.com/emergencies/2238367",
-      "image": null,
-      "ts": 1797708039000,
-      "coverage": {
-        "left": 0,
-        "center": 0,
-        "right": 1,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 0,
-          "lean_right": 1,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "TASS",
-            "b": "lean_right",
-            "u": "https://tass.com/emergencies/2238367"
           }
         ]
       }
