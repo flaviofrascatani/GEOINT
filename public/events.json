@@ -1,7 +1,111 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T10:11:43.787283+00:00",
+  "updated": "2027-01-02T17:04:19.768215+00:00",
   "events": [
+    {
+      "id": "502b2a5b88d9",
+      "title": "Iranian forces claim attack on eight vessels in the Persian Gulf and Gulf of Oman",
+      "description": "Les Gardes révolutionnaires iraniens ont déclaré avoir frappé huit navires marchands dans le Golfe Persique et le Golfe d’Oman, menaçant la navigation pétrolière régionale.",
+      "lat": 27.67,
+      "lng": 56.25,
+      "severity": 3,
+      "location": "Strait of Hormuz",
+      "source": "AGI Estero",
+      "url": "https://www.agi.it/estero/news/2027-01-02/iran-pasdaran-attacchi-petroliere-40796789/",
+      "image": "https://images.agi.it/pictures/agi/agi/2027/01/02/165912631-6934ba6f-f5fd-4ee0-a060-a00ba4ffa72e.jpg",
+      "ts": 1798908601000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "AGI Estero",
+            "b": "center",
+            "u": "https://www.agi.it/estero/news/2027-01-02/iran-pasdaran-attacchi-petroliere-40796789/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "22085a58ccc2",
+      "title": "France sends warship to Cyprus amid escalating Middle‑East war",
+      "description": "Le président Emmanuel Macron a ordonné le déploiement d’un frégate anti‑aérienne français à la base navale de Larnaca pour renforcer la défense de Chypre alors que le conflit Iran‑États‑Unis‑Israël s’intensifie.",
+      "lat": 34.9,
+      "lng": 33.62,
+      "severity": 2,
+      "location": "Larnaca, Chypre",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2027/01/french-president-macron-orders-warship-deploy-cyprus-middle-east-war-escalates",
+      "image": null,
+      "ts": 1798908391000,
+      "coverage": {
+        "left": 0,
+        "center": 1,
+        "right": 0,
+        "total": 1,
+        "buckets": {
+          "left": 0,
+          "lean_left": 0,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "Al-Monitor",
+            "b": "center",
+            "u": "https://www.al-monitor.com/originals/2027/01/french-president-macron-orders-warship-deploy-cyprus-middle-east-war-escalates"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b655c955c5b6",
+      "title": "Missile debris kills 12 south of Riyadh as Iran‑Saudi tensions widen",
+      "description": "Des débris d’interception de deux missiles balistiques iraniens ont fait 12 morts et 13 blessés dans la région sud de Riyad, soulignant l’escalade du conflit entre l’Iran et l’Arabie saoudite.",
+      "lat": 25.81,
+      "lng": 46.68000000000001,
+      "severity": 3,
+      "location": "Riyadh, Saudi Arabia",
+      "source": "Africanews",
+      "url": "http://www.africanews.com/2027/01/02/saudi-arabia-says-missile-debris-kills-12-as-iran-conflict-widens/",
+      "image": null,
+      "ts": 1798905684000,
+      "coverage": {
+        "left": 1,
+        "center": 1,
+        "right": 0,
+        "total": 2,
+        "buckets": {
+          "left": 0,
+          "lean_left": 1,
+          "center": 1,
+          "lean_right": 0,
+          "right": 0
+        },
+        "sources": [
+          {
+            "n": "NDTV World",
+            "b": "lean_left",
+            "u": "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand"
+          },
+          {
+            "n": "Africanews",
+            "b": "center",
+            "u": "http://www.africanews.com/2027/01/02/saudi-arabia-says-missile-debris-kills-12-as-iran-conflict-widens/"
+          }
+        ]
+      }
+    },
     {
       "id": "5b1d9ddd7532",
       "title": "S. Korea steps up efforts to protect nationals in Mideast amid renewed Iran strikes",
@@ -3743,44 +3847,6 @@
             "n": "Sputnik International",
             "b": "right",
             "u": "https://sputnikglobe.com/20261227/russia-strikes-ukraines-military-and-energy-facilities-1125309772.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b655c955c5b6",
-      "title": "Two women killed from intercepted Huthi missile over Riyadh region, Saudi Arabia says",
-      "description": "Two women were killed and 24 injured after Saudi Arabia intercepted a Houthi missile that fell over the Riyadh region.",
-      "lat": 25.81,
-      "lng": 46.68000000000001,
-      "severity": 4,
-      "location": "Riyadh, Saudi Arabia",
-      "source": "Egypt Independent",
-      "url": "https://www.egyptindependent.com/two-women-killed-from-intercepted-huthi-missile-over-riyadh-region-saudi-arabia-says/",
-      "image": null,
-      "ts": 1798378632000,
-      "coverage": {
-        "left": 0,
-        "center": 2,
-        "right": 0,
-        "total": 2,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 2,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "BBC World",
-            "b": "center",
-            "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "n": "Egypt Independent",
-            "b": "center",
-            "u": "https://www.egyptindependent.com/two-women-killed-from-intercepted-huthi-missile-over-riyadh-region-saudi-arabia-says/"
           }
         ]
       }
@@ -7827,72 +7893,6 @@
             "n": "IBTimes",
             "b": "center",
             "u": "https://www.ibtimes.com/us-intelligence-russian-gru-serbia-factory-explosions-3811104"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e34e881970d9",
-      "title": "Hezbollah supporters rally in Beirut demanding expulsion of US envoy",
-      "description": "Over 70,000 demonstrators gathered in Beirut calling for the US ambassador’s removal, heightening tensions with Washington.",
-      "lat": 34.99,
-      "lng": 37.40520000000001,
-      "severity": 3,
-      "location": "Beirut, Lebanon",
-      "source": "Times of India World",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/expel-american-ambassador-over-70000-protest-in-lebanons-beirut-in-hezbollahs-biggest-anti-government-rally/articleshow/136897215.cms",
-      "image": "https://static.toiimg.com/photo/msid-136897313,imgsize-235828.cms",
-      "ts": 1797774169000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Times of India World",
-            "b": "center",
-            "u": "https://timesofindia.indiatimes.com/world/middle-east/expel-american-ambassador-over-70000-protest-in-lebanons-beirut-in-hezbollahs-biggest-anti-government-rally/articleshow/136897215.cms"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b5215bb1656b",
-      "title": "Japan, China, South Korea agree to enhance climate cooperation",
-      "description": "The three East Asian nations pledged to deepen collaboration on climate change, though China sent a lower‑level delegation this year.",
-      "lat": 35.68,
-      "lng": 139.69,
-      "severity": 2,
-      "location": "Tokyo, Japan",
-      "source": "Japan Times",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580154.jpg",
-      "ts": 1797766020000,
-      "coverage": {
-        "left": 0,
-        "center": 1,
-        "right": 0,
-        "total": 1,
-        "buckets": {
-          "left": 0,
-          "lean_left": 0,
-          "center": 1,
-          "lean_right": 0,
-          "right": 0
-        },
-        "sources": [
-          {
-            "n": "Japan Times",
-            "b": "center",
-            "u": "https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/"
           }
         ]
       }
